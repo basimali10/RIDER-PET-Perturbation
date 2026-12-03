@@ -1,0 +1,20 @@
+Denoising sensitivity: all 20 acquisitions vs acquisitions 2-20
+Clean background COV mean: all20 9.65%, excl. acq 1 9.71%
+Moderate   BG_COV_mean              order all20 ['Gaussian', 'NLM', 'Bilateral'] | excl ['Gaussian', 'NLM', 'Bilateral'] | same | max |diff| 0.02
+Moderate   Mean9_meanabs            order all20 ['NLM', 'Bilateral', 'Gaussian'] | excl ['NLM', 'Bilateral', 'Gaussian'] | same | max |diff| 0.04
+Moderate   Max9_meanabs             order all20 ['Bilateral', 'NLM', 'Gaussian'] | excl ['Bilateral', 'NLM', 'Gaussian'] | same | max |diff| 0.12
+Moderate   AllSphere_Mean_meanabs   order all20 ['NLM', 'Bilateral', 'Gaussian'] | excl ['NLM', 'Bilateral', 'Gaussian'] | same | max |diff| 0.01
+Moderate   AllSphere_Max_meanabs    order all20 ['Bilateral', 'NLM', 'Gaussian'] | excl ['Bilateral', 'NLM', 'Gaussian'] | same | max |diff| 0.03
+High       BG_COV_mean              order all20 ['NLM', 'Gaussian', 'Bilateral'] | excl ['NLM', 'Gaussian', 'Bilateral'] | same | max |diff| 0.02
+High       Mean9_meanabs            order all20 ['NLM', 'Bilateral', 'Gaussian'] | excl ['NLM', 'Bilateral', 'Gaussian'] | same | max |diff| 0.04
+High       Max9_meanabs             order all20 ['Bilateral', 'NLM', 'Gaussian'] | excl ['Bilateral', 'NLM', 'Gaussian'] | same | max |diff| 0.05
+High       AllSphere_Mean_meanabs   order all20 ['NLM', 'Bilateral', 'Gaussian'] | excl ['NLM', 'Bilateral', 'Gaussian'] | same | max |diff| 0.01
+High       AllSphere_Max_meanabs    order all20 ['Bilateral', 'NLM', 'Gaussian'] | excl ['Bilateral', 'NLM', 'Gaussian'] | same | max |diff| 0.01
+Very_High  BG_COV_mean              order all20 ['NLM', 'Bilateral', 'Gaussian'] | excl ['NLM', 'Bilateral', 'Gaussian'] | same | max |diff| 0.01
+Very_High  Mean9_meanabs            order all20 ['Gaussian', 'Bilateral', 'NLM'] | excl ['Gaussian', 'Bilateral', 'NLM'] | same | max |diff| 0.08
+Very_High  Max9_meanabs             order all20 ['Gaussian', 'Bilateral', 'NLM'] | excl ['Gaussian', 'Bilateral', 'NLM'] | same | max |diff| 0.07
+Very_High  AllSphere_Mean_meanabs   order all20 ['NLM', 'Bilateral', 'Gaussian'] | excl ['NLM', 'Bilateral', 'Gaussian'] | same | max |diff| 0.01
+Very_High  AllSphere_Max_meanabs    order all20 ['Bilateral', 'NLM', 'Gaussian'] | excl ['Bilateral', 'NLM', 'Gaussian'] | same | max |diff| 0.02
+
+Ordering changes: 0 of 15
+Largest absolute change across all reported summaries: 0.26 (percent or percentage points)

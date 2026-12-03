@@ -1,0 +1,22 @@
+RIDER PHASE 03 — DICOM ANNOTATION OBJECT AUDIT
+================================================
+
+Audit date: 05-Aug-2026 11:16:54
+
+Total readable DICOM objects audited: 2231
+CT image objects: 1291
+PET image objects: 940
+DICOM segmentation objects: 0
+RT Structure Set objects: 0
+Structured Report objects: 0
+Registration objects: 0
+Presentation State objects: 0
+Key Object Selection objects: 0
+Dedicated annotation/registration findings: 0
+Images with embedded annotation flags: 0
+Unexpected non-image DICOM objects: 0
+Header read failures: 0
+Images without BurnedInAnnotation tag: 2231
+Only expected CT and PET image objects present: YES
+
+FINAL PHASE STATUS: PASS

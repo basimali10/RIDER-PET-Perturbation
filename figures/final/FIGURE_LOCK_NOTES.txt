@@ -1,0 +1,26 @@
+RIDER PHANTOM PET/CT - FINAL FIGURE LOCK
+========================================
+
+Lock created: 2026-10-04 15:28:36
+Source figure folder: I:\1.Rider Project\6.Publication_Figures\MATLAB_20261004_124647003
+Lock script: RIDER_Lock_Final_Publication_Figures.m
+
+The independent Results review required no change to the plotted scientific data.
+Final reviewer-driven figure actions were caption/traceability clarifications only.
+
+FROZEN FIGURE SEQUENCE
+1. Baseline recovery and quantitative repeatability
+2. Baseline PET/CT radiomic repeatability
+3. Registration sensitivity
+4. ROI-volume sensitivity
+5. Background-noise perturbations
+6. Paired denoising outcomes
+
+REVIEWED CLARIFICATIONS
+- Figure 4: manuscript Results explicitly cites Fig. 4D for the stated CRCmean values.
+- Figure 5: error bars explicitly identified as technical-realization SD, not confidence intervals.
+- Figure 6: caption retains acquisition-1 NLM pilot-tuning / non-independent-validation disclosure.
+
+LOCK RULE
+Do not edit files inside this LOCKED_FINAL folder.
+Any later scientifically necessary revision requires a NEW lock snapshot and manifest.

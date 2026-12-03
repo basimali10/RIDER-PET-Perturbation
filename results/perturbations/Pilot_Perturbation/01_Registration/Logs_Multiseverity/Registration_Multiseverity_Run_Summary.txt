@@ -1,0 +1,49 @@
+RIDER REGISTRATION PERTURBATION PILOT - MULTI-SEVERITY
+=======================================================
+
+Subject: 1
+Realizations per severity: 10
+Total perturbations: 30
+
+Severity design:
+Moderate : +/-2 mm translation and +/-1 deg rotation per axis
+High     : +/-4 mm translation and +/-2 deg rotation per axis
+VeryHigh : +/-6 mm translation and +/-3 deg rotation per axis
+
+Paired design: same base random vector scaled exactly 1x, 2x, 3x.
+Native PET resampled: NO
+Clean mask overwritten: NO
+Interpolation for labels: nearest-neighbor
+
+Moderate
+  N = 10
+  Translation magnitude range = 1.529 to 2.531 mm
+  Rotation-vector magnitude range = 0.642 to 1.140 deg
+  Whole-mask Dice range = 0.804301 to 0.944604
+  Whole-mask centroid displacement range = 0.552 to 3.180 mm
+
+High
+  N = 10
+  Translation magnitude range = 3.059 to 5.062 mm
+  Rotation-vector magnitude range = 1.284 to 2.280 deg
+  Whole-mask Dice range = 0.690692 to 0.829513
+  Whole-mask centroid displacement range = 2.756 to 5.025 mm
+
+VeryHigh
+  N = 10
+  Translation magnitude range = 4.588 to 7.593 mm
+  Rotation-vector magnitude range = 1.926 to 3.419 deg
+  Whole-mask Dice range = 0.557917 to 0.717189
+  Whole-mask centroid displacement range = 4.605 to 7.389 mm
+
+Saved MATLAB script:
+I:\1.Rider Project\Pilot_Perturbation\01_Registration\RIDER_Pilot_RegistrationPerturbation_Subject1_v3.m
+
+Quantitative metrics:
+I:\1.Rider Project\Pilot_Perturbation\01_Registration\QC_Multiseverity\Registration_Multiseverity_Quantitative_Metrics.xlsx
+
+Dose-response summary:
+I:\1.Rider Project\Pilot_Perturbation\01_Registration\QC_Multiseverity\Registration_Multiseverity_Dose_Response.xlsx
+
+Transform log:
+I:\1.Rider Project\Pilot_Perturbation\01_Registration\Logs_Multiseverity\Registration_Multiseverity_Transform_Log.xlsx

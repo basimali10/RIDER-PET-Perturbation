@@ -1,0 +1,4 @@
+Severity,TargetBackgroundCOV_percent,SupersededNLMFactor,OptimizedNLMFactor,RealizationsPerSubject,Subjects,OptimizedNLMImages
+Moderate,15,1,0.6,10,20,200
+High,20,1,0.7,10,20,200
+Very_High,25,1,0.8,10,20,200

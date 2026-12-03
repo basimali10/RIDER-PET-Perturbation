@@ -1,0 +1,1 @@
+FullPath,RelativePath,FileName,Extension,SizeBytes,LastModified,IsZeroByte,IsDICOMCandidate,IsDICOM,IsSuspiciousUnreadable,ReadStatus,ErrorMessage,StudyInstanceUID,SeriesInstanceUID,SOPInstanceUID,SOPClassUID,Modality,PatientID,StudyDate,SeriesDescription,SeriesNumber,InstanceNumber,Rows,Columns,NumberOfFrames

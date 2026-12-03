@@ -1,0 +1,33 @@
+RIDER PET QUANTIFICATION — FINAL CORRECTED MASKS
+=================================================
+
+Subjects: 20
+ROI labels per subject: 8
+Total ROI rows: 160
+Input unit: Bq/mL
+Reported unit: kBq/mL
+PET images modified: no
+PET masks modified: no
+Percentiles calculated: no; levels are not specified in the locked methodology.
+Derived metrics calculated: no; reserved for Stage 2.
+Repeatability calculated: no; reserved for later stage.
+
+QC
+--
+Matrix matches: 20 / 20
+Spacing matches: 20 / 20
+Affine matches: 20 / 20
+All labels present: 20 / 20
+Non-finite ROI samples: 0
+Total runtime: 3.52 seconds
+
+SUBJECT 1 SANITY CHECK
+----------------------
+Label 1 | 36 mm sphere | voxels 984 | mean 44.615707 | median 45.420123 | SD 10.072122 | min 13.331584 | max 60.976441 kBq/mL
+Label 2 | 27 mm sphere | voxels 408 | mean 40.296383 | median 39.486164 | SD 9.521973 | min 20.899352 | max 59.976387 kBq/mL
+Label 3 | 21 mm sphere | voxels 208 | mean 34.621916 | median 34.090295 | SD 8.394371 | min 20.247967 | max 53.540242 kBq/mL
+Label 4 | 16 mm sphere | voxels 88 | mean 29.046770 | median 29.925961 | SD 6.588261 | min 13.955571 | max 42.626004 kBq/mL
+Label 5 | 12 mm sphere | voxels 28 | mean 24.484210 | median 25.579788 | SD 4.407307 | min 15.857406 | max 30.879941 kBq/mL
+Label 6 | 9 mm sphere | voxels 12 | mean 20.740129 | median 20.642223 | SD 1.662555 | min 17.798713 | max 23.179496 kBq/mL
+Label 7 | 20 mm background center | voxels 190 | mean 12.581251 | median 12.692626 | SD 1.192331 | min 9.274248 | max 15.575817 kBq/mL
+Label 8 | 20 mm background other | voxels 176 | mean 13.039729 | median 13.143850 | SD 0.984725 | min 10.457018 | max 14.901205 kBq/mL

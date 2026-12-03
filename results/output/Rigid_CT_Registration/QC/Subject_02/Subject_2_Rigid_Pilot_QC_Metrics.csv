@@ -1,0 +1,4 @@
+Metric,BeforeRegistration,AfterRegistration
+NCC,NaN,0.916449672150569
+MutualInformation_bits,NaN,1.70328216838279
+MSE,NaN,255886.757432256

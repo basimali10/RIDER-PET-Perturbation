@@ -1,0 +1,87 @@
+RIDER OBJECTIVE 5B — RADIOMIC REPEATABILITY + FEATURE RANKING
+==============================================================
+
+INPUT
+-----
+Objective 5A rows: 240 / 240
+PET rows: 120 / 120
+CT rows: 120 / 120
+Finite radiomic feature values: 2880 / 2880
+
+REPEATABILITY FORMULAS
+----------------------
+Mean = arithmetic mean across 20 repeated acquisitions
+SD = sample SD across 20 repeated acquisitions
+CV(%) = 100 * SD / abs(Mean)
+wSD = sample SD across 20 repeated acquisitions
+RC95 = 1.96 * sqrt(2) * wSD
+Relative RC95(%) = 100 * RC95 / abs(Mean)
+MDC95 = 1.96 * sqrt(2) * wSD
+
+REPEATABILITY OUTPUT
+--------------------
+Modalities: 2
+Features: 12 per modality
+Sphere sizes: 6 per feature
+Repeatability rows: 144 / 144
+Rows with N=20: 144 / 144
+Mathematical QC PASS: 144 / 144
+Zero-mean rows: 0
+Undefined CV rows: 0
+
+FEATURE RANKING METHOD
+----------------------
+Primary ranking statistic: median CV across six spheres
+Secondary ranking statistic: worst-sphere CV across six spheres
+Lower CV indicates greater repeatability/stability.
+
+PET FEATURE RANKING
+-------------------
+ 1. GLRLM_ShortRunEmphasis             Median CV =     0.4883 % | Worst CV =     1.7395 % | Worst sphere = 9 mm
+ 2. FirstOrder_Entropy                 Median CV =     2.3523 % | Worst CV =    11.6522 % | Worst sphere = 9 mm
+ 3. FirstOrder_Maximum                 Median CV =     2.6450 % | Worst CV =     4.6359 % | Worst sphere = 9 mm
+ 4. FirstOrder_Mean                    Median CV =     2.9929 % | Worst CV =     5.0293 % | Worst sphere = 9 mm
+ 5. GLSZM_SmallAreaEmphasis            Median CV =     6.1692 % | Worst CV =    31.7459 % | Worst sphere = 9 mm
+ 6. GLCM_Homogeneity_IDM               Median CV =     6.5941 % | Worst CV =    21.5740 % | Worst sphere = 9 mm
+ 7. FirstOrder_Uniformity              Median CV =     8.0517 % | Worst CV =    21.4489 % | Worst sphere = 9 mm
+ 8. FirstOrder_StandardDeviation       Median CV =     8.0965 % | Worst CV =    23.5276 % | Worst sphere = 9 mm
+ 9. FirstOrder_Kurtosis                Median CV =     8.7593 % | Worst CV =    14.5577 % | Worst sphere = 12 mm
+10. GLCM_Contrast                      Median CV =    10.8499 % | Worst CV =    52.3966 % | Worst sphere = 9 mm
+11. GLCM_Correlation                   Median CV =    13.4700 % | Worst CV =   154.8261 % | Worst sphere = 9 mm
+12. FirstOrder_Skewness                Median CV =   450.3756 % | Worst CV =  2811.9139 % | Worst sphere = 16 mm
+
+CT FEATURE RANKING
+------------------
+ 1. FirstOrder_Maximum                 Median CV =     0.6097 % | Worst CV =     0.7224 % | Worst sphere = 9 mm
+ 2. FirstOrder_Mean                    Median CV =     1.7602 % | Worst CV =     5.2144 % | Worst sphere = 9 mm
+ 3. GLRLM_ShortRunEmphasis             Median CV =     2.5000 % | Worst CV =     5.4498 % | Worst sphere = 9 mm
+ 4. GLCM_Homogeneity_IDM               Median CV =     3.4127 % | Worst CV =    25.0697 % | Worst sphere = 9 mm
+ 5. FirstOrder_Uniformity              Median CV =     5.3296 % | Worst CV =    31.2808 % | Worst sphere = 9 mm
+ 6. GLSZM_SmallAreaEmphasis            Median CV =     9.4891 % | Worst CV =    30.9635 % | Worst sphere = 9 mm
+ 7. FirstOrder_Entropy                 Median CV =    10.0248 % | Worst CV =    28.6749 % | Worst sphere = 9 mm
+ 8. GLCM_Correlation                   Median CV =    10.6822 % | Worst CV =    28.9935 % | Worst sphere = 9 mm
+ 9. FirstOrder_StandardDeviation       Median CV =    18.9764 % | Worst CV =    61.2324 % | Worst sphere = 9 mm
+10. FirstOrder_Skewness                Median CV =    25.8612 % | Worst CV =    40.9578 % | Worst sphere = 9 mm
+11. GLCM_Contrast                      Median CV =    36.3880 % | Worst CV =    87.7910 % | Worst sphere = 9 mm
+12. FirstOrder_Kurtosis                Median CV =    42.2597 % | Worst CV =    70.0221 % | Worst sphere = 36 mm
+
+QC SUMMARY
+----------
+Input unique combinations: PASS
+Input finite feature values: PASS
+Repeatability row count: PASS
+All rows N=20: PASS
+Repeatability math checks: PASS
+Ranking row count: PASS
+Six sphere CV values per feature: PASS
+Ranking QC: PASS
+
+FILE SAFETY
+-----------
+Objective 5A input CSV modified: 0
+PET/CT images modified: 0
+Masks modified: 0
+Transforms/metadata modified: 0
+Runtime: 2.16 seconds
+
+FINAL OBJECTIVE 5B STATUS: PASS

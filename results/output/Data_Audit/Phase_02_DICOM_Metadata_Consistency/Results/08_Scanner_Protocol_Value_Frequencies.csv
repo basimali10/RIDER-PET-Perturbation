@@ -1,0 +1,64 @@
+Field,Value,SeriesCount
+Modality,"CT",40
+Modality,"PT",20
+SeriesRole,"CT Scout",20
+SeriesRole,"Diagnostic CT",20
+SeriesRole,"PET",20
+Manufacturer,"GE MEDICAL SYSTEMS",60
+ManufacturerModelName,"Discovery STE",60
+SoftwareVersions,"41.04",20
+SoftwareVersions,"pet_vct_hp.80",40
+StationName,"DSTE_OC0",60
+SeriesDescription,"3D FBP H10 5MIN CB04",1
+SeriesDescription,"3D FBP H10 5MIN CB05",1
+SeriesDescription,"3D FBP H10 5MIN CB06",1
+SeriesDescription,"3D FBP H10 5MIN CB07",1
+SeriesDescription,"3D FBP H10 5min cb01",1
+SeriesDescription,"3D FBP H10 5min cb02",1
+SeriesDescription,"3D FBP H10 CB08",1
+SeriesDescription,"3D FBP H10 CB09",1
+SeriesDescription,"3D FBP H10 CB10",1
+SeriesDescription,"3D FBP H10 CB11",1
+SeriesDescription,"3D FBP H10 CB12",1
+SeriesDescription,"3D FBP H10 CB13",1
+SeriesDescription,"3D FBP H10 CB14",1
+SeriesDescription,"3D FBP H10 CB15",1
+SeriesDescription,"3D FBP H10 CB16",1
+SeriesDescription,"3D FBP H10 CB17",1
+SeriesDescription,"3D FBP H10 CB18",1
+SeriesDescription,"3D FBP H10 CB19",1
+SeriesDescription,"3D FBP H10 CB20",1
+SeriesDescription,"3D FBP H10 cb03",1
+SeriesDescription,"CT 2.5MM CB07",1
+SeriesDescription,"CT 2.5MM CB08",1
+SeriesDescription,"CT 2.5MM CB09",1
+SeriesDescription,"CT 2.5MM CB10",1
+SeriesDescription,"CT 2.5MM CB15",1
+SeriesDescription,"CT 2.5MM CB16",1
+SeriesDescription,"CT 2.5MM CB17",1
+SeriesDescription,"CT 2.5MM CB18",1
+SeriesDescription,"CT 2.5MM CB19",1
+SeriesDescription,"CT 2.5MM CB20",1
+SeriesDescription,"CT 2.5mm",8
+SeriesDescription,"CT 2.5mm cb02",1
+SeriesDescription,"CT 2.5mm cb03",1
+SeriesDescription,"CT SCOUT HEAD IN",20
+ProtocolName,"1.7 SNMphantom3D",40
+ProtocolName,"SNMphantom3D",20
+ConvolutionKernel,"Rad:\hanning\10.000000 mm\Ax:\rectangle\6.500000 mm",20
+ConvolutionKernel,"SOFT",20
+ConvolutionKernel,"STANDARD",20
+PETUnits,"<MISSING>",40
+PETUnits,"BQML",20
+DecayCorrection,"<MISSING>",40
+DecayCorrection,"START",20
+CorrectedImage,"<MISSING>",40
+CorrectedImage,"DECY\ATTN\SCAT\DTIM\RAN\RADL\DCAL\SLSENS\NORM",20
+ReconstructionMethod,"3D Kinahan - Rogers",20
+ReconstructionMethod,"<MISSING>",40
+AttenuationCorrectionMethod,"<MISSING>",40
+AttenuationCorrectionMethod,"measured,, 0.096000 cm-1,",20
+ScatterCorrectionMethod,"<MISSING>",40
+ScatterCorrectionMethod,"Model Based",20
+RandomsCorrectionMethod,"<MISSING>",40
+RandomsCorrectionMethod,"SING",20

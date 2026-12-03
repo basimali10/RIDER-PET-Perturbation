@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or these ROI masks, please cite the article (details to be added on publication) and the TCIA dataset."
+title: "RIDER Phantom PET/CT: repeatability and perturbation sensitivity — code, ROI masks and results"
+type: software
+license: MIT
+authors:
+  - family-names: "Ali"
+    given-names: "Muhammad Basim"
+    affiliation: "Department of Biomedical Engineering, Air University, Islamabad, Pakistan"
+    email: "ba639330@gmail.com"
+  - family-names: "Khan"
+    given-names: "Muhammad Aleem"
+    affiliation: "Department of Nuclear Medicine, Ibn Sina Hospital, Kuwait City, Kuwait"
+    email: "draleemkhan@yahoo.com"
+    orcid: "https://orcid.org/0000-0001-5576-0304"
+  - family-names: "Fatima"
+    given-names: "Musfirah"
+    affiliation: "International Islamic Medical College, Rawalpindi, Pakistan"
+    email: "musfirahfatima46@gmail.com"
+references:
+  - type: dataset
+    title: "Data From RIDER PHANTOM PET-CT (Version 2)"
+    authors:
+      - family-names: "Muzi"
+        given-names: "P."
+      - family-names: "Wanner"
+        given-names: "M."
+      - family-names: "Kinahan"
+        given-names: "P."
+    publisher:
+      name: "The Cancer Imaging Archive"
+    year: 2015
+    doi: "10.7937/K9/TCIA.2015.8WG2KN4W"

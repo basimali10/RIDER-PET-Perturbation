@@ -1,0 +1,41 @@
+RIDER INTERNAL-SPHERE REGISTRATION QC
+======================================
+
+Fixed CT: Subject 1
+Registered CTs: Subjects 2-20
+Sphere labels: 1-6
+Method: local gradient-template normalized cross-correlation
+Search range: +/-20 mm X/Y/Z
+Search range is not a pass/fail threshold.
+No ROI propagation was performed.
+
+PER-SUBJECT SUMMARY
+-------------------
+Subject 02 | mean residual 1.762 mm | median 1.529 mm | max 2.930 mm | mean local NCC 0.58767 | min local NCC 0.53865 | boundary hits 0/6
+Subject 03 | mean residual 20.041 mm | median 20.047 mm | max 20.047 mm | mean local NCC 0.48049 | min local NCC 0.42329 | boundary hits 6/6
+Subject 04 | mean residual 20.095 mm | median 20.093 mm | max 20.151 mm | mean local NCC 0.63116 | min local NCC 0.51766 | boundary hits 6/6
+Subject 05 | mean residual 20.196 mm | median 20.198 mm | max 20.290 mm | mean local NCC 0.45296 | min local NCC 0.38517 | boundary hits 6/6
+Subject 06 | mean residual 20.145 mm | median 20.122 mm | max 20.232 mm | mean local NCC 0.45156 | min local NCC 0.40134 | boundary hits 6/6
+Subject 07 | mean residual 20.019 mm | median 20.012 mm | max 20.058 mm | mean local NCC 0.46131 | min local NCC 0.38600 | boundary hits 6/6
+Subject 08 | mean residual 20.345 mm | median 20.342 mm | max 20.473 mm | mean local NCC 0.41820 | min local NCC 0.29262 | boundary hits 6/6
+Subject 09 | mean residual 20.027 mm | median 20.018 mm | max 20.058 mm | mean local NCC 0.42136 | min local NCC 0.33412 | boundary hits 6/6
+Subject 10 | mean residual 10.625 mm | median 10.231 mm | max 12.686 mm | mean local NCC 0.55307 | min local NCC 0.47498 | boundary hits 0/6
+Subject 11 | mean residual 0.911 mm | median 0.684 mm | max 1.367 mm | mean local NCC 0.59264 | min local NCC 0.50867 | boundary hits 0/6
+Subject 12 | mean residual 20.107 mm | median 20.111 mm | max 20.198 mm | mean local NCC 0.42076 | min local NCC 0.35822 | boundary hits 6/6
+Subject 13 | mean residual 20.008 mm | median 20.012 mm | max 20.012 mm | mean local NCC 0.41524 | min local NCC 0.37800 | boundary hits 6/6
+Subject 14 | mean residual 20.347 mm | median 20.301 mm | max 20.519 mm | mean local NCC 0.45522 | min local NCC 0.39117 | boundary hits 6/6
+Subject 15 | mean residual 20.021 mm | median 20.012 mm | max 20.058 mm | mean local NCC 0.42059 | min local NCC 0.36404 | boundary hits 6/6
+Subject 16 | mean residual 20.151 mm | median 20.151 mm | max 20.209 mm | mean local NCC 0.45158 | min local NCC 0.38736 | boundary hits 6/6
+Subject 17 | mean residual 11.279 mm | median 11.283 mm | max 12.519 mm | mean local NCC 0.51613 | min local NCC 0.44734 | boundary hits 0/6
+Subject 18 | mean residual 7.903 mm | median 7.895 mm | max 8.099 mm | mean local NCC 0.56458 | min local NCC 0.50799 | boundary hits 0/6
+Subject 19 | mean residual 12.741 mm | median 12.741 mm | max 12.814 mm | mean local NCC 0.57681 | min local NCC 0.46315 | boundary hits 0/6
+Subject 20 | mean residual 7.442 mm | median 7.442 mm | max 8.270 mm | mean local NCC 0.57251 | min local NCC 0.47985 | boundary hits 0/6
+
+PER-SPHERE SUMMARY
+------------------
+Label 1 | 36 mm sphere | mean residual 15.632 mm | median 20.012 mm | max 20.473 mm | mean local NCC 0.46246 | min local NCC 0.38600
+Label 2 | 27 mm sphere | mean residual 15.501 mm | median 20.012 mm | max 20.290 mm | mean local NCC 0.45882 | min local NCC 0.38736
+Label 3 | 21 mm sphere | mean residual 15.645 mm | median 20.023 mm | max 20.290 mm | mean local NCC 0.46062 | min local NCC 0.38082
+Label 4 | 16 mm sphere | mean residual 15.322 mm | median 20.012 mm | max 20.473 mm | mean local NCC 0.56592 | min local NCC 0.44708
+Label 5 | 12 mm sphere | mean residual 15.403 mm | median 20.012 mm | max 20.519 mm | mean local NCC 0.56578 | min local NCC 0.44254
+Label 6 | 9 mm sphere | mean residual 15.392 mm | median 20.012 mm | max 20.473 mm | mean local NCC 0.46866 | min local NCC 0.29262

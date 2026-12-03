@@ -1,0 +1,21 @@
+RIDER TARGETED RIGID CORRECTION — SUBJECTS 8, 16, 20
+======================================================
+
+Correction consensus: labels 1-5 only
+Final validation: labels 1-6
+Correction search: +/- 7.0 mm XY, +/- 10.0 mm Z
+Final QC search: +/- 5.0 mm XY, +/- 7.5 mm Z
+Search windows are not pass/fail thresholds.
+Final transform: rigid only
+Scaling: no
+Deformable registration: no
+ROI propagation: not performed
+PET processing: not performed
+
+Subject 08 | correction XYZ  -0.000  +0.684  +5.000 mm | final internal mean 0.965 mm | max 1.529 mm | NCC 0.88713 -> 0.84720 | Dice 0.95628 -> 0.93787 | runtime 18.58 s
+Subject 16 | correction XYZ  -0.000  -0.000  -0.000 mm | final internal mean 0.456 mm | max 0.684 mm | NCC 0.87617 -> 0.87617 | Dice 0.94840 -> 0.94840 | runtime 15.89 s
+Subject 20 | correction XYZ  -0.684  -0.684  -5.000 mm | final internal mean 1.382 mm | max 2.680 mm | NCC 0.79732 -> 0.84227 | Dice 0.92171 -> 0.93635 | runtime 15.86 s
+
+Total runtime: 54.45 seconds
+Canonical registered CTs for Subjects 8,16,20 were replaced.
+Their _InternalSphereCorrected.mat transforms were updated.

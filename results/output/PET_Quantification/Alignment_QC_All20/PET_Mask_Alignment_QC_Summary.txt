@@ -1,0 +1,39 @@
+RIDER ALL-20 PET/MASK ALIGNMENT QC
+==================================
+
+Subjects: 20
+Hot-sphere labels per subject: 6
+Total alignment measurements: 120
+No arbitrary pass/fail threshold was imposed.
+
+PER-SUBJECT SUMMARY
+-------------------
+Subject 01 | mean displacement 1.710 mm | max displacement 2.254 mm | mean captured 36.38% | minimum captured 16.39%
+Subject 02 | mean displacement 3.023 mm | max displacement 3.853 mm | mean captured 40.36% | minimum captured 18.96%
+Subject 03 | mean displacement 9.604 mm | max displacement 16.638 mm | mean captured 5.12% | minimum captured 0.15%
+Subject 04 | mean displacement 9.895 mm | max displacement 15.844 mm | mean captured 5.77% | minimum captured 1.23%
+Subject 05 | mean displacement 9.455 mm | max displacement 16.803 mm | mean captured 4.91% | minimum captured 0.17%
+Subject 06 | mean displacement 9.425 mm | max displacement 16.718 mm | mean captured 4.50% | minimum captured 0.54%
+Subject 07 | mean displacement 11.189 mm | max displacement 17.355 mm | mean captured 4.19% | minimum captured 0.54%
+Subject 08 | mean displacement 9.590 mm | max displacement 16.165 mm | mean captured 6.07% | minimum captured 0.76%
+Subject 09 | mean displacement 9.750 mm | max displacement 17.227 mm | mean captured 4.25% | minimum captured 0.00%
+Subject 10 | mean displacement 6.179 mm | max displacement 7.693 mm | mean captured 20.02% | minimum captured 3.15%
+Subject 11 | mean displacement 1.824 mm | max displacement 2.491 mm | mean captured 41.44% | minimum captured 22.13%
+Subject 12 | mean displacement 9.456 mm | max displacement 16.744 mm | mean captured 5.29% | minimum captured 1.06%
+Subject 13 | mean displacement 10.315 mm | max displacement 16.842 mm | mean captured 4.99% | minimum captured 1.47%
+Subject 14 | mean displacement 10.675 mm | max displacement 17.351 mm | mean captured 5.64% | minimum captured 1.14%
+Subject 15 | mean displacement 9.195 mm | max displacement 15.567 mm | mean captured 5.70% | minimum captured 1.59%
+Subject 16 | mean displacement 9.333 mm | max displacement 16.277 mm | mean captured 5.40% | minimum captured 1.40%
+Subject 17 | mean displacement 7.752 mm | max displacement 9.695 mm | mean captured 19.48% | minimum captured 0.00%
+Subject 18 | mean displacement 5.201 mm | max displacement 6.269 mm | mean captured 31.67% | minimum captured 11.52%
+Subject 19 | mean displacement 8.130 mm | max displacement 10.058 mm | mean captured 16.01% | minimum captured 0.62%
+Subject 20 | mean displacement 5.787 mm | max displacement 7.012 mm | mean captured 28.41% | minimum captured 4.77%
+
+PER-LABEL SUMMARY
+-----------------
+Label 1 | 36 mm sphere | mean displacement 12.088 mm | max displacement 17.355 mm | mean captured 28.47% | minimum captured 12.71%
+Label 2 | 27 mm sphere | mean displacement 11.778 mm | max displacement 17.227 mm | mean captured 20.50% | minimum captured 3.87%
+Label 3 | 21 mm sphere | mean displacement 10.505 mm | max displacement 15.883 mm | mean captured 14.07% | minimum captured 0.58%
+Label 4 | 16 mm sphere | mean displacement 6.922 mm | max displacement 10.772 mm | mean captured 11.67% | minimum captured 1.29%
+Label 5 | 12 mm sphere | mean displacement 3.248 mm | max displacement 6.646 mm | mean captured 7.21% | minimum captured 0.15%
+Label 6 | 9 mm sphere | mean displacement 2.706 mm | max displacement 6.056 mm | mean captured 6.77% | minimum captured 0.00%

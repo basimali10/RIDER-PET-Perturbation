@@ -1,0 +1,47 @@
+RIDER NATIVE CT -> NATIVE PET GRID QC — ALL 20
+===============================================
+
+CT source: same-subject native CT.
+PET grid: same-subject native PET.
+Mapping: PET intrinsic -> world -> native CT intrinsic.
+CT interpolation: linear.
+Rigid transform reapplied: no.
+Native PET files modified: no.
+Corrected PET-space ROI masks modified: no.
+No arbitrary numerical pass/fail threshold for MI/coverage.
+
+Subject 01 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.055878 bits | runtime 7.78 s
+Subject 02 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.132245 bits | runtime 2.97 s
+Subject 03 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.127863 bits | runtime 3.50 s
+Subject 04 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.101176 bits | runtime 3.61 s
+Subject 05 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.119897 bits | runtime 3.94 s
+Subject 06 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.161184 bits | runtime 2.92 s
+Subject 07 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.089722 bits | runtime 2.22 s
+Subject 08 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.111407 bits | runtime 2.38 s
+Subject 09 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.096638 bits | runtime 2.35 s
+Subject 10 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.187792 bits | runtime 2.35 s
+Subject 11 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.067362 bits | runtime 1.99 s
+Subject 12 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.089836 bits | runtime 2.01 s
+Subject 13 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.103323 bits | runtime 2.01 s
+Subject 14 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.111466 bits | runtime 2.11 s
+Subject 15 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.152437 bits | runtime 2.07 s
+Subject 16 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.081876 bits | runtime 1.97 s
+Subject 17 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.162592 bits | runtime 1.99 s
+Subject 18 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.138597 bits | runtime 1.99 s
+Subject 19 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.151920 bits | runtime 2.01 s
+Subject 20 | matrix 1 | spacing 1 | affine 1 | PET-grid CT coverage 98.4436% | min ROI coverage 100.0000% | all ROIs fully covered 1 | PET/CT MI 1.149373 bits | runtime 2.00 s
+
+OVERALL
+Matrix matches: 20 / 20
+Spacing matches: 20 / 20
+Affine matches: 20 / 20
+Mean PET-grid CT coverage: 98.4436%
+Minimum PET-grid CT coverage: 98.4436%
+Minimum ROI CT coverage across all labels: 100.0000%
+Subjects with all ROI voxels fully CT-covered: 20 / 20
+Mean PET/CT MI: 1.119629 bits
+Old rigid CT-on-PET deleted from CT folders: 0
+Old rigid CT-on-PET deleted from PET folders: 19
+Total runtime: 55.69 seconds
+
+Native PET and corrected PET masks were not modified.

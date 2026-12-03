@@ -1,0 +1,41 @@
+RIDER PET ALL INTEGER PERCENTILES — P0 TO P100
+================================================
+
+Subjects included: 20 / 20
+ROI labels per subject: 8 / 8
+Total subject-ROI rows: 160
+Percentile levels per ROI: 101
+Percentiles calculated: P0, P1, P2, ... P99, P100
+Total long-format percentile rows: 16160
+Output unit: kBq/mL
+
+INTERPRETATION
+--------------
+P0 = minimum ROI activity concentration.
+P50 = median ROI activity concentration.
+P100 = maximum ROI activity concentration.
+P1-P99 characterize the complete integer-percentile distribution.
+
+ROI LABELS
+----------
+Label 1 = 36 mm hot sphere
+Label 2 = 27 mm hot sphere
+Label 3 = 21 mm hot sphere
+Label 4 = 16 mm hot sphere
+Label 5 = 12 mm hot sphere
+Label 6 = 9 mm hot sphere
+Label 7 = 20 mm central background
+Label 8 = 20 mm other background
+
+QC
+--
+Finite percentile vectors: 160 / 160
+P0 equals ROI minimum: 160 / 160
+P50 equals ROI median: 160 / 160
+P100 equals ROI maximum: 160 / 160
+Wide output rows: 160 / 160
+Long output rows: 16160 / 16160
+PET images modified: 0
+PET masks modified: 0
+CT/registration/metadata files modified: 0
+Runtime: 2.15 seconds

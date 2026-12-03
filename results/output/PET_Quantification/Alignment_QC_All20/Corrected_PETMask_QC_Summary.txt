@@ -1,0 +1,50 @@
+RIDER CORRECTED CT-DERIVED ROI MASK -> NATIVE PET QC
+=====================================================
+
+Subjects: 1-20
+PET images retained in native acquisition space.
+PET voxel intensities were not modified or resampled.
+Mask interpolation: nearest-neighbor only.
+Mapping: PET intrinsic -> world -> native CT intrinsic.
+Subjects 2-20 source: corrected native-CT propagated masks.
+Subject 1 source: locked labeled reference mask.
+Required labels: 1-8.
+No arbitrary numerical centroid/volume pass threshold imposed.
+
+PER-SUBJECT QC
+--------------
+Subject 01 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.076 mm | max centroid 0.323 mm | mean abs volume diff 9.37% | max abs volume diff 24.13% | runtime 4.25 s
+Subject 02 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.302 mm | max centroid 0.769 mm | mean abs volume diff 5.61% | max abs volume diff 24.13% | runtime 2.35 s
+Subject 03 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.240 mm | max centroid 0.419 mm | mean abs volume diff 8.54% | max abs volume diff 26.45% | runtime 2.02 s
+Subject 04 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.358 mm | max centroid 0.722 mm | mean abs volume diff 5.43% | max abs volume diff 11.48% | runtime 1.81 s
+Subject 05 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.181 mm | max centroid 0.628 mm | mean abs volume diff 4.35% | max abs volume diff 11.48% | runtime 2.18 s
+Subject 06 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.333 mm | max centroid 0.652 mm | mean abs volume diff 4.83% | max abs volume diff 12.69% | runtime 1.97 s
+Subject 07 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.373 mm | max centroid 0.614 mm | mean abs volume diff 3.30% | max abs volume diff 6.99% | runtime 2.15 s
+Subject 08 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.410 mm | max centroid 1.001 mm | mean abs volume diff 4.84% | max abs volume diff 12.46% | runtime 1.79 s
+Subject 09 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.439 mm | max centroid 1.081 mm | mean abs volume diff 4.02% | max abs volume diff 11.48% | runtime 1.84 s
+Subject 10 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.328 mm | max centroid 1.070 mm | mean abs volume diff 2.89% | max abs volume diff 5.92% | runtime 1.75 s
+Subject 11 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.394 mm | max centroid 0.860 mm | mean abs volume diff 3.95% | max abs volume diff 11.48% | runtime 1.79 s
+Subject 12 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.366 mm | max centroid 0.841 mm | mean abs volume diff 5.38% | max abs volume diff 12.46% | runtime 1.76 s
+Subject 13 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.375 mm | max centroid 0.635 mm | mean abs volume diff 5.56% | max abs volume diff 12.46% | runtime 1.77 s
+Subject 14 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.263 mm | max centroid 0.561 mm | mean abs volume diff 6.48% | max abs volume diff 26.07% | runtime 1.76 s
+Subject 15 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.311 mm | max centroid 0.722 mm | mean abs volume diff 5.72% | max abs volume diff 11.48% | runtime 1.94 s
+Subject 16 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.408 mm | max centroid 0.991 mm | mean abs volume diff 4.38% | max abs volume diff 11.48% | runtime 1.74 s
+Subject 17 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.115 mm | max centroid 0.172 mm | mean abs volume diff 11.62% | max abs volume diff 49.42% | runtime 1.78 s
+Subject 18 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.310 mm | max centroid 0.535 mm | mean abs volume diff 8.43% | max abs volume diff 26.45% | runtime 1.87 s
+Subject 19 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.193 mm | max centroid 0.627 mm | mean abs volume diff 6.67% | max abs volume diff 24.13% | runtime 1.90 s
+Subject 20 | matrix 1 | spacing 1 | affine 1 | labels 1 | mean centroid 0.307 mm | max centroid 0.636 mm | mean abs volume diff 8.80% | max abs volume diff 26.07% | runtime 1.87 s
+
+OVERALL QC
+----------
+Matrix matches: 20 / 20
+Spacing matches: 20 / 20
+Affine matches: 20 / 20
+All labels 1-8 present: 20 / 20
+Mean centroid displacement across all labels: 0.3040 mm
+Maximum centroid displacement across all labels: 1.0807 mm
+Mean absolute CT-to-PET ROI volume difference: 6.008 %
+Maximum absolute CT-to-PET ROI volume difference: 49.419 %
+Existing canonical PET masks replaced: 1 / 20
+Total runtime: 42.90 seconds
+
+PET quantitative statistics were NOT calculated.

@@ -1,0 +1,12 @@
+RelativeInputPath,Bytes,Modified
+3.Output\PET_Quantification\Batch_All20\Corrected_PET_Derived_Metrics_All20.csv,49651,23-Aug-2026 10:32:02
+3.Output\PET_Quantification\Batch_All20\Corrected_PET_Background_Metrics_All20.csv,5127,23-Aug-2026 10:32:02
+3.Output\PET_Quantification\Batch_All20\Corrected_PET_Repeatability_BySphere_AllMetrics.csv,17824,23-Aug-2026 10:41:09
+3.Output\Radiomics Extraction\Objective5_MATLAB_Radiomics_Features_All20.csv,63757,23-Aug-2026 14:43:11
+3.Output\Radiomics Extraction\Objective5_MATLAB_Radiomics_Repeatability_BySphere_AllFeatures.csv,23355,23-Aug-2026 15:09:07
+5.Perturbations\Registration Perturbation Batch\Results\Registration_AllSubjects_Quantitative_Metrics.xlsx,1728254,28-Aug-2026 11:22:12
+5.Perturbations\ROI_Perturbation_Batch\Results\ROI_AllSubjects_Quantitative_Metrics.xlsx,5090687,28-Aug-2026 15:11:10
+5.Perturbations\Noise_Perturbation_Batch\Results\Noise_AllSubjects_Quantitative_Metrics.xlsx,1751469,28-Aug-2026 20:58:55
+5.Perturbations\Noise_Perturbation_Batch\Results\Noise_AllSubjects_Background_Metrics.xlsx,128678,28-Aug-2026 20:58:57
+5.Perturbations\Denoising_Perturbation_Batch\Results\Denoising_AllSubjects_Quantitative_Metrics.csv,12520833,02-Sep-2026 20:34:51
+5.Perturbations\Denoising_Perturbation_Batch\Results\Denoising_AllSubjects_Background_Metrics.csv,780131,02-Sep-2026 20:34:51

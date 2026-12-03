@@ -1,0 +1,43 @@
+# Original TCIA images and all derived image volumes are not redistributed
+*.dcm
+*_CT.nii.gz
+*_PET.nii.gz
+*_CT_Rigid_To_Subject1.nii.gz
+*_CT_Resampled_To_NativePET.nii.gz
+*_Noise_*_PET.nii.gz
+*Denoised*.nii.gz
+Raw data/
+1.Raw data/
+# ...but keep the ROI masks shared in data/masks/
+!data/masks/**
+!*ReferenceMask*.nii.gz
+!*ReferenceROI*.nii.gz
+
+# Copyrighted literature and manuscript drafts
+relevant articles/
+*.docx
+*.doc
+
+# MATLAB workspaces and autosaves
+*Workspace.mat
+*.asv
+*.mlx~
+slprj/
+
+# Large uncompressed figure exports (PDF and PNG versions are kept)
+*.tif
+*.tiff
+* - Copy.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+
+# Transfer archives
+*.zip
+
+# Local regeneration runs of the figure script
+figures/REGENERATED_*/

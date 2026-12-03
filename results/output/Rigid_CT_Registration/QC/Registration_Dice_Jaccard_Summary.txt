@@ -1,0 +1,37 @@
+RIDER RIGID-CT DICE + JACCARD QC
+=================================
+
+Reference: Subject 1 CT
+Registered CTs: Subjects 2-20
+Binary-mask rule: CT > -500.0 HU, largest 26-connected component
+Interpretation: gross whole-phantom overlap only.
+Internal sphere alignment is not established by this metric alone.
+No arbitrary pass/fail threshold was imposed.
+
+Subject 02 | Dice 0.96593294 | Jaccard 0.93411055 | Volume diff -6.431 %
+Subject 03 | Dice 0.95804280 | Jaccard 0.91946463 | Volume diff -7.985 %
+Subject 04 | Dice 0.95756433 | Jaccard 0.91858363 | Volume diff -7.996 %
+Subject 05 | Dice 0.96604336 | Jaccard 0.93431709 | Volume diff -6.442 %
+Subject 06 | Dice 0.95724422 | Jaccard 0.91799465 | Volume diff -8.002 %
+Subject 07 | Dice 0.96130860 | Jaccard 0.92549972 | Volume diff -7.443 %
+Subject 08 | Dice 0.95629395 | Jaccard 0.91624836 | Volume diff -8.083 %
+Subject 09 | Dice 0.95793924 | Jaccard 0.91927388 | Volume diff -8.009 %
+Subject 10 | Dice 0.97935708 | Jaccard 0.95954919 | Volume diff -3.863 %
+Subject 11 | Dice 0.97451726 | Jaccard 0.95030099 | Volume diff -4.891 %
+Subject 12 | Dice 0.95732287 | Jaccard 0.91813931 | Volume diff -8.014 %
+Subject 13 | Dice 0.96616635 | Jaccard 0.93454720 | Volume diff -6.545 %
+Subject 14 | Dice 0.95116264 | Jaccard 0.90687334 | Volume diff -9.083 %
+Subject 15 | Dice 0.95803460 | Jaccard 0.91944953 | Volume diff -8.012 %
+Subject 16 | Dice 0.95076907 | Jaccard 0.90615806 | Volume diff -9.182 %
+Subject 17 | Dice 0.98278226 | Jaccard 0.96614739 | Volume diff -3.340 %
+Subject 18 | Dice 0.98078169 | Jaccard 0.96228814 | Volume diff -3.495 %
+Subject 19 | Dice 0.99050914 | Jaccard 0.98119674 | Volume diff -1.765 %
+Subject 20 | Dice 0.96489569 | Jaccard 0.93217241 | Volume diff -6.531 %
+
+SUMMARY
+Mean Dice    : 0.96508779
+Minimum Dice : 0.95076907
+Maximum Dice : 0.99050914
+Mean Jaccard : 0.93275341
+Min Jaccard  : 0.90615806
+Max Jaccard  : 0.98119674

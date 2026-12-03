@@ -1,0 +1,53 @@
+RIDER CORRECTED FAST RIGID REGISTRATION BATCH
+==============================================
+
+Fixed/reference: Subject 1 CT
+Subjects rerun: 2-20
+Final transform: rigid only
+Scaling: no
+Deformable registration: no
+Slow imregtform rerun: no
+Internal refinement: median X/Y/Z residual across six CT spheres
+XY search window: +/- 10.0 mm
+Z search window: +/- 40.0 mm
+Search windows are not pass/fail thresholds.
+Existing registered CTs: deleted/replaced subject by subject
+Original transform MATs: preserved
+Corrected transform MATs: _InternalSphereCorrected.mat
+ROI propagation: not performed
+PET processing: not performed
+
+PER-SUBJECT SUMMARY
+-------------------
+Subject 02 | correction XYZ  -1.367  -0.684  -0.000 mm | internal mean 2.229 -> 0.417 mm | max 2.930 -> 2.500 mm | NCC 0.91645 -> 0.90722 | Dice 0.96593 -> 0.96128 | runtime 18.34 s
+Subject 03 | correction XYZ  -0.000  +1.367 +21.250 mm | internal mean 21.709 -> 1.250 mm | max 27.508 -> 2.500 mm | NCC 0.84202 -> 0.88725 | Dice 0.95804 -> 0.95380 | runtime 15.67 s
+Subject 04 | correction XYZ  -1.367  -1.709 +21.250 mm | internal mean 21.778 -> 1.556 mm | max 25.093 -> 2.592 mm | NCC 0.83803 -> 0.85674 | Dice 0.95756 -> 0.94236 | runtime 15.09 s
+Subject 05 | correction XYZ  -0.342  +2.393 +23.750 mm | internal mean 24.929 -> 1.220 mm | max 27.745 -> 2.680 mm | NCC 0.86537 -> 0.85452 | Dice 0.96604 -> 0.94146 | runtime 14.92 s
+Subject 06 | correction XYZ  -1.709  -1.367 +22.500 mm | internal mean 22.206 -> 1.540 mm | max 25.121 -> 2.592 mm | NCC 0.83847 -> 0.85592 | Dice 0.95724 -> 0.94198 | runtime 15.46 s
+Subject 07 | correction XYZ  -0.684  -0.000 +22.500 mm | internal mean 22.510 -> 0.833 mm | max 22.510 -> 2.500 mm | NCC 0.85177 -> 0.88462 | Dice 0.96131 -> 0.95312 | runtime 16.54 s
+Subject 08 | correction XYZ  -1.709  +2.393 +17.500 mm | internal mean 23.430 -> 4.360 mm | max 33.907 -> 5.361 mm | NCC 0.83413 -> 0.88713 | Dice 0.95629 -> 0.95628 | runtime 20.32 s
+Subject 09 | correction XYZ  -0.684  +0.684 +22.500 mm | internal mean 22.101 -> 1.061 mm | max 22.521 -> 2.500 mm | NCC 0.84235 -> 0.86629 | Dice 0.95794 -> 0.94664 | runtime 17.41 s
+Subject 10 | correction XYZ  -1.709  +0.684 +10.000 mm | internal mean 12.787 -> 0.228 mm | max 20.835 -> 0.684 mm | NCC 0.93394 -> 0.84956 | Dice 0.97936 -> 0.93997 | runtime 17.63 s
+Subject 11 | correction XYZ  -0.000  +0.684  -1.250 mm | internal mean 5.636 -> 1.250 mm | max 22.510 -> 2.500 mm | NCC 0.93953 -> 0.94632 | Dice 0.97452 -> 0.97712 | runtime 19.31 s
+Subject 12 | correction XYZ  -2.051  -0.000 +22.500 mm | internal mean 22.588 -> 1.108 mm | max 25.084 -> 2.500 mm | NCC 0.83897 -> 0.85624 | Dice 0.95732 -> 0.94223 | runtime 16.46 s
+Subject 13 | correction XYZ  -0.000  -0.000 +22.500 mm | internal mean 22.502 -> 0.114 mm | max 22.510 -> 0.684 mm | NCC 0.86778 -> 0.87533 | Dice 0.96617 -> 0.95127 | runtime 15.74 s
+Subject 14 | correction XYZ  -0.342  -2.393 +21.250 mm | internal mean 21.208 -> 2.688 mm | max 27.720 -> 3.511 mm | NCC 0.81863 -> 0.87645 | Dice 0.95116 -> 0.94972 | runtime 16.45 s
+Subject 15 | correction XYZ  -0.000  +0.684 +22.500 mm | internal mean 22.927 -> 0.417 mm | max 25.009 -> 2.500 mm | NCC 0.84263 -> 0.86878 | Dice 0.95803 -> 0.94776 | runtime 16.86 s
+Subject 16 | correction XYZ  -1.367  +1.709 +22.500 mm | internal mean 25.171 -> 4.094 mm | max 40.378 -> 22.510 mm | NCC 0.81800 -> 0.87617 | Dice 0.95077 -> 0.94840 | runtime 15.37 s
+Subject 17 | correction XYZ  +0.342  +0.684 +11.250 mm | internal mean 14.610 -> 0.578 mm | max 32.507 -> 2.500 mm | NCC 0.94501 -> 0.84311 | Dice 0.98278 -> 0.93903 | runtime 19.21 s
+Subject 18 | correction XYZ  -1.367  +1.709  +5.000 mm | internal mean 10.002 -> 1.811 mm | max 30.039 -> 2.592 mm | NCC 0.93965 -> 0.89757 | Dice 0.98078 -> 0.95838 | runtime 18.37 s
+Subject 19 | correction XYZ  -0.000  -2.393 +12.500 mm | internal mean 12.343 -> 0.774 mm | max 15.263 -> 2.592 mm | NCC 0.94159 -> 0.87979 | Dice 0.99051 -> 0.95009 | runtime 17.69 s
+Subject 20 | correction XYZ  -1.025  -2.734 +10.000 mm | internal mean 15.982 -> 4.376 mm | max 41.384 -> 5.228 mm | NCC 0.90071 -> 0.79732 | Dice 0.96490 -> 0.92171 | runtime 16.75 s
+
+OVERALL
+-------
+Mean internal residual before : 18.2447 mm
+Mean internal residual after  : 1.5618 mm
+Maximum internal residual after across all subjects: 22.5104 mm
+Mean NCC before : 0.874476
+Mean NCC after  : 0.871912
+Mean Dice before: 0.965088
+Mean Dice after : 0.948557
+Mean Jaccard before: 0.932753
+Mean Jaccard after : 0.902353
+Total batch runtime: 328.20 seconds

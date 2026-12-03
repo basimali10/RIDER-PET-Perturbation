@@ -1,0 +1,34 @@
+RIDER PUBLICATION FIGURES - MATLAB DATA-DERIVED OUTPUTS
+Generated: 2026-10-04 12:47:27
+MATLAB: 24.1.0 (R2024a)
+Canvas width: 180 mm; TIFF resolution: 600 dpi.
+Six numbered figures; 16 panels in total.
+Layout: reserved external series keys, balanced typography, 2-by-2 ROI panels.
+Preview revision 2026-10-04: larger three-panel gaps, shared x labels, marker-edge padding.
+Figure 5A target and achieved symbols have small horizontal offsets for visibility only.
+Independent review: Figure 4 endpoints named; Figure 5A mean +/-1 SD; Figure 6 pilot/residual definitions.
+FIG export is optional and disabled by default; a FIG metadata error cannot abort PDF/TIFF/PNG exports.
+PASS: expected row counts, unique keys, acquisitions 1-20, balanced realization counts.
+PASS: baseline agreement, sample-SD/COV checks, all 144 radiomic summary checks.
+PASS: plotted activity/CRC deltas recomputed from matching clean acquisition.
+PASS: all filters use matching noisy seeds/keys (exact comparison).
+PASS: noisy endpoint values agree between branches within float32 storage precision.
+Cross-branch stored-noise bound: abs(A-B) <= eps(single)*(1+abs(B)); other checks retain 1e-8.
+The noise branch reports pre-save double values; denoising reads the saved float32 Bq/mL NIfTI.
+Stored_Noisy_Input_Comparison.csv records the measured cross-branch differences.
+PASS: final NLM factors 0.60/0.70/0.80 and noise targets 15/20/25 percent.
+These checks verify the supplied summary files, not source-DICOM fidelity or all upstream QC.
+Baseline SD: sample SD across 20 repeated acquisitions of ONE physical phantom.
+Noise SD: sample SD across 200 nested technical realizations per severity.
+Remaining perturbation/denoising plots: arithmetic means, with no dispersion bars.
+MeanAbs: arithmetic mean of absolute realization-level changes, not abs(mean change).
+Relative changes: 100*(new-reference)/abs(reference). CRC differences: percentage points.
+Relative radiomic heatmaps contain eight positive features per modality.
+Use native-unit SD/RC95 for signed features and HU-offset-sensitive CT intensity measures.
+MDC95 in imported tables duplicates RC95 and must not be reported as a separate endpoint.
+Numerical_Summaries contains supporting values, not automatically selected manuscript tables.
+No hypothesis tests, independent-subject confidence intervals or radiomic perturbation claims.
+Before submission: inspect every PDF and PNG for clipped labels, overlaps and readability.
+Figure_Legends.txt is the separate caption section; copy it into the manuscript after references.
+Upload Figure_1.pdf through Figure_6.pdf as preferred graph artwork.
+If the full manuscript has earlier figures, renumber these files, captions and citations together.

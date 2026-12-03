@@ -1,0 +1,58 @@
+RIDER ROI PROPAGATION QC — FINAL CORRECTED REGISTRATION
+========================================================
+
+Reference CT: Subject 1
+Reference mask: I:\1.Rider Project\Raw data\Subject 1\CT\Reference Roi.nii.gz
+Subjects propagated: 2-20
+Output: Subject_N_ReferenceMask_On_NativeCT.nii.gz
+Interpolation: nearest-neighbor
+Transform: final corrected rigid inverse, fixed -> native CT
+ROI labels: 1-8
+No arbitrary pass/fail threshold imposed.
+
+OLD MASK HANDLING
+-----------------
+Old Subject_N_ReferenceMask_On_RigidCT.nii.gz deleted when present.
+Old Subject_N_ReferenceMask_On_NativeCT.nii.gz replaced when present.
+Old Subject_N_ReferenceMask_On_PET.nii.gz deleted for Subjects 2-20 when present.
+Subject 1 reference mask was not modified.
+
+PER-SUBJECT QC
+--------------
+Subject 02 | whole Dice 0.999772 | Jaccard 0.999544 | mean label Dice 0.999763 | min label Dice 0.999152 | mean centroid 0.003 mm | max centroid 0.008 mm | geometry 1 | labels 1 | runtime 4.39 s
+Subject 03 | whole Dice 0.999795 | Jaccard 0.999589 | mean label Dice 0.999910 | min label Dice 0.999639 | mean centroid 0.001 mm | max centroid 0.005 mm | geometry 1 | labels 1 | runtime 2.99 s
+Subject 04 | whole Dice 0.999863 | Jaccard 0.999726 | mean label Dice 0.999831 | min label Dice 0.999435 | mean centroid 0.002 mm | max centroid 0.011 mm | geometry 1 | labels 1 | runtime 2.69 s
+Subject 05 | whole Dice 0.999521 | Jaccard 0.999042 | mean label Dice 0.999454 | min label Dice 0.998693 | mean centroid 0.005 mm | max centroid 0.009 mm | geometry 1 | labels 1 | runtime 2.74 s
+Subject 06 | whole Dice 0.999441 | Jaccard 0.998882 | mean label Dice 0.998986 | min label Dice 0.996089 | mean centroid 0.012 mm | max centroid 0.042 mm | geometry 1 | labels 1 | runtime 2.81 s
+Subject 07 | whole Dice 1.000000 | Jaccard 1.000000 | mean label Dice 1.000000 | min label Dice 1.000000 | mean centroid 0.000 mm | max centroid 0.000 mm | geometry 1 | labels 1 | runtime 2.50 s
+Subject 08 | whole Dice 0.999760 | Jaccard 0.999521 | mean label Dice 0.999755 | min label Dice 0.999293 | mean centroid 0.003 mm | max centroid 0.007 mm | geometry 1 | labels 1 | runtime 2.43 s
+Subject 09 | whole Dice 0.999886 | Jaccard 0.999772 | mean label Dice 0.999783 | min label Dice 0.998914 | mean centroid 0.002 mm | max centroid 0.011 mm | geometry 1 | labels 1 | runtime 2.40 s
+Subject 10 | whole Dice 1.000000 | Jaccard 1.000000 | mean label Dice 1.000000 | min label Dice 1.000000 | mean centroid 0.000 mm | max centroid 0.000 mm | geometry 1 | labels 1 | runtime 2.46 s
+Subject 11 | whole Dice 0.999920 | Jaccard 0.999840 | mean label Dice 0.999931 | min label Dice 0.999518 | mean centroid 0.001 mm | max centroid 0.003 mm | geometry 1 | labels 1 | runtime 2.40 s
+Subject 12 | whole Dice 0.999977 | Jaccard 0.999954 | mean label Dice 0.999931 | min label Dice 0.999450 | mean centroid 0.001 mm | max centroid 0.007 mm | geometry 1 | labels 1 | runtime 2.40 s
+Subject 13 | whole Dice 1.000000 | Jaccard 1.000000 | mean label Dice 1.000000 | min label Dice 1.000000 | mean centroid 0.000 mm | max centroid 0.000 mm | geometry 1 | labels 1 | runtime 2.43 s
+Subject 14 | whole Dice 0.999110 | Jaccard 0.998221 | mean label Dice 0.998857 | min label Dice 0.996988 | mean centroid 0.010 mm | max centroid 0.025 mm | geometry 1 | labels 1 | runtime 2.41 s
+Subject 15 | whole Dice 0.999783 | Jaccard 0.999567 | mean label Dice 0.999686 | min label Dice 0.998728 | mean centroid 0.004 mm | max centroid 0.018 mm | geometry 1 | labels 1 | runtime 2.44 s
+Subject 16 | whole Dice 0.999749 | Jaccard 0.999498 | mean label Dice 0.999706 | min label Dice 0.998727 | mean centroid 0.003 mm | max centroid 0.010 mm | geometry 1 | labels 1 | runtime 2.41 s
+Subject 17 | whole Dice 0.999954 | Jaccard 0.999909 | mean label Dice 0.999929 | min label Dice 0.999435 | mean centroid 0.001 mm | max centroid 0.007 mm | geometry 1 | labels 1 | runtime 2.63 s
+Subject 18 | whole Dice 0.999544 | Jaccard 0.999088 | mean label Dice 0.999189 | min label Dice 0.997389 | mean centroid 0.009 mm | max centroid 0.030 mm | geometry 1 | labels 1 | runtime 2.66 s
+Subject 19 | whole Dice 0.999601 | Jaccard 0.999202 | mean label Dice 0.999675 | min label Dice 0.999009 | mean centroid 0.004 mm | max centroid 0.015 mm | geometry 1 | labels 1 | runtime 2.53 s
+Subject 20 | whole Dice 0.998996 | Jaccard 0.997994 | mean label Dice 0.998659 | min label Dice 0.996988 | mean centroid 0.013 mm | max centroid 0.027 mm | geometry 1 | labels 1 | runtime 2.46 s
+
+OVERALL QC
+----------
+Subjects completed: 19
+Geometry matches: 19 / 19
+All labels 1-8 present: 19 / 19
+Mean whole-mask Dice: 0.999720
+Minimum whole-mask Dice: 0.998996
+Mean per-label Dice: 0.999634
+Minimum per-label Dice: 0.996089
+Mean round-trip centroid displacement: 0.0039 mm
+Maximum round-trip centroid displacement: 0.0424 mm
+Old rigid-CT masks deleted where present: 19
+Stale PET masks deleted where present: 19
+Total runtime: 52.77 seconds
+
+PET mask propagation was NOT performed.
+PET statistics were NOT calculated.

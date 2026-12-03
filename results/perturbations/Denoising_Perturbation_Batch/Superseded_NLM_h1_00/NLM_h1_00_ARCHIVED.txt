@@ -1,0 +1,5 @@
+Old NLM configuration archived before optimized update.
+Old factors: Moderate=1.00, High=1.00, Very_High=1.00 x noisy BG SD.
+New factors: Moderate=0.60, High=0.70, Very_High=0.80 x noisy BG SD.
+Old NLM file count: 600.
+Gaussian and Bilateral outputs were not moved or modified.

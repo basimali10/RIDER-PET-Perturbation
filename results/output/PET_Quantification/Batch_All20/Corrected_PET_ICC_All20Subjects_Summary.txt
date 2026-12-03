@@ -1,0 +1,44 @@
+RIDER PET OVERALL ICC USING ALL 20 SUBJECTS / ACQUISITIONS
+===========================================================
+
+Input: I:\1.Rider Project\output\PET_Quantification\Batch_All20\Corrected_PET_Derived_Metrics_All20.csv
+Subjects/acquisitions included: 20 / 20
+Sphere targets included: 6 / 6
+Matrix per metric: 6 spheres x 20 subjects/acquisitions
+ICC model: ICC(2,1), two-way random-effects, absolute agreement, single measure
+
+FORMULA
+-------
+ICC(2,1) = (MSR-MSE) / [MSR + (k-1)*MSE + k*(MSC-MSE)/n]
+n = 6 sphere targets
+k = 20 repeated subjects/acquisitions
+MSR = mean square for sphere rows
+MSC = mean square for acquisition columns
+MSE = residual/error mean square
+
+RESULTS
+-------
+Mean activity concentration      ICC(2,1) = 0.990823
+Maximum activity concentration   ICC(2,1) = 0.994576
+TBRmean                          ICC(2,1) = 0.988008
+TBRmax                           ICC(2,1) = 0.989923
+RCmean                           ICC(2,1) = 0.990919
+RCmax                            ICC(2,1) = 0.994588
+CRCmean                          ICC(2,1) = 0.988008
+CRCmax                           ICC(2,1) = 0.989923
+SNR                              ICC(2,1) = 0.846552
+CNR                              ICC(2,1) = 0.929852
+
+INTERPRETATION LIMIT
+--------------------
+These are exploratory OVERALL cross-sphere ICC values using all 20 subjects/acquisitions. They measure how consistently the repeated acquisitions preserve differences among the six sphere sizes. They are NOT sphere-specific ICC values.
+
+QC
+--
+Stage-2 input rows: 120 / 120
+Subjects included: 20 / 20
+Sphere labels included: 6 / 6
+ICC result rows: 10 / 10
+Finite ICC results: 10 / 10
+PET/CT/mask/transform files modified: 0
+Runtime: 1.54 seconds

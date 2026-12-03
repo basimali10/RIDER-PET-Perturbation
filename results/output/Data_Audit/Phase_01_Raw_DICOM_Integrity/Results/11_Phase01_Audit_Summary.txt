@@ -1,0 +1,17 @@
+RIDER PHASE 01 — RAW DICOM INTEGRITY AUDIT
+============================================
+
+DICOM root: I:\TCIA\RIDER-PHANTOM-PET-CT
+Audit date: 05-Aug-2026 10:43:27
+
+Total source files: 2233
+Readable DICOM objects: 2231
+Non-DICOM support files: 2
+Zero-byte files: 0
+Unreadable DICOM candidates: 0
+DICOM files missing required identifiers: 0
+Files involved in duplicate SOP Instance UIDs: 0
+Unique studies: 20
+Unique series: 60
+
+FINAL PHASE STATUS: PASS

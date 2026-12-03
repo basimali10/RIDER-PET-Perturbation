@@ -1,0 +1,63 @@
+RIDER PET FORMAL REPEATABILITY — FINAL CORRECTED RESULTS
+=========================================================
+
+Input: I:\1.Rider Project\output\PET_Quantification\Batch_All20\Corrected_PET_Derived_Metrics_All20.csv
+Hot spheres: 6
+Repeated acquisitions per sphere: 20
+Quantitative metrics evaluated: 10
+Total repeatability rows: 60
+
+LOCKED FORMULAS
+---------------
+Mean = arithmetic mean across 20 repeated acquisitions.
+SD = sample SD across repeated acquisitions.
+CV(%) = 100*SD/abs(mean).
+Within-phantom SD = sample SD across the 20 repeats.
+RC95 = 1.96*sqrt(2)*within-phantom SD.
+Relative RC95(%) = 100*RC95/abs(mean).
+MDC95 = 1.96*sqrt(2)*within-phantom SD.
+
+RC95 / MDC95 NOTE
+-----------------
+For this single stable phantom with one measurement per sphere per acquisition, the within-phantom SD is used as the measurement-error SD. Therefore RC95 and MDC95 are numerically identical under this model.
+
+ICC STATUS
+----------
+Sphere-specific ICC was NOT calculated. A valid sphere-specific ICC cannot be identified from one fixed phantom with one value per sphere per acquisition and no additional crossed/nested replicate dimension. No ICC model was invented.
+
+PRIMARY ACTIVITY-CONCENTRATION REPEATABILITY
+--------------------------------------------
+Label 1 | 36 mm sphere | 36 mm | mean 44.544510 kBq/mL | SD 0.423170 | CV 0.950% | wSD 0.423170 | RC95 1.172968 kBq/mL | relative RC95 2.633% | MDC95 1.172968 kBq/mL
+Label 2 | 27 mm sphere | 27 mm | mean 39.891947 kBq/mL | SD 0.561563 | CV 1.408% | wSD 0.561563 | RC95 1.556574 kBq/mL | relative RC95 3.902% | MDC95 1.556574 kBq/mL
+Label 3 | 21 mm sphere | 21 mm | mean 34.982475 kBq/mL | SD 0.578319 | CV 1.653% | wSD 0.578319 | RC95 1.603019 kBq/mL | relative RC95 4.582% | MDC95 1.603019 kBq/mL
+Label 4 | 16 mm sphere | 16 mm | mean 29.767385 kBq/mL | SD 1.289706 | CV 4.333% | wSD 1.289706 | RC95 3.574882 kBq/mL | relative RC95 12.009% | MDC95 3.574882 kBq/mL
+Label 5 | 12 mm sphere | 12 mm | mean 24.634818 kBq/mL | SD 1.163122 | CV 4.721% | wSD 1.163122 | RC95 3.224010 kBq/mL | relative RC95 13.087% | MDC95 3.224010 kBq/mL
+Label 6 | 9 mm sphere | 9 mm | mean 19.824727 kBq/mL | SD 0.997052 | CV 5.029% | wSD 0.997052 | RC95 2.763686 kBq/mL | relative RC95 13.941% | MDC95 2.763686 kBq/mL
+
+RCmean REPEATABILITY
+--------------------
+Label 1 | 36 mm | mean 0.697155 | SD 0.006399 | CV 0.918% | RC95 0.017738 | relative RC95 2.544%
+Label 2 | 27 mm | mean 0.624342 | SD 0.008866 | CV 1.420% | RC95 0.024577 | relative RC95 3.936%
+Label 3 | 21 mm | mean 0.547502 | SD 0.008957 | CV 1.636% | RC95 0.024827 | relative RC95 4.535%
+Label 4 | 16 mm | mean 0.465878 | SD 0.020058 | CV 4.305% | RC95 0.055597 | relative RC95 11.934%
+Label 5 | 12 mm | mean 0.385550 | SD 0.018111 | CV 4.698% | RC95 0.050202 | relative RC95 13.021%
+Label 6 | 9 mm | mean 0.310272 | SD 0.015582 | CV 5.022% | RC95 0.043190 | relative RC95 13.920%
+
+CRCmean REPEATABILITY
+---------------------
+Label 1 | 36 mm | mean 77.600208% | SD 2.428823 | CV 3.130% | RC95 6.732355 percentage points | relative RC95 8.676%
+Label 2 | 27 mm | mean 66.009906% | SD 2.242331 | CV 3.397% | RC95 6.215425 percentage points | relative RC95 9.416%
+Label 3 | 21 mm | mean 53.784027% | SD 2.114081 | CV 3.931% | RC95 5.859934 percentage points | relative RC95 10.895%
+Label 4 | 16 mm | mean 40.775818% | SD 2.980049 | CV 7.308% | RC95 8.260275 percentage points | relative RC95 20.258%
+Label 5 | 12 mm | mean 28.007992% | SD 2.925919 | CV 10.447% | RC95 8.110233 percentage points | relative RC95 28.957%
+Label 6 | 9 mm | mean 16.031068% | SD 2.550629 | CV 15.911% | RC95 7.069982 percentage points | relative RC95 44.102%
+
+QC
+--
+Input Stage-2 rows: 120 / 120
+Repeatability output rows: 60 / 60
+Rows with n=20 acquisitions: 60 / 60
+Finite repeatability rows: 60 / 60
+ICC values fabricated: 0
+PET/CT/mask/transform files modified: 0
+Total runtime: 2.05 seconds

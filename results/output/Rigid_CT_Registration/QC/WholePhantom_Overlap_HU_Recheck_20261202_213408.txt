@@ -1,0 +1,15 @@
+Whole-phantom overlap recheck (QC only)
+Run: 20261202_213408
+
+CT scl_slope = 1, scl_inter = -1024
+Old threshold: -500 stored (= -1524 HU)
+Corrected threshold: 524 stored (= -500 HU)
+
+Fixed mask voxels: old 13207808, HU 6951168 (of 16777216)
+
+Baseline Dice (old) : median 0.9613, min 0.9508, max 0.9905
+Final Dice (old)    : median 0.9478, min 0.9363, max 0.9771
+Baseline Dice (HU)  : median 0.9157, min 0.8968, max 0.9891
+Final Dice (HU)     : median 0.9701, min 0.9596, max 0.9864
+Baseline Jaccard(HU): median 0.8444, min 0.8129, max 0.9783
+Final Jaccard (HU)  : median 0.9419, min 0.9224, max 0.9731

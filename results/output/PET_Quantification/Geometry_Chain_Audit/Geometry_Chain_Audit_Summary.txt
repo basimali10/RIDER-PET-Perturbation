@@ -1,0 +1,269 @@
+RIDER GEOMETRY-CHAIN AUDIT — ALL 20 SUBJECTS
+=============================================
+
+CHECK A: registered CT vs Subject 1 CT (NCC, MSE)
+CHECK B: direct native CT->PET vs current rigid-CT->PET mapping
+CHECK C: independently predicted vs saved PET-mask label centroids
+No arbitrary pass/fail threshold was imposed.
+
+SUBJECT 01
+Registration NCC: 1.00000000
+Registration MSE: 0.00000000
+PET/direct CT MI bits: 1.05570732
+Mean mask centroid-chain error mm: 0.075850
+Max mask centroid-chain error mm: 0.323191
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 02
+Registration NCC: 0.91645071
+Registration MSE: 255883.42022510
+Direct/current CT-on-PET NCC: 0.88318602
+Direct/current CT-on-PET MAE HU: 137.58308211
+Direct/current CT-on-PET RMSE HU: 598.41446635
+PET/direct CT MI bits: 1.13155576
+PET/current CT MI bits: 0.95756712
+MI direct-current delta bits: 0.17398864
+Mean mask centroid-chain error mm: 0.327818
+Max mask centroid-chain error mm: 0.582538
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 03
+Registration NCC: 0.84201865
+Registration MSE: 484307.65783882
+Direct/current CT-on-PET NCC: 0.90246329
+Direct/current CT-on-PET MAE HU: 115.95606971
+Direct/current CT-on-PET RMSE HU: 543.75761073
+PET/direct CT MI bits: 1.12865391
+PET/current CT MI bits: 1.10782773
+MI direct-current delta bits: 0.02082618
+Mean mask centroid-chain error mm: 0.379617
+Max mask centroid-chain error mm: 0.691522
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 04
+Registration NCC: 0.83802537
+Registration MSE: 495772.52688309
+Direct/current CT-on-PET NCC: 0.91185108
+Direct/current CT-on-PET MAE HU: 110.53844890
+Direct/current CT-on-PET RMSE HU: 512.21561050
+PET/direct CT MI bits: 1.10070943
+PET/current CT MI bits: 1.08039205
+MI direct-current delta bits: 0.02031738
+Mean mask centroid-chain error mm: 0.383288
+Max mask centroid-chain error mm: 0.591176
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 05
+Registration NCC: 0.86536964
+Registration MSE: 401925.75260327
+Direct/current CT-on-PET NCC: 0.91941042
+Direct/current CT-on-PET MAE HU: 95.72294659
+Direct/current CT-on-PET RMSE HU: 489.01260873
+PET/direct CT MI bits: 1.11911671
+PET/current CT MI bits: 1.10725834
+MI direct-current delta bits: 0.01185837
+Mean mask centroid-chain error mm: 0.419645
+Max mask centroid-chain error mm: 0.819329
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 06
+Registration NCC: 0.83847184
+Registration MSE: 494591.31122529
+Direct/current CT-on-PET NCC: 0.91909403
+Direct/current CT-on-PET MAE HU: 101.38500290
+Direct/current CT-on-PET RMSE HU: 490.10841561
+PET/direct CT MI bits: 1.16147088
+PET/current CT MI bits: 1.10593765
+MI direct-current delta bits: 0.05553323
+Mean mask centroid-chain error mm: 0.377167
+Max mask centroid-chain error mm: 0.856725
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 07
+Registration NCC: 0.85177210
+Registration MSE: 450651.79496720
+Direct/current CT-on-PET NCC: 0.91433328
+Direct/current CT-on-PET MAE HU: 98.23354883
+Direct/current CT-on-PET RMSE HU: 504.79029163
+PET/direct CT MI bits: 1.08941904
+PET/current CT MI bits: 1.10696405
+MI direct-current delta bits: -0.01754501
+Mean mask centroid-chain error mm: 0.429657
+Max mask centroid-chain error mm: 0.860104
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 08
+Registration NCC: 0.83412763
+Registration MSE: 508188.45524540
+Direct/current CT-on-PET NCC: 0.91636529
+Direct/current CT-on-PET MAE HU: 97.84158046
+Direct/current CT-on-PET RMSE HU: 498.68587045
+PET/direct CT MI bits: 1.11059243
+PET/current CT MI bits: 1.09333591
+MI direct-current delta bits: 0.01725652
+Mean mask centroid-chain error mm: 0.242755
+Max mask centroid-chain error mm: 0.390874
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 09
+Registration NCC: 0.84234930
+Registration MSE: 483436.99540478
+Direct/current CT-on-PET NCC: 0.91817574
+Direct/current CT-on-PET MAE HU: 102.42157691
+Direct/current CT-on-PET RMSE HU: 493.08981809
+PET/direct CT MI bits: 1.09685391
+PET/current CT MI bits: 1.11010554
+MI direct-current delta bits: -0.01325163
+Mean mask centroid-chain error mm: 0.548032
+Max mask centroid-chain error mm: 0.977999
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 10
+Registration NCC: 0.93394416
+Registration MSE: 190199.73108515
+Direct/current CT-on-PET NCC: 0.95618557
+Direct/current CT-on-PET MAE HU: 51.34074889
+Direct/current CT-on-PET RMSE HU: 353.26044570
+PET/direct CT MI bits: 1.18849338
+PET/current CT MI bits: 1.12182256
+MI direct-current delta bits: 0.06667083
+Mean mask centroid-chain error mm: 0.509551
+Max mask centroid-chain error mm: 0.636710
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 11
+Registration NCC: 0.93953030
+Registration MSE: 179884.60079749
+Direct/current CT-on-PET NCC: 0.91680131
+Direct/current CT-on-PET MAE HU: 97.69504705
+Direct/current CT-on-PET RMSE HU: 495.73309117
+PET/direct CT MI bits: 1.06701109
+PET/current CT MI bits: 0.96659150
+MI direct-current delta bits: 0.10041959
+Mean mask centroid-chain error mm: 0.404831
+Max mask centroid-chain error mm: 1.015291
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 12
+Registration NCC: 0.83897263
+Registration MSE: 493160.02599026
+Direct/current CT-on-PET NCC: 0.91772214
+Direct/current CT-on-PET MAE HU: 97.82757179
+Direct/current CT-on-PET RMSE HU: 494.12820009
+PET/direct CT MI bits: 1.09011330
+PET/current CT MI bits: 1.09911797
+MI direct-current delta bits: -0.00900467
+Mean mask centroid-chain error mm: 0.411220
+Max mask centroid-chain error mm: 0.560048
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 13
+Registration NCC: 0.86777580
+Registration MSE: 397068.44190318
+Direct/current CT-on-PET NCC: 0.91736727
+Direct/current CT-on-PET MAE HU: 94.11220856
+Direct/current CT-on-PET RMSE HU: 495.19142784
+PET/direct CT MI bits: 1.10316467
+PET/current CT MI bits: 1.12698546
+MI direct-current delta bits: -0.02382079
+Mean mask centroid-chain error mm: 0.400125
+Max mask centroid-chain error mm: 0.618324
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 14
+Registration NCC: 0.81863154
+Registration MSE: 564776.72670771
+Direct/current CT-on-PET NCC: 0.90321925
+Direct/current CT-on-PET MAE HU: 117.37823140
+Direct/current CT-on-PET RMSE HU: 539.34256327
+PET/direct CT MI bits: 1.11092276
+PET/current CT MI bits: 1.08505780
+MI direct-current delta bits: 0.02586496
+Mean mask centroid-chain error mm: 0.462742
+Max mask centroid-chain error mm: 1.209400
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 15
+Registration NCC: 0.84263283
+Registration MSE: 482606.10144452
+Direct/current CT-on-PET NCC: 0.91949775
+Direct/current CT-on-PET MAE HU: 100.75841711
+Direct/current CT-on-PET RMSE HU: 488.67819534
+PET/direct CT MI bits: 1.15301744
+PET/current CT MI bits: 1.12661036
+MI direct-current delta bits: 0.02640708
+Mean mask centroid-chain error mm: 0.378141
+Max mask centroid-chain error mm: 0.625386
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 16
+Registration NCC: 0.81800264
+Registration MSE: 567845.64122420
+Direct/current CT-on-PET NCC: 0.89906223
+Direct/current CT-on-PET MAE HU: 121.66926391
+Direct/current CT-on-PET RMSE HU: 551.75358419
+PET/direct CT MI bits: 1.08186118
+PET/current CT MI bits: 1.10044618
+MI direct-current delta bits: -0.01858500
+Mean mask centroid-chain error mm: 0.349724
+Max mask centroid-chain error mm: 0.611830
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 17
+Registration NCC: 0.94501059
+Registration MSE: 156759.15727242
+Direct/current CT-on-PET NCC: 0.95605951
+Direct/current CT-on-PET MAE HU: 52.71952677
+Direct/current CT-on-PET RMSE HU: 353.33005009
+PET/direct CT MI bits: 1.16243934
+PET/current CT MI bits: 1.07679149
+MI direct-current delta bits: 0.08564786
+Mean mask centroid-chain error mm: 0.426338
+Max mask centroid-chain error mm: 0.803195
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 18
+Registration NCC: 0.93965040
+Registration MSE: 172363.58913785
+Direct/current CT-on-PET NCC: 0.96998037
+Direct/current CT-on-PET MAE HU: 38.78235255
+Direct/current CT-on-PET RMSE HU: 290.38568916
+PET/direct CT MI bits: 1.13810139
+PET/current CT MI bits: 1.08646200
+MI direct-current delta bits: 0.05163939
+Mean mask centroid-chain error mm: 0.340161
+Max mask centroid-chain error mm: 0.915992
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 19
+Registration NCC: 0.94158869
+Registration MSE: 160968.28049455
+Direct/current CT-on-PET NCC: 0.99919663
+Direct/current CT-on-PET MAE HU: 7.88287689
+Direct/current CT-on-PET RMSE HU: 47.02269776
+PET/direct CT MI bits: 1.15123749
+PET/current CT MI bits: 1.14591587
+MI direct-current delta bits: 0.00532162
+Mean mask centroid-chain error mm: 0.280801
+Max mask centroid-chain error mm: 0.857165
+PET voxel diagonal mm: 5.064239
+
+SUBJECT 20
+Registration NCC: 0.90071314
+Registration MSE: 301644.03691355
+Direct/current CT-on-PET NCC: 0.90392826
+Direct/current CT-on-PET MAE HU: 112.03536786
+Direct/current CT-on-PET RMSE HU: 537.10796895
+PET/direct CT MI bits: 1.14938459
+PET/current CT MI bits: 0.98142623
+MI direct-current delta bits: 0.16795836
+Mean mask centroid-chain error mm: 0.383030
+Max mask centroid-chain error mm: 0.783786
+PET voxel diagonal mm: 5.064239
+
+INTERPRETATION GUIDE
+--------------------
+1. If registered-CT NCC is poor for the same subjects showing problems, the rigid CT registration stage is implicated.
+2. If registration is consistent but direct native CT->PET and current rigid-CT->PET disagree, the CT->PET coordinate-chain implementation is implicated.
+3. If the direct/current CT mapping agrees but independently predicted mask centroids disagree with the saved PET-mask centroids, the mask resampling implementation is implicated.
+4. If all three checks are internally consistent, the previous PET activity-centroid QC should not be treated as proof of geometric misalignment; the PET intensity pattern or acquisition/reconstruction structure must then be investigated separately.

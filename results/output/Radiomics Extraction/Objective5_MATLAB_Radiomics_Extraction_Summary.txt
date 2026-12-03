@@ -1,0 +1,77 @@
+RIDER OBJECTIVE 5A — MATLAB RADIOMICS EXTRACTION + QC
+======================================================
+
+Subjects included: 20 / 20
+Hot-sphere labels per subject: 6 / 6
+Modalities: PET + CT
+PET rows: 120 / 120
+CT rows: 120 / 120
+Total output rows: 240 / 240
+Features per row: 12
+Total feature measurements: 2880 / 2880
+
+LOCKED MATLAB EXTRACTION SETTINGS
+---------------------------------
+PET image space: native PET
+CT image space: native CT
+Image resampling: none
+Texture dimensionality: 3-D
+PET fixed bin width: 1.000 kBq/mL
+PET fixed bin origin: 0.000 kBq/mL
+CT fixed bin width: 25.000 HU
+CT fixed bin origin: -1024.000 HU
+GLCM directions: 13 unique 3-D directions, pooled and symmetrized
+GLRLM directions: 13 unique 3-D directions, pooled
+GLSZM connectivity: 26-connected 3-D zones
+
+FEATURE PANEL
+-------------
+ 1. FirstOrder_Mean
+ 2. FirstOrder_Maximum
+ 3. FirstOrder_StandardDeviation
+ 4. FirstOrder_Skewness
+ 5. FirstOrder_Kurtosis
+ 6. FirstOrder_Entropy
+ 7. FirstOrder_Uniformity
+ 8. GLCM_Contrast
+ 9. GLCM_Correlation
+10. GLCM_Homogeneity_IDM
+11. GLRLM_ShortRunEmphasis
+12. GLSZM_SmallAreaEmphasis
+
+QC SUMMARY
+----------
+QC rows: 240 / 240
+Matrix-match PASS: 240 / 240
+Spacing-match PASS: 240 / 240
+Affine check available: 240 / 240
+Exact affine match: 234 / 240
+Affine accepted for extraction: 240 / 240
+Subject-1 CT reference-mask header exceptions: 6 / 6 CT ROI rows
+Required label present: 240 / 240
+Voxel-count PASS: 240 / 240
+Finite ROI voxel values: 240 / 240
+Gray-level QC PASS: 240 / 240
+GLCM pair QC PASS: 240 / 240
+GLRLM run QC PASS: 240 / 240
+GLSZM zone QC PASS: 240 / 240
+12/12 finite features: 240 / 240
+Feature range QC PASS: 240 / 240
+Overall ROI QC PASS: 240 / 240
+
+FEATURE OUTPUT QC
+-----------------
+Expected feature values: 2880
+Finite feature values: 2880 / 2880
+Non-finite feature values: 0
+
+FILE-SAFETY QC
+--------------
+PET image files modified: 0
+CT image files modified: 0
+Mask files modified: 0
+Transform files modified: 0
+Metadata files modified: 0
+Runtime: 23.14 seconds
+
+FINAL EXTRACTION + QC STATUS: PASS WITH DOCUMENTED SUBJECT-1 REFERENCE-MASK AFFINE-HEADER EXCEPTION

@@ -1,0 +1,95 @@
+RIDER PET STAGE 2 — LOCKED DERIVED QUANTITATIVE METRICS v2
+============================================================
+
+Raw DICOM required: no.
+Timing metadata source mode: INSTANCE_AUDIT
+Timing audit file: I:\1.Rider Project\output\Data_Audit\Phase_02_DICOM_Metadata_Consistency\Results\01_DICOM_Instance_Metadata.csv
+
+Stage-1 input rows: 160
+Hot-sphere derived rows: 120
+Background subject rows: 20
+
+LOCKED CONSTANTS
+----------------
+Assay date: 22-Jan-2007
+Ge-68 physical half-life: 271.0 days
+Initial hot activity: 64.7500 kBq/mL
+Initial background activity: 16.2800 kBq/mL
+True target/background ratio for CRC: 4.00
+
+LOCKED BACKGROUND DEFINITION
+----------------------------
+Background mean = equal-weight mean of labels 7 and 8.
+Background SD = equal-weight RMS of label-7 and label-8 SD values.
+Background COV = 100*background SD/background mean.
+
+FORMULAS
+--------
+Decay factor = 2^(-days_since_assay/271).
+TBRmean = sphere mean/background mean.
+TBRmax = sphere maximum/background mean.
+RCmean = sphere mean/expected hot activity.
+RCmax = sphere maximum/expected hot activity.
+CRCmean(%) = 100*(TBRmean-1)/(4.00-1).
+CRCmax(%) = 100*(TBRmax-1)/(4.00-1).
+SNR = sphere mean/background SD.
+CNR = (sphere mean-background mean)/background SD.
+BiasMean(%) = 100*(sphere mean-expected hot)/expected hot.
+BiasMax(%) = 100*(sphere max-expected hot)/expected hot.
+
+PRESERVED TIMING METADATA
+-------------------------
+Subject 01 | SNMcb01 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 02 | SNMcb02 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 03 | SNMcb03 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 04 | SNMCB04 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 05 | SNMCB05 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 06 | SNMCB06 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 07 | SNMCB07 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 08 | SNMCB08 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 09 | SNMCB09 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 10 | SNMCB10 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 11 | SNMCB11 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 12 | SNMCB12 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 13 | SNMCB13 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 14 | SNMCB14 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 15 | SNMCB15 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 16 | SNMCB16 | acquisition date 27-Jan-2007 | days since assay 5 | decay factor 0.98729273 | expected hot 63.927205 | expected background 16.073126 kBq/mL | AcquisitionDate
+Subject 17 | SNMCB17 | acquisition date 28-Jan-2007 | days since assay 6 | decay factor 0.98477072 | expected hot 63.763904 | expected background 16.032067 kBq/mL | AcquisitionDate
+Subject 18 | SNMCB18 | acquisition date 28-Jan-2007 | days since assay 6 | decay factor 0.98477072 | expected hot 63.763904 | expected background 16.032067 kBq/mL | AcquisitionDate
+Subject 19 | SNMCB19 | acquisition date 28-Jan-2007 | days since assay 6 | decay factor 0.98477072 | expected hot 63.763904 | expected background 16.032067 kBq/mL | AcquisitionDate
+Subject 20 | SNMCB20 | acquisition date 28-Jan-2007 | days since assay 6 | decay factor 0.98477072 | expected hot 63.763904 | expected background 16.032067 kBq/mL | AcquisitionDate
+
+BACKGROUND SUMMARY
+------------------
+Subject 01 | BG7 mean 12.581251 | BG8 mean 13.039729 | BG mean 12.810490 | BG SD 1.093466 | COV 8.536%
+Subject 02 | BG7 mean 13.021408 | BG8 mean 14.278952 | BG mean 13.650180 | BG SD 1.057895 | COV 7.750%
+Subject 03 | BG7 mean 12.672785 | BG8 mean 13.763191 | BG mean 13.217988 | BG SD 1.135198 | COV 8.588%
+Subject 04 | BG7 mean 12.473534 | BG8 mean 13.725896 | BG mean 13.099715 | BG SD 1.486779 | COV 11.350%
+Subject 05 | BG7 mean 13.027891 | BG8 mean 13.916212 | BG mean 13.472052 | BG SD 1.303385 | COV 9.675%
+Subject 06 | BG7 mean 12.778196 | BG8 mean 13.923018 | BG mean 13.350607 | BG SD 1.584825 | COV 11.871%
+Subject 07 | BG7 mean 12.981921 | BG8 mean 13.961990 | BG mean 13.471955 | BG SD 1.525496 | COV 11.323%
+Subject 08 | BG7 mean 13.024559 | BG8 mean 14.473256 | BG mean 13.748908 | BG SD 1.168276 | COV 8.497%
+Subject 09 | BG7 mean 13.363414 | BG8 mean 13.774745 | BG mean 13.569080 | BG SD 1.205900 | COV 8.887%
+Subject 10 | BG7 mean 12.769096 | BG8 mean 13.743182 | BG mean 13.256139 | BG SD 1.279302 | COV 9.651%
+Subject 11 | BG7 mean 13.272251 | BG8 mean 13.803907 | BG mean 13.538079 | BG SD 1.484620 | COV 10.966%
+Subject 12 | BG7 mean 12.558764 | BG8 mean 13.752651 | BG mean 13.155707 | BG SD 1.390956 | COV 10.573%
+Subject 13 | BG7 mean 12.543545 | BG8 mean 14.536416 | BG mean 13.539980 | BG SD 1.315390 | COV 9.715%
+Subject 14 | BG7 mean 12.667716 | BG8 mean 13.035120 | BG mean 12.851418 | BG SD 1.271535 | COV 9.894%
+Subject 15 | BG7 mean 12.933373 | BG8 mean 14.458736 | BG mean 13.696055 | BG SD 1.220990 | COV 8.915%
+Subject 16 | BG7 mean 12.484304 | BG8 mean 14.300760 | BG mean 13.392532 | BG SD 1.383465 | COV 10.330%
+Subject 17 | BG7 mean 12.733944 | BG8 mean 14.636914 | BG mean 13.685429 | BG SD 1.346081 | COV 9.836%
+Subject 18 | BG7 mean 13.059072 | BG8 mean 13.706000 | BG mean 13.382536 | BG SD 1.215248 | COV 9.081%
+Subject 19 | BG7 mean 12.712203 | BG8 mean 14.413557 | BG mean 13.562880 | BG SD 1.078666 | COV 7.953%
+Subject 20 | BG7 mean 12.807914 | BG8 mean 13.875475 | BG mean 13.341695 | BG SD 1.290102 | COV 9.670%
+
+QC
+--
+Acquisition dates recovered from audit: 20/20
+Finite derived hot-sphere rows: 120/120
+Raw DICOM files read: 0
+Images/masks/transforms modified: 0
+Percentiles calculated: no.
+Repeatability calculated: no.
+ICC calculated: no.
+Total runtime: 11.76 seconds

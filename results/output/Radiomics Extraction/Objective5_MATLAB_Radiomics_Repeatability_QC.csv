@@ -1,0 +1,15 @@
+Check,Result,Expected,Observed
+Input row count,PASS,"240",240
+Input PET rows,PASS,"120",120
+Input CT rows,PASS,"120",120
+Unique Subject x Modality x Label,PASS,"all unique",0 problematic combinations
+Input finite feature values,PASS,"2880",2880
+Repeatability row count,PASS,"144",144
+N=20 for all repeatability rows,PASS,"144/144",144/144
+All 20 values finite,PASS,"144/144",144/144
+Repeatability mathematical QC,PASS,"144/144",144/144
+Zero-mean repeatability rows,PASS,"reported, not thresholded",0
+Undefined CV rows,PASS,"equal zero-mean count",0
+Ranking row count,PASS,"24",24
+Six sphere CVs per ranked feature,PASS,"24/24",24/24
+Ranking QC,PASS,"24/24",24/24

@@ -1,0 +1,20 @@
+RIDER PHASE 04 — DICOM GEOMETRY AUDIT
+=======================================
+
+Audit date: 05-Aug-2026 12:41:14
+
+Diagnostic CT series audited: 20
+PET series audited: 20
+Complete diagnostic CT/PET study pairs: 20
+Series with geometry failures: 0
+CT/PET pairs with geometry failures: 0
+CT/PET pairs with identical native grids: 0
+CT/PET pairs requiring native-grid resampling: 20
+Frame-of-reference comparisons available: 20
+Pairs sharing the same FrameOfReferenceUID: 20
+Minimum CT coverage of PET bounding box: 100.0000%
+Expected 20 CT + 20 PET paired structure present: YES
+
+Interpretation: Native CT and PET grids are not required to be identical. A grid mismatch means that propagated labels must be mapped into native PET space later using physical coordinates and nearest-neighbour interpolation.
+
+FINAL PHASE STATUS: PASS

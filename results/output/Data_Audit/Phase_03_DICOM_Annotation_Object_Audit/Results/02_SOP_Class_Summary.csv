@@ -1,0 +1,3 @@
+SOPClassUID,SOPClassName,ObjectCategory,ObjectCount
+1.2.840.10008.5.1.4.1.1.2,CT Image Storage,CT Image,1291
+1.2.840.10008.5.1.4.1.1.128,PET Image Storage,PET Image,940

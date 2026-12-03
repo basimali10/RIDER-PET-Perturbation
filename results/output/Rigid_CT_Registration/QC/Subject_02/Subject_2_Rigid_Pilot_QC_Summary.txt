@@ -1,0 +1,28 @@
+RIDER SUBJECT 2 — IMPROVED RIGID REGISTRATION PILOT
+====================================================
+
+Transform: rigid only (translation + rotation)
+Scaling: no
+Deformable registration: no
+Pyramid levels: 4
+Maximum optimizer iterations: 600
+Registration elapsed seconds: 698.667
+
+PRE-REGISTRATION
+NCC: NaN
+MI: NaN bits
+MSE: NaN
+
+POST-REGISTRATION
+NCC: 0.9164496722
+MI: 1.7032821684 bits
+MSE: 255886.7574322561
+
+Rigid transformation matrix:
+0.999979746068 0.006182677880 0.001510611737 0.000000000000
+-0.006190106714 0.999968522116 0.004963603132 0.000000000000
+-0.001479875827 -0.004972853448 0.999986540257 0.000000000000
+0.848530703737 -0.763371142793 7.463542071962 1.000000000000
+
+No arbitrary QC pass/fail threshold was imposed.
+Old registered CT is deleted only after all pilot outputs exist.

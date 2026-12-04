@@ -1,5 +1,7 @@
 # RIDER Phantom PET/CT: repeatability and perturbation sensitivity
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815822.svg)](https://doi.org/10.5281/zenodo.24815822)
+
 Code, region-of-interest (ROI) masks, rigid transforms, quality-control (QC) outputs and numerical results for the study:
 
 > *Repeatability and sensitivity of quantitative and radiomic PET/CT measurements to registration, ROI, noise and denoising perturbations in the RIDER phantom* (manuscript under review).

@@ -1,0 +1,9 @@
+Label,ROI,Diameter_mm,NAcquisitions,PETVoxels_Median,PETVoxels_Min,Acquisition_Min,PETVoxels_Max,Acquisition_Max
+1,36 mm sphere,36,20,984,958,19,1013,18
+2,27 mm sphere,27,20,418.5,408,1,436,15
+3,21 mm sphere,21,20,198,188,7,211,4
+4,16 mm sphere,16,20,88,76,3,98,6
+5,12 mm sphere,12,20,36,28,1,46,18
+6,9 mm sphere,9,20,14,8,17,20,3
+7,Background ROI 7,NaN,20,172,156,3,190,1
+8,Background ROI 8,NaN,20,169,156,3,184,15

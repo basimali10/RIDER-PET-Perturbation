@@ -1,0 +1,10 @@
+STEP25 REGISTRATION SPHERE-CENTRE DISPLACEMENT (revision, descriptive)
+Generated: 2026-12-04 10:06:58
+MATLAB: 24.1.0 (R2024a)
+
+Nominal displacement: |R*p + t - p|, p = label centroid relative to the S17 pivot (mm).
+Achieved shift: centroid shift of the perturbed (nearest-neighbour) mask, from S17 QC.
+Mask unchanged: Dice = 1 with the clean mask.
+
+PASS: mask voxel counts equal S17 clean voxel counts (4800 rows, 0 mismatches)
+PASS: translation magnitude reproduces S17 (max diff 0.00e+00 mm)

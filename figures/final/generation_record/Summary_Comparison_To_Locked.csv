@@ -1,0 +1,11 @@
+Table,Status,Rows,Columns,MaxScaledNumericDifference,Note
+Baseline_Repeatability_AllMetrics,MATCH,60,18,0,
+Radiomics_Repeatability_All12Features,MATCH,144,15,0,
+Registration_Signed_and_Absolute_Changes,MATCH,18,29,3.75128369685714e-15,
+ROI_Signed_and_Absolute_Changes,MATCH,72,31,4.19098554245146e-15,
+Noise_Signed_and_Absolute_Changes,MATCH,18,29,3.35600285276188e-15,
+Noise_Achieved_COV,MATCH,3,9,2.05790822555607e-15,
+Denoising_Residuals_From_Clean,MATCH,54,30,4.39708764853447e-15,
+Denoising_Changes_From_Noisy,MATCH,54,30,4.45828361396345e-15,
+Denoising_Background_COV,MATCH,9,7,1.96767105123327e-15,
+Stored_Noisy_Input_Comparison,MATCH,7,5,4.23514847790193e-21,

@@ -1,0 +1,11 @@
+STEP23 DENOISING UNFILTERED COMPARATOR (revision, descriptive)
+Generated: 2026-12-04 10:06:41
+MATLAB: 24.1.0 (R2024a)
+
+"No filter" = the stored noisy input (State = Noisy) with the same residual from the matching unperturbed acquisition as the filters.
+Bars: arithmetic mean over 200 outputs (20 acquisitions x 10 realizations).
+Whiskers: interquartile range of the 20 acquisition-level means (each the mean of 10 realizations); not confidence intervals.
+
+PASS: filtered residuals reproduce locked Denoising_Residuals_From_Clean.csv (max diff 5.33e-15)
+PASS: filtered background COV reproduces locked Denoising_Background_COV.csv (max diff 2.31e-14)
+PASS: "No filter" residuals equal the noise-batch changes in Noise_Signed_and_Absolute_Changes.csv (max diff 3.70e-07)

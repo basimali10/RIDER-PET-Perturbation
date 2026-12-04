@@ -1,0 +1,9 @@
+STEP22 BOUNDARY-VOXEL FRACTION (revision, descriptive)
+Generated: 2026-12-04 10:06:28
+MATLAB: 24.1.0 (R2024a)
+Masks: I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\data\masks
+
+Boundary (6-connected): ROI voxel with >=1 face neighbour outside the ROI.
+Boundary (26-connected): ROI voxel with >=1 face/edge/corner neighbour outside the ROI.
+
+PASS: mask voxel counts equal S18 clean voxel counts (160 acquisition x label pairs, 0 mismatches)

@@ -1,0 +1,14 @@
+Check,Status,Detail
+Registration perturbed rows = 3600,PASS,3600
+ROI perturbed rows = 14400,PASS,14400
+Noise perturbed rows = 3600,PASS,3600
+Noise background rows = 600,PASS,600
+Denoised rows = 10800,PASS,10800
+Every summary cell: 20 acquisitions x 10 realizations = 200,PASS,
+Acquisitions are 1-20,PASS,
+Baseline mean/SD/COV recomputed from per-acquisition metrics,PASS,max scaled diff 3.83e-15
+All 144 radiomic summaries recomputed from features,PASS,max scaled diff 4.48e-15
+All filters use the same noisy seed per realization,PASS,
+Final NLM factors 0.60/0.70/0.80,PASS,0.6/0.7/0.8
+Noise targets 15/20/25%,PASS,
+Noisy endpoints agree between branches within float32 precision,PASS,max scaled diff 7.16e-08

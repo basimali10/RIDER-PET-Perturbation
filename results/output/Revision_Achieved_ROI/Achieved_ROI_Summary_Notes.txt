@@ -1,0 +1,19 @@
+STEP21 ACHIEVED-ROI SUMMARY (revision, descriptive)
+Generated: 2026-12-04 10:06:19
+MATLAB: 24.1.0 (R2024a)
+Input: I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\perturbations\ROI_Perturbation_Batch\Results\ROI_AllSubjects_QC_Metrics.xlsx (sheet Label_QC)
+Rows read: 9600; summary groups: 48
+
+Definitions
+  Achieved change = AchievedVolumeChange_percent from S18 (perturbed vs clean voxel count).
+  Identical to clean = Dice = 1 with the clean mask.
+  Same voxel count = perturbed voxel count equals clean voxel count.
+  Baseline PET voxels = clean PET-grid voxel count of that label across 20 acquisitions.
+  SD uses N-1 normalization across the 200 masks of a group.
+
+Checks passed
+  PASS: Acquisitions are 1-20
+  PASS: Label_QC has 9600 rows
+  PASS: Clean voxel count constant within each acquisition x label
+  PASS: Every summary group has 200 masks (20 acquisitions x 10 realizations)
+  PASS: Requested change is unique within every group

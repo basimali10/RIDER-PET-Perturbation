@@ -1,0 +1,241 @@
+
+==================== Step21_Achieved_ROI_Summary ====================
+Step21 achieved-ROI summary
+Input : I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\perturbations\ROI_Perturbation_Batch\Results\ROI_AllSubjects_QC_Metrics.xlsx
+Output: I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\output\Revision_Achieved_ROI
+
+Checks passed: 5
+Summary rows : 48
+
+Baseline PET voxels by label (median [min-max]):
+  36 mm sphere         984 [958-1013]
+  27 mm sphere         418 [408-436]
+  21 mm sphere         198 [188-211]
+  16 mm sphere          88 [76-98]
+  12 mm sphere          36 [28-46]
+  9 mm sphere           14 [8-20]
+  Background ROI 7     172 [156-190]
+  Background ROI 8     169 [156-184]
+
+Hot-sphere, very high (28%) - achieved mean change and identical masks:
+  Shrinkage 36 mm sphere   req  -28%  achieved  -28.00%  identical   0.0%
+  Shrinkage 27 mm sphere   req  -28%  achieved  -27.99%  identical   0.0%
+  Shrinkage 21 mm sphere   req  -28%  achieved  -27.93%  identical   0.0%
+  Shrinkage 16 mm sphere   req  -28%  achieved  -28.11%  identical   0.0%
+  Shrinkage 12 mm sphere   req  -28%  achieved  -28.33%  identical   0.0%
+  Shrinkage 9 mm sphere    req  -28%  achieved  -27.79%  identical   0.0%
+  Expansion 36 mm sphere   req  +28%  achieved  +28.00%  identical   0.0%
+  Expansion 27 mm sphere   req  +28%  achieved  +27.99%  identical   0.0%
+  Expansion 21 mm sphere   req  +28%  achieved  +27.93%  identical   0.0%
+  Expansion 16 mm sphere   req  +28%  achieved  +28.11%  identical   0.0%
+  Expansion 12 mm sphere   req  +28%  achieved  +28.33%  identical   0.0%
+  Expansion 9 mm sphere    req  +28%  achieved  +27.79%  identical   0.0%
+
+Done. Files written to:
+  I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\output\Revision_Achieved_ROI
+
+==================== Step22_Boundary_Voxel_Fraction ====================
+Step22 boundary-voxel fraction
+Masks : I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\data\masks
+
+PASS: masks match S18 clean voxel counts (160 pairs, 0 mismatches)
+
+ROI                 voxels  interior(6) vox        boundary(6) %
+36 mm sphere           984     622 [596-646]     36.7 [35.8-37.8]
+27 mm sphere           418     220 [200-240]     47.4 [44.2-51.0]
+21 mm sphere           198      82 [76-97]     58.1 [54.0-60.0]
+16 mm sphere            88      28 [14-32]     68.9 [63.6-81.6]
+12 mm sphere            36       6 [2-8]     81.8 [76.5-92.9]
+9 mm sphere             14       0 [0-2]    100.0 [90.0-100.0]
+Background ROI 7       172      66 [58-84]     61.9 [55.8-62.9]
+Background ROI 8       169      63 [58-78]     62.0 [57.1-63.2]
+
+Done. Files written to:
+  I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\output\Revision_Boundary_Voxels
+
+==================== Step23_Denoising_Unfiltered_Comparator ====================
+Step23 denoising unfiltered comparator
+
+Exception in thread "AWT-EventQueue-0": java.lang.NoClassDefFoundError: Could not initialize class com.mathworks.mlwidgets.help.HelpPrefs
+	at com.mathworks.mlwidgets.help.HelpUtils.isDocInstalled(HelpUtils.java:424)
+	at com.mathworks.mde.functionhints.FunctionHints.openFunctionHints(FunctionHints.java:108)
+	at com.mathworks.mde.cmdwin.CmdWinEditorKit.maybeOpenFunctionHints(CmdWinEditorKit.java:1706)
+	at com.mathworks.mde.cmdwin.CmdWinEditorKit.access$1000(CmdWinEditorKit.java:88)
+	at com.mathworks.mde.cmdwin.CmdWinEditorKit$CWDefaultKeyTypedAction.actionPerformed(CmdWinEditorKit.java:2198)
+	at javax.swing.SwingUtilities.notifyAction(SwingUtilities.java:1668)
+	at javax.swing.JComponent.processKeyBinding(JComponent.java:2882)
+	at javax.swing.JComponent.processKeyBindings(JComponent.java:2929)
+	at javax.swing.JComponent.processKeyEvent(JComponent.java:2845)
+	at com.mathworks.mde.cmdwin.XCmdWndView.processKeyEvent(XCmdWndView.java:2461)
+	at java.awt.Component.processEvent(Component.java:6316)
+	at java.awt.Container.processEvent(Container.java:2239)
+	at com.mathworks.mde.cmdwin.XCmdWndView.processEvent(XCmdWndView.java:439)
+	at java.awt.Component.dispatchEventImpl(Component.java:4889)
+	at java.awt.Container.dispatchEventImpl(Container.java:2297)
+	at java.awt.Component.dispatchEvent(Component.java:4711)
+	at java.awt.KeyboardFocusManager.redispatchEvent(KeyboardFocusManager.java:1954)
+	at java.awt.DefaultKeyboardFocusManager.dispatchKeyEvent(DefaultKeyboardFocusManager.java:835)
+	at java.awt.DefaultKeyboardFocusManager.preDispatchKeyEvent(DefaultKeyboardFocusManager.java:1103)
+	at java.awt.DefaultKeyboardFocusManager.typeAheadAssertions(DefaultKeyboardFocusManager.java:974)
+	at java.awt.DefaultKeyboardFocusManager.dispatchEvent(DefaultKeyboardFocusManager.java:800)
+	at java.awt.Component.dispatchEventImpl(Component.java:4760)
+	at java.awt.Container.dispatchEventImpl(Container.java:2297)
+	at java.awt.Window.dispatchEventImpl(Window.java:2746)
+	at java.awt.Component.dispatchEvent(Component.java:4711)
+	at java.awt.EventQueue.dispatchEventImpl(EventQueue.java:760)
+	at java.awt.EventQueue.access$500(EventQueue.java:97)
+	at java.awt.EventQueue$3.run(EventQueue.java:709)
+	at java.awt.EventQueue$3.run(EventQueue.java:703)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:74)
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:84)
+	at java.awt.EventQueue$4.run(EventQueue.java:733)
+	at java.awt.EventQueue$4.run(EventQueue.java:731)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:74)
+	at java.awt.EventQueue.dispatchEvent(EventQueue.java:730)
+	at java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:205)
+	at java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:116)
+	at java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:105)
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)
+	at java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:93)
+	at java.awt.EventDispatchThread.run(EventDispatchThread.java:82)
+PASS: filtered residuals reproduce locked Denoising_Residuals_From_Clean.csv (max diff 5.33e-15)
+PASS: filtered background COV reproduces locked Denoising_Background_COV.csv (max diff 2.31e-14)
+PASS: "No filter" residuals equal the noise-batch changes in Noise_Signed_and_Absolute_Changes.csv (max diff 3.70e-07)
+
+9-mm mean absolute residual (%), mean activity | maximum activity:
+Severity     Gaussian  Bilateral        NLM  No filter
+Moderate         4.82       2.78       1.94       1.70   |   6.52   3.58   3.78   5.46
+High             5.00       4.69       3.84       2.61   |   5.83   4.75   4.80   9.92
+Very high        5.22       5.89       6.46       3.44   |   5.23   5.61   6.24  14.65
+
+All checks passed.
+Files written to:
+  I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\output\Revision_Denoising_Comparator
+
+==================== Step24_Sphere36_Profile_And_Scaling_Check ====================
+DICOM root not given or not found: voxel-by-voxel DICOM comparison skipped.
+Step24 36-mm profile and activity-scale check
+
+Acquisition  1 ... done
+Acquisition  2 ... done
+Acquisition  3 ... done
+Acquisition  4 ... done
+Acquisition  5 ... done
+Acquisition  6 ... done
+Acquisition  7 ... done
+Acquisition  8 ... done
+Acquisition  9 ... done
+Acquisition 10 ... done
+Acquisition 11 ... done
+Acquisition 12 ... done
+Acquisition 13 ... done
+Acquisition 14 ... done
+Acquisition 15 ... done
+Acquisition 16 ... done
+Acquisition 17 ... done
+Acquisition 18 ... done
+Acquisition 19 ... done
+Acquisition 20 ... done
+
+PASS: 36-mm ROI mean reproduces S10 in all 20 acquisitions (max diff 4.97e-14 kBq/mL)
+SKIPPED: voxel-by-voxel NIfTI vs DICOM comparison (no dicomRoot given)
+INFO: DICOM RescaleSlope range across all PET slices 0.0503-1.9237 (from S02 audit table)
+INFO: measured/nominal background median 0.836 (range 0.797-0.855)
+
+DICOM (acquisition 1): Units BQML | DecayCorrection START | DecayFactor NaN | DoseCalibrationFactor NaN | Radionuclide "" | half-life NaN s
+NIfTI (acquisition 1): class single | scl_slope 1 | scl_inter 0
+
+36-mm sphere, summary across 20 acquisitions:
+  RCmean                                 median 0.697  range 0.682-0.706
+  RCcore9mm                              median 0.902  range 0.895-0.920
+  RCmax                                  median 0.958  range 0.932-0.986
+  RC_Shell0to6mm                         median 0.916  range 0.902-0.938
+  RC_Shell6to12mm                        median 0.859  range 0.851-0.870
+  RC_ShellOver12mm                       median 0.625  range 0.608-0.633
+  TBRrecovery_Mean                       median 0.832  range 0.812-0.876
+  TBRrecovery_Core9mm                    median 1.075  range 1.049-1.128
+  BG_Measured_over_Nominal               median 0.836  range 0.797-0.855
+  ROIVoxelsAtLeast90pctNominal_percent   median 10.215  range 7.419-13.571
+
+Files written to:
+  I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\output\Revision_Sphere36_Scaling
+
+==================== Step25_Registration_Sphere_Displacement ====================
+Step25 registration sphere-centre displacement
+
+PASS: mask voxel counts equal S17 clean voxel counts (4800 rows, 0 mismatches)
+PASS: translation magnitude reproduces S17 (max diff 0.00e+00 mm)
+
+Combined transform size per severity (median / max):
+  Moderate   translation 1.97 / 3.30 mm   rotation 0.94 / 1.53 deg
+  High       translation 3.93 / 6.61 mm   rotation 1.88 / 3.07 deg
+  Very_High  translation 5.90 / 9.91 mm   rotation 2.82 / 4.60 deg
+
+Nominal sphere-centre displacement, median [P95, max] mm; masks unchanged %:
+  Moderate
+    36 mm sphere   1.99 [ 2.85,  3.43]   unchanged  23.0%   >radius   0.0%
+    27 mm sphere   1.97 [ 3.00,  3.31]   unchanged  23.5%   >radius   0.0%
+    21 mm sphere   2.10 [ 3.38,  4.19]   unchanged  26.0%   >radius   0.0%
+    16 mm sphere   2.19 [ 3.51,  4.73]   unchanged  24.0%   >radius   0.0%
+    12 mm sphere   2.18 [ 3.42,  4.69]   unchanged  29.5%   >radius   0.0%
+    9 mm sphere    2.03 [ 3.17,  3.85]   unchanged  31.0%   >radius   0.0%
+  High
+    36 mm sphere   3.98 [ 5.70,  6.85]   unchanged   1.0%   >radius   0.0%
+    27 mm sphere   3.94 [ 6.01,  6.62]   unchanged   3.0%   >radius   0.0%
+    21 mm sphere   4.19 [ 6.75,  8.36]   unchanged   2.5%   >radius   0.0%
+    16 mm sphere   4.38 [ 7.04,  9.45]   unchanged   2.5%   >radius   1.0%
+    12 mm sphere   4.34 [ 6.84,  9.36]   unchanged   2.5%   >radius  16.5%
+    9 mm sphere    4.08 [ 6.34,  7.68]   unchanged   4.5%   >radius  35.0%
+  Very_High
+    36 mm sphere   5.97 [ 8.55, 10.28]   unchanged   0.0%   >radius   0.0%
+    27 mm sphere   5.92 [ 9.01,  9.93]   unchanged   0.5%   >radius   0.0%
+    21 mm sphere   6.28 [10.13, 12.52]   unchanged   0.0%   >radius   3.5%
+    16 mm sphere   6.56 [10.58, 14.14]   unchanged   0.0%   >radius  30.5%
+    12 mm sphere   6.50 [10.25, 14.01]   unchanged   1.0%   >radius  59.5%
+    9 mm sphere    6.12 [ 9.51, 11.50]   unchanged   1.0%   >radius  78.5%
+
+Files written to:
+  I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\output\Revision_Registration_Displacement
+
+==================== Step26_RC95_Exceedance ====================
+Step26 rRC95 exceedance
+
+PASS: rRC95 values equal the locked Baseline_Repeatability_AllMetrics.csv (max diff 0.00e+00)
+PASS: registration mean |change| equals locked summary (max diff 4.97e-14)
+PASS: hot-sphere ROI mean |change| equals locked summary (max diff 5.33e-15)
+PASS: noise mean |change| equals locked summary (max diff 3.38e-14)
+PASS: denoising mean |residual| equals locked summary (max diff 5.33e-15)
+
+rRC95 (%) mean | max activity:
+   9 mm   13.94 |  12.85
+  12 mm   13.09 |  11.25
+  16 mm   12.01 |   8.30
+  21 mm    4.58 |   6.36
+  27 mm    3.90 |   4.79
+  36 mm    2.63 |   4.00
+
+Highest severity: pooled % of outputs exceeding rRC95 (mean | max activity), 9 / 12 / 36 mm
+  Background noise  Additive noise      0.0| 53.5    0.0| 41.5    0.0| 99.5
+  Denoising         Bilateral           0.0|  4.0    0.0|  6.0    0.0|  7.0
+  Denoising         Gaussian            0.0|  2.5    0.0|  6.0    0.0|  1.0
+  Denoising         NLM                 1.0|  5.5    0.0|  2.0    0.0| 11.0
+  Denoising         No filter           0.0| 53.5    0.0| 41.5    0.0| 99.5
+  Hot-sphere ROI    Expansion           0.0|  0.0    0.0|  0.0  100.0|  0.0
+  Hot-sphere ROI    Shrinkage           0.0|  0.0    0.0|  0.0  100.0|  0.0
+  Registration      Rigid transform    67.0| 46.0   74.5| 40.5   87.0|  0.0
+
+Files written to:
+  I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\output\Revision_RC95_Exceedance
+
+==================== SUMMARY ====================
+Step21_Achieved_ROI_Summary                  OK         1.2 s
+Step22_Boundary_Voxel_Fraction               OK         8.4 s
+Step23_Denoising_Unfiltered_Comparator       OK        12.8 s
+Step24_Sphere36_Profile_And_Scaling_Check    OK        15.2 s
+Step25_Registration_Sphere_Displacement      OK         2.3 s
+Step26_RC95_Exceedance                       OK         6.7 s
+
+Log saved to:
+  I:\1.Rider Project\0.RIDER_Essential_Package\Github\code\pipeline\..\..\results\output\Revision_Run_Log_20261204_100618.txt

@@ -1,0 +1,2881 @@
+Family,Condition,Severity,Label,Diameter_mm,Acquisition,Exceed_Mean_percent,Exceed_Max_percent
+Background noise,Additive noise,High,1,36,1,0,80
+Background noise,Additive noise,High,1,36,2,0,100
+Background noise,Additive noise,High,1,36,3,0,100
+Background noise,Additive noise,High,1,36,4,0,100
+Background noise,Additive noise,High,1,36,5,0,90
+Background noise,Additive noise,High,1,36,6,0,70
+Background noise,Additive noise,High,1,36,7,0,90
+Background noise,Additive noise,High,1,36,8,0,100
+Background noise,Additive noise,High,1,36,9,0,80
+Background noise,Additive noise,High,1,36,10,0,100
+Background noise,Additive noise,High,1,36,11,0,50
+Background noise,Additive noise,High,1,36,12,0,100
+Background noise,Additive noise,High,1,36,13,0,100
+Background noise,Additive noise,High,1,36,14,0,100
+Background noise,Additive noise,High,1,36,15,0,100
+Background noise,Additive noise,High,1,36,16,0,80
+Background noise,Additive noise,High,1,36,17,0,100
+Background noise,Additive noise,High,1,36,18,0,100
+Background noise,Additive noise,High,1,36,19,0,100
+Background noise,Additive noise,High,1,36,20,0,100
+Background noise,Additive noise,High,2,27,1,0,50
+Background noise,Additive noise,High,2,27,2,0,80
+Background noise,Additive noise,High,2,27,3,0,50
+Background noise,Additive noise,High,2,27,4,0,40
+Background noise,Additive noise,High,2,27,5,0,70
+Background noise,Additive noise,High,2,27,6,0,80
+Background noise,Additive noise,High,2,27,7,0,20
+Background noise,Additive noise,High,2,27,8,0,70
+Background noise,Additive noise,High,2,27,9,0,20
+Background noise,Additive noise,High,2,27,10,0,40
+Background noise,Additive noise,High,2,27,11,0,20
+Background noise,Additive noise,High,2,27,12,0,60
+Background noise,Additive noise,High,2,27,13,0,80
+Background noise,Additive noise,High,2,27,14,0,30
+Background noise,Additive noise,High,2,27,15,0,40
+Background noise,Additive noise,High,2,27,16,0,30
+Background noise,Additive noise,High,2,27,17,0,70
+Background noise,Additive noise,High,2,27,18,0,90
+Background noise,Additive noise,High,2,27,19,0,50
+Background noise,Additive noise,High,2,27,20,0,30
+Background noise,Additive noise,High,3,21,1,0,10
+Background noise,Additive noise,High,3,21,2,0,10
+Background noise,Additive noise,High,3,21,3,0,20
+Background noise,Additive noise,High,3,21,4,0,0
+Background noise,Additive noise,High,3,21,5,0,0
+Background noise,Additive noise,High,3,21,6,0,20
+Background noise,Additive noise,High,3,21,7,0,0
+Background noise,Additive noise,High,3,21,8,0,10
+Background noise,Additive noise,High,3,21,9,0,30
+Background noise,Additive noise,High,3,21,10,0,20
+Background noise,Additive noise,High,3,21,11,0,20
+Background noise,Additive noise,High,3,21,12,0,30
+Background noise,Additive noise,High,3,21,13,0,40
+Background noise,Additive noise,High,3,21,14,0,0
+Background noise,Additive noise,High,3,21,15,0,20
+Background noise,Additive noise,High,3,21,16,0,10
+Background noise,Additive noise,High,3,21,17,0,30
+Background noise,Additive noise,High,3,21,18,0,10
+Background noise,Additive noise,High,3,21,19,0,10
+Background noise,Additive noise,High,3,21,20,0,0
+Background noise,Additive noise,High,4,16,1,0,10
+Background noise,Additive noise,High,4,16,2,0,20
+Background noise,Additive noise,High,4,16,3,0,10
+Background noise,Additive noise,High,4,16,4,0,0
+Background noise,Additive noise,High,4,16,5,0,10
+Background noise,Additive noise,High,4,16,6,0,20
+Background noise,Additive noise,High,4,16,7,0,0
+Background noise,Additive noise,High,4,16,8,0,30
+Background noise,Additive noise,High,4,16,9,0,10
+Background noise,Additive noise,High,4,16,10,0,0
+Background noise,Additive noise,High,4,16,11,0,10
+Background noise,Additive noise,High,4,16,12,0,30
+Background noise,Additive noise,High,4,16,13,0,30
+Background noise,Additive noise,High,4,16,14,0,10
+Background noise,Additive noise,High,4,16,15,0,30
+Background noise,Additive noise,High,4,16,16,0,0
+Background noise,Additive noise,High,4,16,17,0,40
+Background noise,Additive noise,High,4,16,18,0,30
+Background noise,Additive noise,High,4,16,19,0,30
+Background noise,Additive noise,High,4,16,20,0,20
+Background noise,Additive noise,High,5,12,1,0,30
+Background noise,Additive noise,High,5,12,2,0,30
+Background noise,Additive noise,High,5,12,3,0,0
+Background noise,Additive noise,High,5,12,4,0,0
+Background noise,Additive noise,High,5,12,5,0,10
+Background noise,Additive noise,High,5,12,6,0,10
+Background noise,Additive noise,High,5,12,7,0,0
+Background noise,Additive noise,High,5,12,8,0,10
+Background noise,Additive noise,High,5,12,9,0,0
+Background noise,Additive noise,High,5,12,10,0,20
+Background noise,Additive noise,High,5,12,11,0,10
+Background noise,Additive noise,High,5,12,12,0,20
+Background noise,Additive noise,High,5,12,13,0,0
+Background noise,Additive noise,High,5,12,14,0,0
+Background noise,Additive noise,High,5,12,15,0,20
+Background noise,Additive noise,High,5,12,16,0,0
+Background noise,Additive noise,High,5,12,17,0,10
+Background noise,Additive noise,High,5,12,18,0,20
+Background noise,Additive noise,High,5,12,19,0,10
+Background noise,Additive noise,High,5,12,20,0,40
+Background noise,Additive noise,High,6,9,1,0,40
+Background noise,Additive noise,High,6,9,2,0,10
+Background noise,Additive noise,High,6,9,3,0,40
+Background noise,Additive noise,High,6,9,4,0,50
+Background noise,Additive noise,High,6,9,5,0,10
+Background noise,Additive noise,High,6,9,6,0,30
+Background noise,Additive noise,High,6,9,7,0,40
+Background noise,Additive noise,High,6,9,8,0,60
+Background noise,Additive noise,High,6,9,9,0,70
+Background noise,Additive noise,High,6,9,10,0,10
+Background noise,Additive noise,High,6,9,11,0,40
+Background noise,Additive noise,High,6,9,12,0,30
+Background noise,Additive noise,High,6,9,13,0,20
+Background noise,Additive noise,High,6,9,14,0,0
+Background noise,Additive noise,High,6,9,15,0,50
+Background noise,Additive noise,High,6,9,16,0,30
+Background noise,Additive noise,High,6,9,17,0,30
+Background noise,Additive noise,High,6,9,18,0,30
+Background noise,Additive noise,High,6,9,19,0,60
+Background noise,Additive noise,High,6,9,20,0,20
+Background noise,Additive noise,Moderate,1,36,1,0,10
+Background noise,Additive noise,Moderate,1,36,2,0,100
+Background noise,Additive noise,Moderate,1,36,3,0,90
+Background noise,Additive noise,Moderate,1,36,4,0,20
+Background noise,Additive noise,Moderate,1,36,5,0,10
+Background noise,Additive noise,Moderate,1,36,6,0,10
+Background noise,Additive noise,Moderate,1,36,7,0,30
+Background noise,Additive noise,Moderate,1,36,8,0,50
+Background noise,Additive noise,Moderate,1,36,9,0,30
+Background noise,Additive noise,Moderate,1,36,10,0,70
+Background noise,Additive noise,Moderate,1,36,11,0,10
+Background noise,Additive noise,Moderate,1,36,12,0,50
+Background noise,Additive noise,Moderate,1,36,13,0,60
+Background noise,Additive noise,Moderate,1,36,14,0,30
+Background noise,Additive noise,Moderate,1,36,15,0,50
+Background noise,Additive noise,Moderate,1,36,16,0,0
+Background noise,Additive noise,Moderate,1,36,17,0,40
+Background noise,Additive noise,Moderate,1,36,18,0,60
+Background noise,Additive noise,Moderate,1,36,19,0,70
+Background noise,Additive noise,Moderate,1,36,20,0,60
+Background noise,Additive noise,Moderate,2,27,1,0,10
+Background noise,Additive noise,Moderate,2,27,2,0,20
+Background noise,Additive noise,Moderate,2,27,3,0,20
+Background noise,Additive noise,Moderate,2,27,4,0,0
+Background noise,Additive noise,Moderate,2,27,5,0,20
+Background noise,Additive noise,Moderate,2,27,6,0,20
+Background noise,Additive noise,Moderate,2,27,7,0,0
+Background noise,Additive noise,Moderate,2,27,8,0,10
+Background noise,Additive noise,Moderate,2,27,9,0,0
+Background noise,Additive noise,Moderate,2,27,10,0,10
+Background noise,Additive noise,Moderate,2,27,11,0,0
+Background noise,Additive noise,Moderate,2,27,12,0,0
+Background noise,Additive noise,Moderate,2,27,13,0,30
+Background noise,Additive noise,Moderate,2,27,14,0,10
+Background noise,Additive noise,Moderate,2,27,15,0,10
+Background noise,Additive noise,Moderate,2,27,16,0,10
+Background noise,Additive noise,Moderate,2,27,17,0,10
+Background noise,Additive noise,Moderate,2,27,18,0,20
+Background noise,Additive noise,Moderate,2,27,19,0,10
+Background noise,Additive noise,Moderate,2,27,20,0,0
+Background noise,Additive noise,Moderate,3,21,1,0,0
+Background noise,Additive noise,Moderate,3,21,2,0,0
+Background noise,Additive noise,Moderate,3,21,3,0,0
+Background noise,Additive noise,Moderate,3,21,4,0,0
+Background noise,Additive noise,Moderate,3,21,5,0,0
+Background noise,Additive noise,Moderate,3,21,6,0,0
+Background noise,Additive noise,Moderate,3,21,7,0,0
+Background noise,Additive noise,Moderate,3,21,8,0,0
+Background noise,Additive noise,Moderate,3,21,9,0,0
+Background noise,Additive noise,Moderate,3,21,10,0,0
+Background noise,Additive noise,Moderate,3,21,11,0,0
+Background noise,Additive noise,Moderate,3,21,12,0,10
+Background noise,Additive noise,Moderate,3,21,13,0,0
+Background noise,Additive noise,Moderate,3,21,14,0,0
+Background noise,Additive noise,Moderate,3,21,15,0,10
+Background noise,Additive noise,Moderate,3,21,16,0,0
+Background noise,Additive noise,Moderate,3,21,17,0,10
+Background noise,Additive noise,Moderate,3,21,18,0,0
+Background noise,Additive noise,Moderate,3,21,19,0,0
+Background noise,Additive noise,Moderate,3,21,20,0,0
+Background noise,Additive noise,Moderate,4,16,1,0,0
+Background noise,Additive noise,Moderate,4,16,2,0,0
+Background noise,Additive noise,Moderate,4,16,3,0,0
+Background noise,Additive noise,Moderate,4,16,4,0,0
+Background noise,Additive noise,Moderate,4,16,5,0,0
+Background noise,Additive noise,Moderate,4,16,6,0,0
+Background noise,Additive noise,Moderate,4,16,7,0,0
+Background noise,Additive noise,Moderate,4,16,8,0,10
+Background noise,Additive noise,Moderate,4,16,9,0,0
+Background noise,Additive noise,Moderate,4,16,10,0,0
+Background noise,Additive noise,Moderate,4,16,11,0,10
+Background noise,Additive noise,Moderate,4,16,12,0,0
+Background noise,Additive noise,Moderate,4,16,13,0,0
+Background noise,Additive noise,Moderate,4,16,14,0,0
+Background noise,Additive noise,Moderate,4,16,15,0,0
+Background noise,Additive noise,Moderate,4,16,16,0,0
+Background noise,Additive noise,Moderate,4,16,17,0,0
+Background noise,Additive noise,Moderate,4,16,18,0,10
+Background noise,Additive noise,Moderate,4,16,19,0,0
+Background noise,Additive noise,Moderate,4,16,20,0,10
+Background noise,Additive noise,Moderate,5,12,1,0,10
+Background noise,Additive noise,Moderate,5,12,2,0,10
+Background noise,Additive noise,Moderate,5,12,3,0,0
+Background noise,Additive noise,Moderate,5,12,4,0,0
+Background noise,Additive noise,Moderate,5,12,5,0,0
+Background noise,Additive noise,Moderate,5,12,6,0,0
+Background noise,Additive noise,Moderate,5,12,7,0,0
+Background noise,Additive noise,Moderate,5,12,8,0,0
+Background noise,Additive noise,Moderate,5,12,9,0,0
+Background noise,Additive noise,Moderate,5,12,10,0,0
+Background noise,Additive noise,Moderate,5,12,11,0,0
+Background noise,Additive noise,Moderate,5,12,12,0,0
+Background noise,Additive noise,Moderate,5,12,13,0,0
+Background noise,Additive noise,Moderate,5,12,14,0,0
+Background noise,Additive noise,Moderate,5,12,15,0,0
+Background noise,Additive noise,Moderate,5,12,16,0,0
+Background noise,Additive noise,Moderate,5,12,17,0,0
+Background noise,Additive noise,Moderate,5,12,18,0,0
+Background noise,Additive noise,Moderate,5,12,19,0,0
+Background noise,Additive noise,Moderate,5,12,20,0,0
+Background noise,Additive noise,Moderate,6,9,1,0,10
+Background noise,Additive noise,Moderate,6,9,2,0,0
+Background noise,Additive noise,Moderate,6,9,3,0,0
+Background noise,Additive noise,Moderate,6,9,4,0,0
+Background noise,Additive noise,Moderate,6,9,5,0,0
+Background noise,Additive noise,Moderate,6,9,6,0,0
+Background noise,Additive noise,Moderate,6,9,7,0,0
+Background noise,Additive noise,Moderate,6,9,8,0,0
+Background noise,Additive noise,Moderate,6,9,9,0,30
+Background noise,Additive noise,Moderate,6,9,10,0,0
+Background noise,Additive noise,Moderate,6,9,11,0,0
+Background noise,Additive noise,Moderate,6,9,12,0,10
+Background noise,Additive noise,Moderate,6,9,13,0,0
+Background noise,Additive noise,Moderate,6,9,14,0,0
+Background noise,Additive noise,Moderate,6,9,15,0,10
+Background noise,Additive noise,Moderate,6,9,16,0,0
+Background noise,Additive noise,Moderate,6,9,17,0,0
+Background noise,Additive noise,Moderate,6,9,18,0,0
+Background noise,Additive noise,Moderate,6,9,19,0,20
+Background noise,Additive noise,Moderate,6,9,20,0,10
+Background noise,Additive noise,Very_High,1,36,1,0,100
+Background noise,Additive noise,Very_High,1,36,2,0,100
+Background noise,Additive noise,Very_High,1,36,3,0,100
+Background noise,Additive noise,Very_High,1,36,4,0,100
+Background noise,Additive noise,Very_High,1,36,5,0,100
+Background noise,Additive noise,Very_High,1,36,6,0,100
+Background noise,Additive noise,Very_High,1,36,7,0,100
+Background noise,Additive noise,Very_High,1,36,8,0,100
+Background noise,Additive noise,Very_High,1,36,9,0,100
+Background noise,Additive noise,Very_High,1,36,10,0,100
+Background noise,Additive noise,Very_High,1,36,11,0,90
+Background noise,Additive noise,Very_High,1,36,12,0,100
+Background noise,Additive noise,Very_High,1,36,13,0,100
+Background noise,Additive noise,Very_High,1,36,14,0,100
+Background noise,Additive noise,Very_High,1,36,15,0,100
+Background noise,Additive noise,Very_High,1,36,16,0,100
+Background noise,Additive noise,Very_High,1,36,17,0,100
+Background noise,Additive noise,Very_High,1,36,18,0,100
+Background noise,Additive noise,Very_High,1,36,19,0,100
+Background noise,Additive noise,Very_High,1,36,20,0,100
+Background noise,Additive noise,Very_High,2,27,1,0,70
+Background noise,Additive noise,Very_High,2,27,2,0,100
+Background noise,Additive noise,Very_High,2,27,3,0,90
+Background noise,Additive noise,Very_High,2,27,4,0,90
+Background noise,Additive noise,Very_High,2,27,5,0,90
+Background noise,Additive noise,Very_High,2,27,6,0,100
+Background noise,Additive noise,Very_High,2,27,7,0,70
+Background noise,Additive noise,Very_High,2,27,8,0,80
+Background noise,Additive noise,Very_High,2,27,9,0,80
+Background noise,Additive noise,Very_High,2,27,10,0,80
+Background noise,Additive noise,Very_High,2,27,11,0,70
+Background noise,Additive noise,Very_High,2,27,12,0,100
+Background noise,Additive noise,Very_High,2,27,13,0,100
+Background noise,Additive noise,Very_High,2,27,14,0,100
+Background noise,Additive noise,Very_High,2,27,15,0,90
+Background noise,Additive noise,Very_High,2,27,16,0,70
+Background noise,Additive noise,Very_High,2,27,17,0,100
+Background noise,Additive noise,Very_High,2,27,18,0,100
+Background noise,Additive noise,Very_High,2,27,19,0,80
+Background noise,Additive noise,Very_High,2,27,20,0,90
+Background noise,Additive noise,Very_High,3,21,1,0,20
+Background noise,Additive noise,Very_High,3,21,2,0,40
+Background noise,Additive noise,Very_High,3,21,3,0,30
+Background noise,Additive noise,Very_High,3,21,4,0,40
+Background noise,Additive noise,Very_High,3,21,5,0,20
+Background noise,Additive noise,Very_High,3,21,6,0,30
+Background noise,Additive noise,Very_High,3,21,7,0,40
+Background noise,Additive noise,Very_High,3,21,8,0,50
+Background noise,Additive noise,Very_High,3,21,9,0,50
+Background noise,Additive noise,Very_High,3,21,10,0,20
+Background noise,Additive noise,Very_High,3,21,11,0,40
+Background noise,Additive noise,Very_High,3,21,12,0,40
+Background noise,Additive noise,Very_High,3,21,13,0,40
+Background noise,Additive noise,Very_High,3,21,14,0,10
+Background noise,Additive noise,Very_High,3,21,15,0,40
+Background noise,Additive noise,Very_High,3,21,16,0,30
+Background noise,Additive noise,Very_High,3,21,17,0,70
+Background noise,Additive noise,Very_High,3,21,18,0,20
+Background noise,Additive noise,Very_High,3,21,19,0,20
+Background noise,Additive noise,Very_High,3,21,20,0,30
+Background noise,Additive noise,Very_High,4,16,1,0,30
+Background noise,Additive noise,Very_High,4,16,2,0,30
+Background noise,Additive noise,Very_High,4,16,3,0,50
+Background noise,Additive noise,Very_High,4,16,4,0,20
+Background noise,Additive noise,Very_High,4,16,5,0,30
+Background noise,Additive noise,Very_High,4,16,6,0,20
+Background noise,Additive noise,Very_High,4,16,7,0,20
+Background noise,Additive noise,Very_High,4,16,8,0,50
+Background noise,Additive noise,Very_High,4,16,9,0,40
+Background noise,Additive noise,Very_High,4,16,10,0,40
+Background noise,Additive noise,Very_High,4,16,11,0,20
+Background noise,Additive noise,Very_High,4,16,12,0,70
+Background noise,Additive noise,Very_High,4,16,13,0,40
+Background noise,Additive noise,Very_High,4,16,14,0,20
+Background noise,Additive noise,Very_High,4,16,15,0,40
+Background noise,Additive noise,Very_High,4,16,16,0,10
+Background noise,Additive noise,Very_High,4,16,17,0,50
+Background noise,Additive noise,Very_High,4,16,18,0,60
+Background noise,Additive noise,Very_High,4,16,19,0,40
+Background noise,Additive noise,Very_High,4,16,20,0,40
+Background noise,Additive noise,Very_High,5,12,1,0,60
+Background noise,Additive noise,Very_High,5,12,2,0,40
+Background noise,Additive noise,Very_High,5,12,3,0,40
+Background noise,Additive noise,Very_High,5,12,4,0,20
+Background noise,Additive noise,Very_High,5,12,5,0,60
+Background noise,Additive noise,Very_High,5,12,6,0,60
+Background noise,Additive noise,Very_High,5,12,7,0,30
+Background noise,Additive noise,Very_High,5,12,8,0,60
+Background noise,Additive noise,Very_High,5,12,9,0,10
+Background noise,Additive noise,Very_High,5,12,10,0,50
+Background noise,Additive noise,Very_High,5,12,11,0,40
+Background noise,Additive noise,Very_High,5,12,12,0,60
+Background noise,Additive noise,Very_High,5,12,13,0,0
+Background noise,Additive noise,Very_High,5,12,14,0,10
+Background noise,Additive noise,Very_High,5,12,15,0,60
+Background noise,Additive noise,Very_High,5,12,16,0,50
+Background noise,Additive noise,Very_High,5,12,17,0,20
+Background noise,Additive noise,Very_High,5,12,18,0,70
+Background noise,Additive noise,Very_High,5,12,19,0,40
+Background noise,Additive noise,Very_High,5,12,20,0,50
+Background noise,Additive noise,Very_High,6,9,1,0,60
+Background noise,Additive noise,Very_High,6,9,2,0,40
+Background noise,Additive noise,Very_High,6,9,3,0,50
+Background noise,Additive noise,Very_High,6,9,4,0,70
+Background noise,Additive noise,Very_High,6,9,5,0,30
+Background noise,Additive noise,Very_High,6,9,6,0,40
+Background noise,Additive noise,Very_High,6,9,7,0,70
+Background noise,Additive noise,Very_High,6,9,8,0,70
+Background noise,Additive noise,Very_High,6,9,9,0,80
+Background noise,Additive noise,Very_High,6,9,10,0,40
+Background noise,Additive noise,Very_High,6,9,11,0,70
+Background noise,Additive noise,Very_High,6,9,12,0,40
+Background noise,Additive noise,Very_High,6,9,13,0,30
+Background noise,Additive noise,Very_High,6,9,14,0,50
+Background noise,Additive noise,Very_High,6,9,15,0,80
+Background noise,Additive noise,Very_High,6,9,16,0,40
+Background noise,Additive noise,Very_High,6,9,17,0,40
+Background noise,Additive noise,Very_High,6,9,18,0,60
+Background noise,Additive noise,Very_High,6,9,19,0,80
+Background noise,Additive noise,Very_High,6,9,20,0,30
+Denoising,Bilateral,High,1,36,1,0,0
+Denoising,Bilateral,High,1,36,2,0,30
+Denoising,Bilateral,High,1,36,3,0,30
+Denoising,Bilateral,High,1,36,4,0,0
+Denoising,Bilateral,High,1,36,5,0,0
+Denoising,Bilateral,High,1,36,6,0,0
+Denoising,Bilateral,High,1,36,7,0,0
+Denoising,Bilateral,High,1,36,8,0,0
+Denoising,Bilateral,High,1,36,9,0,20
+Denoising,Bilateral,High,1,36,10,0,10
+Denoising,Bilateral,High,1,36,11,0,10
+Denoising,Bilateral,High,1,36,12,0,0
+Denoising,Bilateral,High,1,36,13,0,20
+Denoising,Bilateral,High,1,36,14,0,0
+Denoising,Bilateral,High,1,36,15,0,0
+Denoising,Bilateral,High,1,36,16,0,0
+Denoising,Bilateral,High,1,36,17,0,0
+Denoising,Bilateral,High,1,36,18,0,20
+Denoising,Bilateral,High,1,36,19,0,10
+Denoising,Bilateral,High,1,36,20,0,0
+Denoising,Bilateral,High,2,27,1,0,10
+Denoising,Bilateral,High,2,27,2,0,0
+Denoising,Bilateral,High,2,27,3,0,0
+Denoising,Bilateral,High,2,27,4,0,0
+Denoising,Bilateral,High,2,27,5,0,0
+Denoising,Bilateral,High,2,27,6,0,10
+Denoising,Bilateral,High,2,27,7,0,0
+Denoising,Bilateral,High,2,27,8,0,0
+Denoising,Bilateral,High,2,27,9,0,0
+Denoising,Bilateral,High,2,27,10,0,0
+Denoising,Bilateral,High,2,27,11,0,0
+Denoising,Bilateral,High,2,27,12,0,0
+Denoising,Bilateral,High,2,27,13,0,0
+Denoising,Bilateral,High,2,27,14,0,10
+Denoising,Bilateral,High,2,27,15,0,10
+Denoising,Bilateral,High,2,27,16,0,0
+Denoising,Bilateral,High,2,27,17,0,0
+Denoising,Bilateral,High,2,27,18,0,0
+Denoising,Bilateral,High,2,27,19,0,0
+Denoising,Bilateral,High,2,27,20,0,0
+Denoising,Bilateral,High,3,21,1,0,0
+Denoising,Bilateral,High,3,21,2,0,0
+Denoising,Bilateral,High,3,21,3,0,0
+Denoising,Bilateral,High,3,21,4,0,0
+Denoising,Bilateral,High,3,21,5,0,0
+Denoising,Bilateral,High,3,21,6,0,0
+Denoising,Bilateral,High,3,21,7,0,0
+Denoising,Bilateral,High,3,21,8,0,0
+Denoising,Bilateral,High,3,21,9,0,0
+Denoising,Bilateral,High,3,21,10,0,0
+Denoising,Bilateral,High,3,21,11,0,0
+Denoising,Bilateral,High,3,21,12,0,0
+Denoising,Bilateral,High,3,21,13,0,0
+Denoising,Bilateral,High,3,21,14,0,0
+Denoising,Bilateral,High,3,21,15,0,10
+Denoising,Bilateral,High,3,21,16,0,0
+Denoising,Bilateral,High,3,21,17,0,0
+Denoising,Bilateral,High,3,21,18,0,0
+Denoising,Bilateral,High,3,21,19,0,0
+Denoising,Bilateral,High,3,21,20,0,10
+Denoising,Bilateral,High,4,16,1,0,0
+Denoising,Bilateral,High,4,16,2,0,0
+Denoising,Bilateral,High,4,16,3,0,0
+Denoising,Bilateral,High,4,16,4,0,0
+Denoising,Bilateral,High,4,16,5,0,0
+Denoising,Bilateral,High,4,16,6,0,0
+Denoising,Bilateral,High,4,16,7,0,0
+Denoising,Bilateral,High,4,16,8,0,0
+Denoising,Bilateral,High,4,16,9,0,0
+Denoising,Bilateral,High,4,16,10,0,0
+Denoising,Bilateral,High,4,16,11,0,20
+Denoising,Bilateral,High,4,16,12,0,0
+Denoising,Bilateral,High,4,16,13,0,10
+Denoising,Bilateral,High,4,16,14,0,0
+Denoising,Bilateral,High,4,16,15,0,0
+Denoising,Bilateral,High,4,16,16,0,0
+Denoising,Bilateral,High,4,16,17,0,0
+Denoising,Bilateral,High,4,16,18,0,10
+Denoising,Bilateral,High,4,16,19,0,0
+Denoising,Bilateral,High,4,16,20,0,0
+Denoising,Bilateral,High,5,12,1,0,0
+Denoising,Bilateral,High,5,12,2,0,0
+Denoising,Bilateral,High,5,12,3,0,0
+Denoising,Bilateral,High,5,12,4,0,10
+Denoising,Bilateral,High,5,12,5,0,0
+Denoising,Bilateral,High,5,12,6,0,0
+Denoising,Bilateral,High,5,12,7,0,0
+Denoising,Bilateral,High,5,12,8,0,0
+Denoising,Bilateral,High,5,12,9,0,0
+Denoising,Bilateral,High,5,12,10,0,0
+Denoising,Bilateral,High,5,12,11,0,0
+Denoising,Bilateral,High,5,12,12,0,0
+Denoising,Bilateral,High,5,12,13,0,10
+Denoising,Bilateral,High,5,12,14,0,0
+Denoising,Bilateral,High,5,12,15,0,0
+Denoising,Bilateral,High,5,12,16,0,0
+Denoising,Bilateral,High,5,12,17,0,0
+Denoising,Bilateral,High,5,12,18,0,0
+Denoising,Bilateral,High,5,12,19,0,0
+Denoising,Bilateral,High,5,12,20,0,0
+Denoising,Bilateral,High,6,9,1,0,0
+Denoising,Bilateral,High,6,9,2,0,0
+Denoising,Bilateral,High,6,9,3,0,0
+Denoising,Bilateral,High,6,9,4,0,0
+Denoising,Bilateral,High,6,9,5,0,0
+Denoising,Bilateral,High,6,9,6,0,0
+Denoising,Bilateral,High,6,9,7,0,0
+Denoising,Bilateral,High,6,9,8,0,0
+Denoising,Bilateral,High,6,9,9,0,0
+Denoising,Bilateral,High,6,9,10,0,0
+Denoising,Bilateral,High,6,9,11,0,0
+Denoising,Bilateral,High,6,9,12,0,10
+Denoising,Bilateral,High,6,9,13,0,0
+Denoising,Bilateral,High,6,9,14,0,0
+Denoising,Bilateral,High,6,9,15,0,0
+Denoising,Bilateral,High,6,9,16,0,0
+Denoising,Bilateral,High,6,9,17,0,0
+Denoising,Bilateral,High,6,9,18,0,0
+Denoising,Bilateral,High,6,9,19,0,0
+Denoising,Bilateral,High,6,9,20,0,0
+Denoising,Bilateral,Moderate,1,36,1,0,0
+Denoising,Bilateral,Moderate,1,36,2,0,30
+Denoising,Bilateral,Moderate,1,36,3,0,30
+Denoising,Bilateral,Moderate,1,36,4,0,0
+Denoising,Bilateral,Moderate,1,36,5,0,0
+Denoising,Bilateral,Moderate,1,36,6,0,0
+Denoising,Bilateral,Moderate,1,36,7,0,0
+Denoising,Bilateral,Moderate,1,36,8,0,0
+Denoising,Bilateral,Moderate,1,36,9,0,20
+Denoising,Bilateral,Moderate,1,36,10,0,0
+Denoising,Bilateral,Moderate,1,36,11,0,10
+Denoising,Bilateral,Moderate,1,36,12,0,0
+Denoising,Bilateral,Moderate,1,36,13,0,0
+Denoising,Bilateral,Moderate,1,36,14,0,0
+Denoising,Bilateral,Moderate,1,36,15,0,0
+Denoising,Bilateral,Moderate,1,36,16,0,0
+Denoising,Bilateral,Moderate,1,36,17,0,0
+Denoising,Bilateral,Moderate,1,36,18,0,10
+Denoising,Bilateral,Moderate,1,36,19,0,30
+Denoising,Bilateral,Moderate,1,36,20,0,0
+Denoising,Bilateral,Moderate,2,27,1,0,0
+Denoising,Bilateral,Moderate,2,27,2,0,10
+Denoising,Bilateral,Moderate,2,27,3,0,0
+Denoising,Bilateral,Moderate,2,27,4,0,0
+Denoising,Bilateral,Moderate,2,27,5,0,0
+Denoising,Bilateral,Moderate,2,27,6,0,0
+Denoising,Bilateral,Moderate,2,27,7,0,0
+Denoising,Bilateral,Moderate,2,27,8,0,0
+Denoising,Bilateral,Moderate,2,27,9,0,0
+Denoising,Bilateral,Moderate,2,27,10,0,0
+Denoising,Bilateral,Moderate,2,27,11,0,0
+Denoising,Bilateral,Moderate,2,27,12,0,0
+Denoising,Bilateral,Moderate,2,27,13,0,0
+Denoising,Bilateral,Moderate,2,27,14,0,0
+Denoising,Bilateral,Moderate,2,27,15,0,0
+Denoising,Bilateral,Moderate,2,27,16,0,0
+Denoising,Bilateral,Moderate,2,27,17,0,0
+Denoising,Bilateral,Moderate,2,27,18,0,0
+Denoising,Bilateral,Moderate,2,27,19,0,0
+Denoising,Bilateral,Moderate,2,27,20,0,0
+Denoising,Bilateral,Moderate,3,21,1,0,0
+Denoising,Bilateral,Moderate,3,21,2,0,0
+Denoising,Bilateral,Moderate,3,21,3,0,0
+Denoising,Bilateral,Moderate,3,21,4,0,0
+Denoising,Bilateral,Moderate,3,21,5,0,0
+Denoising,Bilateral,Moderate,3,21,6,0,0
+Denoising,Bilateral,Moderate,3,21,7,0,0
+Denoising,Bilateral,Moderate,3,21,8,0,0
+Denoising,Bilateral,Moderate,3,21,9,0,0
+Denoising,Bilateral,Moderate,3,21,10,0,0
+Denoising,Bilateral,Moderate,3,21,11,0,0
+Denoising,Bilateral,Moderate,3,21,12,0,0
+Denoising,Bilateral,Moderate,3,21,13,0,0
+Denoising,Bilateral,Moderate,3,21,14,0,0
+Denoising,Bilateral,Moderate,3,21,15,0,10
+Denoising,Bilateral,Moderate,3,21,16,0,0
+Denoising,Bilateral,Moderate,3,21,17,0,0
+Denoising,Bilateral,Moderate,3,21,18,0,0
+Denoising,Bilateral,Moderate,3,21,19,0,0
+Denoising,Bilateral,Moderate,3,21,20,0,0
+Denoising,Bilateral,Moderate,4,16,1,0,0
+Denoising,Bilateral,Moderate,4,16,2,0,0
+Denoising,Bilateral,Moderate,4,16,3,0,0
+Denoising,Bilateral,Moderate,4,16,4,0,0
+Denoising,Bilateral,Moderate,4,16,5,0,0
+Denoising,Bilateral,Moderate,4,16,6,0,0
+Denoising,Bilateral,Moderate,4,16,7,0,0
+Denoising,Bilateral,Moderate,4,16,8,0,0
+Denoising,Bilateral,Moderate,4,16,9,0,0
+Denoising,Bilateral,Moderate,4,16,10,0,0
+Denoising,Bilateral,Moderate,4,16,11,0,0
+Denoising,Bilateral,Moderate,4,16,12,0,0
+Denoising,Bilateral,Moderate,4,16,13,0,0
+Denoising,Bilateral,Moderate,4,16,14,0,0
+Denoising,Bilateral,Moderate,4,16,15,0,0
+Denoising,Bilateral,Moderate,4,16,16,0,0
+Denoising,Bilateral,Moderate,4,16,17,0,0
+Denoising,Bilateral,Moderate,4,16,18,0,0
+Denoising,Bilateral,Moderate,4,16,19,0,0
+Denoising,Bilateral,Moderate,4,16,20,0,0
+Denoising,Bilateral,Moderate,5,12,1,0,0
+Denoising,Bilateral,Moderate,5,12,2,0,0
+Denoising,Bilateral,Moderate,5,12,3,0,0
+Denoising,Bilateral,Moderate,5,12,4,0,0
+Denoising,Bilateral,Moderate,5,12,5,0,0
+Denoising,Bilateral,Moderate,5,12,6,0,0
+Denoising,Bilateral,Moderate,5,12,7,0,0
+Denoising,Bilateral,Moderate,5,12,8,0,0
+Denoising,Bilateral,Moderate,5,12,9,0,0
+Denoising,Bilateral,Moderate,5,12,10,0,0
+Denoising,Bilateral,Moderate,5,12,11,0,0
+Denoising,Bilateral,Moderate,5,12,12,0,0
+Denoising,Bilateral,Moderate,5,12,13,0,0
+Denoising,Bilateral,Moderate,5,12,14,0,0
+Denoising,Bilateral,Moderate,5,12,15,0,0
+Denoising,Bilateral,Moderate,5,12,16,0,0
+Denoising,Bilateral,Moderate,5,12,17,0,0
+Denoising,Bilateral,Moderate,5,12,18,0,0
+Denoising,Bilateral,Moderate,5,12,19,0,0
+Denoising,Bilateral,Moderate,5,12,20,0,0
+Denoising,Bilateral,Moderate,6,9,1,0,0
+Denoising,Bilateral,Moderate,6,9,2,0,0
+Denoising,Bilateral,Moderate,6,9,3,0,0
+Denoising,Bilateral,Moderate,6,9,4,0,0
+Denoising,Bilateral,Moderate,6,9,5,0,0
+Denoising,Bilateral,Moderate,6,9,6,0,0
+Denoising,Bilateral,Moderate,6,9,7,0,0
+Denoising,Bilateral,Moderate,6,9,8,0,0
+Denoising,Bilateral,Moderate,6,9,9,0,0
+Denoising,Bilateral,Moderate,6,9,10,0,0
+Denoising,Bilateral,Moderate,6,9,11,0,0
+Denoising,Bilateral,Moderate,6,9,12,0,10
+Denoising,Bilateral,Moderate,6,9,13,0,0
+Denoising,Bilateral,Moderate,6,9,14,0,0
+Denoising,Bilateral,Moderate,6,9,15,0,0
+Denoising,Bilateral,Moderate,6,9,16,0,0
+Denoising,Bilateral,Moderate,6,9,17,0,0
+Denoising,Bilateral,Moderate,6,9,18,0,0
+Denoising,Bilateral,Moderate,6,9,19,0,0
+Denoising,Bilateral,Moderate,6,9,20,0,0
+Denoising,Bilateral,Very_High,1,36,1,0,0
+Denoising,Bilateral,Very_High,1,36,2,0,30
+Denoising,Bilateral,Very_High,1,36,3,0,20
+Denoising,Bilateral,Very_High,1,36,4,0,10
+Denoising,Bilateral,Very_High,1,36,5,0,0
+Denoising,Bilateral,Very_High,1,36,6,0,0
+Denoising,Bilateral,Very_High,1,36,7,0,0
+Denoising,Bilateral,Very_High,1,36,8,0,0
+Denoising,Bilateral,Very_High,1,36,9,0,20
+Denoising,Bilateral,Very_High,1,36,10,0,0
+Denoising,Bilateral,Very_High,1,36,11,0,10
+Denoising,Bilateral,Very_High,1,36,12,0,0
+Denoising,Bilateral,Very_High,1,36,13,0,20
+Denoising,Bilateral,Very_High,1,36,14,0,0
+Denoising,Bilateral,Very_High,1,36,15,0,0
+Denoising,Bilateral,Very_High,1,36,16,0,0
+Denoising,Bilateral,Very_High,1,36,17,0,0
+Denoising,Bilateral,Very_High,1,36,18,0,20
+Denoising,Bilateral,Very_High,1,36,19,0,10
+Denoising,Bilateral,Very_High,1,36,20,0,0
+Denoising,Bilateral,Very_High,2,27,1,0,10
+Denoising,Bilateral,Very_High,2,27,2,0,0
+Denoising,Bilateral,Very_High,2,27,3,0,0
+Denoising,Bilateral,Very_High,2,27,4,0,0
+Denoising,Bilateral,Very_High,2,27,5,0,0
+Denoising,Bilateral,Very_High,2,27,6,0,10
+Denoising,Bilateral,Very_High,2,27,7,0,0
+Denoising,Bilateral,Very_High,2,27,8,0,0
+Denoising,Bilateral,Very_High,2,27,9,0,0
+Denoising,Bilateral,Very_High,2,27,10,0,10
+Denoising,Bilateral,Very_High,2,27,11,0,0
+Denoising,Bilateral,Very_High,2,27,12,0,0
+Denoising,Bilateral,Very_High,2,27,13,0,0
+Denoising,Bilateral,Very_High,2,27,14,0,10
+Denoising,Bilateral,Very_High,2,27,15,0,10
+Denoising,Bilateral,Very_High,2,27,16,0,0
+Denoising,Bilateral,Very_High,2,27,17,0,10
+Denoising,Bilateral,Very_High,2,27,18,0,0
+Denoising,Bilateral,Very_High,2,27,19,0,0
+Denoising,Bilateral,Very_High,2,27,20,0,0
+Denoising,Bilateral,Very_High,3,21,1,0,10
+Denoising,Bilateral,Very_High,3,21,2,0,10
+Denoising,Bilateral,Very_High,3,21,3,0,0
+Denoising,Bilateral,Very_High,3,21,4,0,10
+Denoising,Bilateral,Very_High,3,21,5,0,0
+Denoising,Bilateral,Very_High,3,21,6,0,0
+Denoising,Bilateral,Very_High,3,21,7,0,0
+Denoising,Bilateral,Very_High,3,21,8,0,0
+Denoising,Bilateral,Very_High,3,21,9,0,0
+Denoising,Bilateral,Very_High,3,21,10,0,0
+Denoising,Bilateral,Very_High,3,21,11,0,10
+Denoising,Bilateral,Very_High,3,21,12,0,10
+Denoising,Bilateral,Very_High,3,21,13,0,0
+Denoising,Bilateral,Very_High,3,21,14,0,10
+Denoising,Bilateral,Very_High,3,21,15,0,10
+Denoising,Bilateral,Very_High,3,21,16,0,20
+Denoising,Bilateral,Very_High,3,21,17,0,0
+Denoising,Bilateral,Very_High,3,21,18,0,10
+Denoising,Bilateral,Very_High,3,21,19,0,0
+Denoising,Bilateral,Very_High,3,21,20,0,10
+Denoising,Bilateral,Very_High,4,16,1,0,20
+Denoising,Bilateral,Very_High,4,16,2,0,0
+Denoising,Bilateral,Very_High,4,16,3,0,0
+Denoising,Bilateral,Very_High,4,16,4,0,10
+Denoising,Bilateral,Very_High,4,16,5,0,10
+Denoising,Bilateral,Very_High,4,16,6,0,0
+Denoising,Bilateral,Very_High,4,16,7,0,10
+Denoising,Bilateral,Very_High,4,16,8,0,0
+Denoising,Bilateral,Very_High,4,16,9,0,0
+Denoising,Bilateral,Very_High,4,16,10,0,10
+Denoising,Bilateral,Very_High,4,16,11,0,30
+Denoising,Bilateral,Very_High,4,16,12,0,0
+Denoising,Bilateral,Very_High,4,16,13,0,20
+Denoising,Bilateral,Very_High,4,16,14,0,10
+Denoising,Bilateral,Very_High,4,16,15,0,0
+Denoising,Bilateral,Very_High,4,16,16,0,20
+Denoising,Bilateral,Very_High,4,16,17,0,0
+Denoising,Bilateral,Very_High,4,16,18,0,20
+Denoising,Bilateral,Very_High,4,16,19,0,10
+Denoising,Bilateral,Very_High,4,16,20,0,0
+Denoising,Bilateral,Very_High,5,12,1,0,10
+Denoising,Bilateral,Very_High,5,12,2,0,10
+Denoising,Bilateral,Very_High,5,12,3,0,20
+Denoising,Bilateral,Very_High,5,12,4,0,30
+Denoising,Bilateral,Very_High,5,12,5,0,0
+Denoising,Bilateral,Very_High,5,12,6,0,0
+Denoising,Bilateral,Very_High,5,12,7,0,10
+Denoising,Bilateral,Very_High,5,12,8,0,0
+Denoising,Bilateral,Very_High,5,12,9,0,0
+Denoising,Bilateral,Very_High,5,12,10,0,0
+Denoising,Bilateral,Very_High,5,12,11,0,0
+Denoising,Bilateral,Very_High,5,12,12,0,0
+Denoising,Bilateral,Very_High,5,12,13,0,20
+Denoising,Bilateral,Very_High,5,12,14,0,20
+Denoising,Bilateral,Very_High,5,12,15,0,0
+Denoising,Bilateral,Very_High,5,12,16,0,0
+Denoising,Bilateral,Very_High,5,12,17,0,0
+Denoising,Bilateral,Very_High,5,12,18,0,0
+Denoising,Bilateral,Very_High,5,12,19,0,0
+Denoising,Bilateral,Very_High,5,12,20,0,0
+Denoising,Bilateral,Very_High,6,9,1,0,10
+Denoising,Bilateral,Very_High,6,9,2,0,0
+Denoising,Bilateral,Very_High,6,9,3,0,0
+Denoising,Bilateral,Very_High,6,9,4,0,0
+Denoising,Bilateral,Very_High,6,9,5,0,10
+Denoising,Bilateral,Very_High,6,9,6,0,0
+Denoising,Bilateral,Very_High,6,9,7,0,0
+Denoising,Bilateral,Very_High,6,9,8,0,0
+Denoising,Bilateral,Very_High,6,9,9,0,0
+Denoising,Bilateral,Very_High,6,9,10,0,0
+Denoising,Bilateral,Very_High,6,9,11,0,10
+Denoising,Bilateral,Very_High,6,9,12,0,20
+Denoising,Bilateral,Very_High,6,9,13,0,30
+Denoising,Bilateral,Very_High,6,9,14,0,0
+Denoising,Bilateral,Very_High,6,9,15,0,0
+Denoising,Bilateral,Very_High,6,9,16,0,0
+Denoising,Bilateral,Very_High,6,9,17,0,0
+Denoising,Bilateral,Very_High,6,9,18,0,0
+Denoising,Bilateral,Very_High,6,9,19,0,0
+Denoising,Bilateral,Very_High,6,9,20,0,0
+Denoising,Gaussian,High,1,36,1,0,0
+Denoising,Gaussian,High,1,36,2,0,0
+Denoising,Gaussian,High,1,36,3,0,0
+Denoising,Gaussian,High,1,36,4,0,0
+Denoising,Gaussian,High,1,36,5,0,0
+Denoising,Gaussian,High,1,36,6,0,0
+Denoising,Gaussian,High,1,36,7,0,0
+Denoising,Gaussian,High,1,36,8,0,0
+Denoising,Gaussian,High,1,36,9,0,0
+Denoising,Gaussian,High,1,36,10,0,0
+Denoising,Gaussian,High,1,36,11,0,0
+Denoising,Gaussian,High,1,36,12,0,0
+Denoising,Gaussian,High,1,36,13,0,0
+Denoising,Gaussian,High,1,36,14,0,0
+Denoising,Gaussian,High,1,36,15,0,0
+Denoising,Gaussian,High,1,36,16,0,0
+Denoising,Gaussian,High,1,36,17,0,0
+Denoising,Gaussian,High,1,36,18,0,10
+Denoising,Gaussian,High,1,36,19,0,0
+Denoising,Gaussian,High,1,36,20,0,0
+Denoising,Gaussian,High,2,27,1,0,0
+Denoising,Gaussian,High,2,27,2,0,0
+Denoising,Gaussian,High,2,27,3,0,0
+Denoising,Gaussian,High,2,27,4,0,0
+Denoising,Gaussian,High,2,27,5,0,0
+Denoising,Gaussian,High,2,27,6,0,0
+Denoising,Gaussian,High,2,27,7,0,0
+Denoising,Gaussian,High,2,27,8,0,0
+Denoising,Gaussian,High,2,27,9,0,0
+Denoising,Gaussian,High,2,27,10,0,0
+Denoising,Gaussian,High,2,27,11,0,0
+Denoising,Gaussian,High,2,27,12,0,0
+Denoising,Gaussian,High,2,27,13,0,0
+Denoising,Gaussian,High,2,27,14,0,0
+Denoising,Gaussian,High,2,27,15,0,0
+Denoising,Gaussian,High,2,27,16,0,0
+Denoising,Gaussian,High,2,27,17,0,0
+Denoising,Gaussian,High,2,27,18,0,0
+Denoising,Gaussian,High,2,27,19,0,0
+Denoising,Gaussian,High,2,27,20,0,0
+Denoising,Gaussian,High,3,21,1,0,10
+Denoising,Gaussian,High,3,21,2,0,40
+Denoising,Gaussian,High,3,21,3,0,0
+Denoising,Gaussian,High,3,21,4,0,10
+Denoising,Gaussian,High,3,21,5,0,0
+Denoising,Gaussian,High,3,21,6,0,10
+Denoising,Gaussian,High,3,21,7,0,0
+Denoising,Gaussian,High,3,21,8,0,0
+Denoising,Gaussian,High,3,21,9,0,10
+Denoising,Gaussian,High,3,21,10,0,0
+Denoising,Gaussian,High,3,21,11,0,10
+Denoising,Gaussian,High,3,21,12,0,30
+Denoising,Gaussian,High,3,21,13,0,0
+Denoising,Gaussian,High,3,21,14,0,10
+Denoising,Gaussian,High,3,21,15,0,0
+Denoising,Gaussian,High,3,21,16,0,10
+Denoising,Gaussian,High,3,21,17,0,0
+Denoising,Gaussian,High,3,21,18,0,10
+Denoising,Gaussian,High,3,21,19,0,20
+Denoising,Gaussian,High,3,21,20,0,10
+Denoising,Gaussian,High,4,16,1,0,40
+Denoising,Gaussian,High,4,16,2,0,30
+Denoising,Gaussian,High,4,16,3,0,10
+Denoising,Gaussian,High,4,16,4,0,10
+Denoising,Gaussian,High,4,16,5,0,30
+Denoising,Gaussian,High,4,16,6,0,20
+Denoising,Gaussian,High,4,16,7,0,0
+Denoising,Gaussian,High,4,16,8,0,10
+Denoising,Gaussian,High,4,16,9,0,0
+Denoising,Gaussian,High,4,16,10,0,30
+Denoising,Gaussian,High,4,16,11,0,40
+Denoising,Gaussian,High,4,16,12,0,30
+Denoising,Gaussian,High,4,16,13,0,40
+Denoising,Gaussian,High,4,16,14,0,10
+Denoising,Gaussian,High,4,16,15,0,0
+Denoising,Gaussian,High,4,16,16,0,40
+Denoising,Gaussian,High,4,16,17,0,0
+Denoising,Gaussian,High,4,16,18,0,30
+Denoising,Gaussian,High,4,16,19,0,10
+Denoising,Gaussian,High,4,16,20,0,10
+Denoising,Gaussian,High,5,12,1,0,0
+Denoising,Gaussian,High,5,12,2,0,10
+Denoising,Gaussian,High,5,12,3,0,20
+Denoising,Gaussian,High,5,12,4,0,10
+Denoising,Gaussian,High,5,12,5,0,0
+Denoising,Gaussian,High,5,12,6,0,0
+Denoising,Gaussian,High,5,12,7,0,10
+Denoising,Gaussian,High,5,12,8,0,0
+Denoising,Gaussian,High,5,12,9,0,0
+Denoising,Gaussian,High,5,12,10,0,0
+Denoising,Gaussian,High,5,12,11,0,0
+Denoising,Gaussian,High,5,12,12,0,0
+Denoising,Gaussian,High,5,12,13,0,40
+Denoising,Gaussian,High,5,12,14,0,0
+Denoising,Gaussian,High,5,12,15,0,0
+Denoising,Gaussian,High,5,12,16,0,0
+Denoising,Gaussian,High,5,12,17,0,0
+Denoising,Gaussian,High,5,12,18,0,0
+Denoising,Gaussian,High,5,12,19,0,0
+Denoising,Gaussian,High,5,12,20,0,0
+Denoising,Gaussian,High,6,9,1,0,0
+Denoising,Gaussian,High,6,9,2,0,0
+Denoising,Gaussian,High,6,9,3,0,0
+Denoising,Gaussian,High,6,9,4,0,0
+Denoising,Gaussian,High,6,9,5,0,0
+Denoising,Gaussian,High,6,9,6,0,0
+Denoising,Gaussian,High,6,9,7,0,0
+Denoising,Gaussian,High,6,9,8,0,0
+Denoising,Gaussian,High,6,9,9,0,0
+Denoising,Gaussian,High,6,9,10,0,0
+Denoising,Gaussian,High,6,9,11,0,0
+Denoising,Gaussian,High,6,9,12,0,10
+Denoising,Gaussian,High,6,9,13,0,10
+Denoising,Gaussian,High,6,9,14,0,0
+Denoising,Gaussian,High,6,9,15,0,0
+Denoising,Gaussian,High,6,9,16,0,0
+Denoising,Gaussian,High,6,9,17,0,0
+Denoising,Gaussian,High,6,9,18,0,0
+Denoising,Gaussian,High,6,9,19,0,0
+Denoising,Gaussian,High,6,9,20,0,0
+Denoising,Gaussian,Moderate,1,36,1,0,0
+Denoising,Gaussian,Moderate,1,36,2,0,0
+Denoising,Gaussian,Moderate,1,36,3,0,0
+Denoising,Gaussian,Moderate,1,36,4,0,0
+Denoising,Gaussian,Moderate,1,36,5,0,0
+Denoising,Gaussian,Moderate,1,36,6,0,0
+Denoising,Gaussian,Moderate,1,36,7,0,0
+Denoising,Gaussian,Moderate,1,36,8,0,0
+Denoising,Gaussian,Moderate,1,36,9,0,0
+Denoising,Gaussian,Moderate,1,36,10,0,0
+Denoising,Gaussian,Moderate,1,36,11,0,0
+Denoising,Gaussian,Moderate,1,36,12,0,0
+Denoising,Gaussian,Moderate,1,36,13,0,0
+Denoising,Gaussian,Moderate,1,36,14,0,0
+Denoising,Gaussian,Moderate,1,36,15,0,0
+Denoising,Gaussian,Moderate,1,36,16,0,0
+Denoising,Gaussian,Moderate,1,36,17,0,0
+Denoising,Gaussian,Moderate,1,36,18,0,0
+Denoising,Gaussian,Moderate,1,36,19,0,0
+Denoising,Gaussian,Moderate,1,36,20,0,0
+Denoising,Gaussian,Moderate,2,27,1,0,0
+Denoising,Gaussian,Moderate,2,27,2,0,0
+Denoising,Gaussian,Moderate,2,27,3,0,0
+Denoising,Gaussian,Moderate,2,27,4,0,0
+Denoising,Gaussian,Moderate,2,27,5,0,0
+Denoising,Gaussian,Moderate,2,27,6,0,0
+Denoising,Gaussian,Moderate,2,27,7,0,0
+Denoising,Gaussian,Moderate,2,27,8,0,0
+Denoising,Gaussian,Moderate,2,27,9,0,0
+Denoising,Gaussian,Moderate,2,27,10,0,0
+Denoising,Gaussian,Moderate,2,27,11,0,0
+Denoising,Gaussian,Moderate,2,27,12,0,0
+Denoising,Gaussian,Moderate,2,27,13,0,0
+Denoising,Gaussian,Moderate,2,27,14,0,0
+Denoising,Gaussian,Moderate,2,27,15,0,0
+Denoising,Gaussian,Moderate,2,27,16,0,0
+Denoising,Gaussian,Moderate,2,27,17,0,0
+Denoising,Gaussian,Moderate,2,27,18,0,0
+Denoising,Gaussian,Moderate,2,27,19,0,0
+Denoising,Gaussian,Moderate,2,27,20,0,0
+Denoising,Gaussian,Moderate,3,21,1,0,0
+Denoising,Gaussian,Moderate,3,21,2,0,20
+Denoising,Gaussian,Moderate,3,21,3,0,0
+Denoising,Gaussian,Moderate,3,21,4,0,0
+Denoising,Gaussian,Moderate,3,21,5,0,0
+Denoising,Gaussian,Moderate,3,21,6,0,0
+Denoising,Gaussian,Moderate,3,21,7,0,0
+Denoising,Gaussian,Moderate,3,21,8,0,0
+Denoising,Gaussian,Moderate,3,21,9,0,0
+Denoising,Gaussian,Moderate,3,21,10,0,0
+Denoising,Gaussian,Moderate,3,21,11,0,0
+Denoising,Gaussian,Moderate,3,21,12,0,0
+Denoising,Gaussian,Moderate,3,21,13,0,0
+Denoising,Gaussian,Moderate,3,21,14,0,0
+Denoising,Gaussian,Moderate,3,21,15,0,0
+Denoising,Gaussian,Moderate,3,21,16,0,0
+Denoising,Gaussian,Moderate,3,21,17,0,0
+Denoising,Gaussian,Moderate,3,21,18,0,10
+Denoising,Gaussian,Moderate,3,21,19,0,20
+Denoising,Gaussian,Moderate,3,21,20,0,10
+Denoising,Gaussian,Moderate,4,16,1,0,30
+Denoising,Gaussian,Moderate,4,16,2,0,40
+Denoising,Gaussian,Moderate,4,16,3,0,10
+Denoising,Gaussian,Moderate,4,16,4,0,10
+Denoising,Gaussian,Moderate,4,16,5,0,30
+Denoising,Gaussian,Moderate,4,16,6,0,20
+Denoising,Gaussian,Moderate,4,16,7,0,0
+Denoising,Gaussian,Moderate,4,16,8,0,10
+Denoising,Gaussian,Moderate,4,16,9,0,0
+Denoising,Gaussian,Moderate,4,16,10,0,40
+Denoising,Gaussian,Moderate,4,16,11,0,30
+Denoising,Gaussian,Moderate,4,16,12,0,30
+Denoising,Gaussian,Moderate,4,16,13,0,40
+Denoising,Gaussian,Moderate,4,16,14,0,10
+Denoising,Gaussian,Moderate,4,16,15,0,0
+Denoising,Gaussian,Moderate,4,16,16,0,40
+Denoising,Gaussian,Moderate,4,16,17,0,0
+Denoising,Gaussian,Moderate,4,16,18,0,30
+Denoising,Gaussian,Moderate,4,16,19,0,10
+Denoising,Gaussian,Moderate,4,16,20,0,0
+Denoising,Gaussian,Moderate,5,12,1,0,0
+Denoising,Gaussian,Moderate,5,12,2,0,0
+Denoising,Gaussian,Moderate,5,12,3,0,20
+Denoising,Gaussian,Moderate,5,12,4,0,0
+Denoising,Gaussian,Moderate,5,12,5,0,0
+Denoising,Gaussian,Moderate,5,12,6,0,0
+Denoising,Gaussian,Moderate,5,12,7,0,0
+Denoising,Gaussian,Moderate,5,12,8,0,0
+Denoising,Gaussian,Moderate,5,12,9,0,0
+Denoising,Gaussian,Moderate,5,12,10,0,0
+Denoising,Gaussian,Moderate,5,12,11,0,0
+Denoising,Gaussian,Moderate,5,12,12,0,0
+Denoising,Gaussian,Moderate,5,12,13,0,10
+Denoising,Gaussian,Moderate,5,12,14,0,0
+Denoising,Gaussian,Moderate,5,12,15,0,0
+Denoising,Gaussian,Moderate,5,12,16,0,0
+Denoising,Gaussian,Moderate,5,12,17,0,0
+Denoising,Gaussian,Moderate,5,12,18,0,0
+Denoising,Gaussian,Moderate,5,12,19,0,0
+Denoising,Gaussian,Moderate,5,12,20,0,0
+Denoising,Gaussian,Moderate,6,9,1,0,0
+Denoising,Gaussian,Moderate,6,9,2,0,0
+Denoising,Gaussian,Moderate,6,9,3,0,0
+Denoising,Gaussian,Moderate,6,9,4,0,0
+Denoising,Gaussian,Moderate,6,9,5,0,0
+Denoising,Gaussian,Moderate,6,9,6,0,0
+Denoising,Gaussian,Moderate,6,9,7,0,0
+Denoising,Gaussian,Moderate,6,9,8,0,0
+Denoising,Gaussian,Moderate,6,9,9,0,0
+Denoising,Gaussian,Moderate,6,9,10,0,0
+Denoising,Gaussian,Moderate,6,9,11,0,0
+Denoising,Gaussian,Moderate,6,9,12,0,10
+Denoising,Gaussian,Moderate,6,9,13,0,0
+Denoising,Gaussian,Moderate,6,9,14,0,0
+Denoising,Gaussian,Moderate,6,9,15,0,0
+Denoising,Gaussian,Moderate,6,9,16,0,0
+Denoising,Gaussian,Moderate,6,9,17,0,0
+Denoising,Gaussian,Moderate,6,9,18,0,0
+Denoising,Gaussian,Moderate,6,9,19,0,0
+Denoising,Gaussian,Moderate,6,9,20,0,0
+Denoising,Gaussian,Very_High,1,36,1,0,0
+Denoising,Gaussian,Very_High,1,36,2,0,0
+Denoising,Gaussian,Very_High,1,36,3,0,10
+Denoising,Gaussian,Very_High,1,36,4,0,0
+Denoising,Gaussian,Very_High,1,36,5,0,0
+Denoising,Gaussian,Very_High,1,36,6,0,0
+Denoising,Gaussian,Very_High,1,36,7,0,0
+Denoising,Gaussian,Very_High,1,36,8,0,0
+Denoising,Gaussian,Very_High,1,36,9,0,0
+Denoising,Gaussian,Very_High,1,36,10,0,0
+Denoising,Gaussian,Very_High,1,36,11,0,0
+Denoising,Gaussian,Very_High,1,36,12,0,0
+Denoising,Gaussian,Very_High,1,36,13,0,0
+Denoising,Gaussian,Very_High,1,36,14,0,0
+Denoising,Gaussian,Very_High,1,36,15,0,0
+Denoising,Gaussian,Very_High,1,36,16,0,0
+Denoising,Gaussian,Very_High,1,36,17,0,0
+Denoising,Gaussian,Very_High,1,36,18,0,10
+Denoising,Gaussian,Very_High,1,36,19,0,0
+Denoising,Gaussian,Very_High,1,36,20,0,0
+Denoising,Gaussian,Very_High,2,27,1,0,0
+Denoising,Gaussian,Very_High,2,27,2,0,0
+Denoising,Gaussian,Very_High,2,27,3,0,0
+Denoising,Gaussian,Very_High,2,27,4,0,0
+Denoising,Gaussian,Very_High,2,27,5,0,0
+Denoising,Gaussian,Very_High,2,27,6,0,0
+Denoising,Gaussian,Very_High,2,27,7,0,0
+Denoising,Gaussian,Very_High,2,27,8,0,0
+Denoising,Gaussian,Very_High,2,27,9,0,0
+Denoising,Gaussian,Very_High,2,27,10,0,0
+Denoising,Gaussian,Very_High,2,27,11,0,0
+Denoising,Gaussian,Very_High,2,27,12,0,0
+Denoising,Gaussian,Very_High,2,27,13,0,0
+Denoising,Gaussian,Very_High,2,27,14,0,0
+Denoising,Gaussian,Very_High,2,27,15,0,0
+Denoising,Gaussian,Very_High,2,27,16,0,0
+Denoising,Gaussian,Very_High,2,27,17,0,0
+Denoising,Gaussian,Very_High,2,27,18,0,0
+Denoising,Gaussian,Very_High,2,27,19,0,0
+Denoising,Gaussian,Very_High,2,27,20,0,0
+Denoising,Gaussian,Very_High,3,21,1,0,10
+Denoising,Gaussian,Very_High,3,21,2,0,40
+Denoising,Gaussian,Very_High,3,21,3,0,0
+Denoising,Gaussian,Very_High,3,21,4,0,20
+Denoising,Gaussian,Very_High,3,21,5,0,0
+Denoising,Gaussian,Very_High,3,21,6,0,10
+Denoising,Gaussian,Very_High,3,21,7,10,0
+Denoising,Gaussian,Very_High,3,21,8,0,0
+Denoising,Gaussian,Very_High,3,21,9,0,0
+Denoising,Gaussian,Very_High,3,21,10,0,0
+Denoising,Gaussian,Very_High,3,21,11,0,20
+Denoising,Gaussian,Very_High,3,21,12,0,10
+Denoising,Gaussian,Very_High,3,21,13,10,0
+Denoising,Gaussian,Very_High,3,21,14,10,10
+Denoising,Gaussian,Very_High,3,21,15,0,0
+Denoising,Gaussian,Very_High,3,21,16,0,10
+Denoising,Gaussian,Very_High,3,21,17,0,0
+Denoising,Gaussian,Very_High,3,21,18,0,20
+Denoising,Gaussian,Very_High,3,21,19,10,20
+Denoising,Gaussian,Very_High,3,21,20,0,10
+Denoising,Gaussian,Very_High,4,16,1,0,50
+Denoising,Gaussian,Very_High,4,16,2,0,10
+Denoising,Gaussian,Very_High,4,16,3,0,10
+Denoising,Gaussian,Very_High,4,16,4,0,10
+Denoising,Gaussian,Very_High,4,16,5,0,30
+Denoising,Gaussian,Very_High,4,16,6,0,20
+Denoising,Gaussian,Very_High,4,16,7,0,10
+Denoising,Gaussian,Very_High,4,16,8,0,10
+Denoising,Gaussian,Very_High,4,16,9,0,0
+Denoising,Gaussian,Very_High,4,16,10,0,30
+Denoising,Gaussian,Very_High,4,16,11,0,40
+Denoising,Gaussian,Very_High,4,16,12,0,30
+Denoising,Gaussian,Very_High,4,16,13,0,40
+Denoising,Gaussian,Very_High,4,16,14,0,10
+Denoising,Gaussian,Very_High,4,16,15,0,0
+Denoising,Gaussian,Very_High,4,16,16,0,40
+Denoising,Gaussian,Very_High,4,16,17,0,0
+Denoising,Gaussian,Very_High,4,16,18,0,20
+Denoising,Gaussian,Very_High,4,16,19,0,10
+Denoising,Gaussian,Very_High,4,16,20,0,10
+Denoising,Gaussian,Very_High,5,12,1,0,0
+Denoising,Gaussian,Very_High,5,12,2,0,10
+Denoising,Gaussian,Very_High,5,12,3,0,20
+Denoising,Gaussian,Very_High,5,12,4,0,20
+Denoising,Gaussian,Very_High,5,12,5,0,0
+Denoising,Gaussian,Very_High,5,12,6,0,0
+Denoising,Gaussian,Very_High,5,12,7,0,10
+Denoising,Gaussian,Very_High,5,12,8,0,0
+Denoising,Gaussian,Very_High,5,12,9,0,0
+Denoising,Gaussian,Very_High,5,12,10,0,0
+Denoising,Gaussian,Very_High,5,12,11,0,0
+Denoising,Gaussian,Very_High,5,12,12,0,0
+Denoising,Gaussian,Very_High,5,12,13,0,40
+Denoising,Gaussian,Very_High,5,12,14,0,10
+Denoising,Gaussian,Very_High,5,12,15,0,0
+Denoising,Gaussian,Very_High,5,12,16,0,0
+Denoising,Gaussian,Very_High,5,12,17,0,0
+Denoising,Gaussian,Very_High,5,12,18,0,10
+Denoising,Gaussian,Very_High,5,12,19,0,0
+Denoising,Gaussian,Very_High,5,12,20,0,0
+Denoising,Gaussian,Very_High,6,9,1,0,10
+Denoising,Gaussian,Very_High,6,9,2,0,0
+Denoising,Gaussian,Very_High,6,9,3,0,0
+Denoising,Gaussian,Very_High,6,9,4,0,0
+Denoising,Gaussian,Very_High,6,9,5,0,10
+Denoising,Gaussian,Very_High,6,9,6,0,0
+Denoising,Gaussian,Very_High,6,9,7,0,0
+Denoising,Gaussian,Very_High,6,9,8,0,0
+Denoising,Gaussian,Very_High,6,9,9,0,0
+Denoising,Gaussian,Very_High,6,9,10,0,0
+Denoising,Gaussian,Very_High,6,9,11,0,0
+Denoising,Gaussian,Very_High,6,9,12,0,10
+Denoising,Gaussian,Very_High,6,9,13,0,20
+Denoising,Gaussian,Very_High,6,9,14,0,0
+Denoising,Gaussian,Very_High,6,9,15,0,0
+Denoising,Gaussian,Very_High,6,9,16,0,0
+Denoising,Gaussian,Very_High,6,9,17,0,0
+Denoising,Gaussian,Very_High,6,9,18,0,0
+Denoising,Gaussian,Very_High,6,9,19,0,0
+Denoising,Gaussian,Very_High,6,9,20,0,0
+Denoising,NLM,High,1,36,1,0,0
+Denoising,NLM,High,1,36,2,0,80
+Denoising,NLM,High,1,36,3,0,40
+Denoising,NLM,High,1,36,4,0,10
+Denoising,NLM,High,1,36,5,0,10
+Denoising,NLM,High,1,36,6,0,10
+Denoising,NLM,High,1,36,7,0,20
+Denoising,NLM,High,1,36,8,0,20
+Denoising,NLM,High,1,36,9,0,40
+Denoising,NLM,High,1,36,10,0,40
+Denoising,NLM,High,1,36,11,0,10
+Denoising,NLM,High,1,36,12,0,0
+Denoising,NLM,High,1,36,13,0,20
+Denoising,NLM,High,1,36,14,0,20
+Denoising,NLM,High,1,36,15,0,20
+Denoising,NLM,High,1,36,16,0,0
+Denoising,NLM,High,1,36,17,0,20
+Denoising,NLM,High,1,36,18,0,20
+Denoising,NLM,High,1,36,19,0,50
+Denoising,NLM,High,1,36,20,0,40
+Denoising,NLM,High,2,27,1,0,30
+Denoising,NLM,High,2,27,2,0,20
+Denoising,NLM,High,2,27,3,0,20
+Denoising,NLM,High,2,27,4,0,30
+Denoising,NLM,High,2,27,5,0,20
+Denoising,NLM,High,2,27,6,0,30
+Denoising,NLM,High,2,27,7,0,0
+Denoising,NLM,High,2,27,8,0,60
+Denoising,NLM,High,2,27,9,0,0
+Denoising,NLM,High,2,27,10,0,20
+Denoising,NLM,High,2,27,11,0,0
+Denoising,NLM,High,2,27,12,0,30
+Denoising,NLM,High,2,27,13,0,40
+Denoising,NLM,High,2,27,14,0,20
+Denoising,NLM,High,2,27,15,0,10
+Denoising,NLM,High,2,27,16,0,10
+Denoising,NLM,High,2,27,17,0,20
+Denoising,NLM,High,2,27,18,0,60
+Denoising,NLM,High,2,27,19,0,10
+Denoising,NLM,High,2,27,20,0,30
+Denoising,NLM,High,3,21,1,0,0
+Denoising,NLM,High,3,21,2,0,10
+Denoising,NLM,High,3,21,3,0,10
+Denoising,NLM,High,3,21,4,0,0
+Denoising,NLM,High,3,21,5,0,0
+Denoising,NLM,High,3,21,6,0,20
+Denoising,NLM,High,3,21,7,0,0
+Denoising,NLM,High,3,21,8,0,10
+Denoising,NLM,High,3,21,9,0,20
+Denoising,NLM,High,3,21,10,0,20
+Denoising,NLM,High,3,21,11,0,20
+Denoising,NLM,High,3,21,12,0,30
+Denoising,NLM,High,3,21,13,0,40
+Denoising,NLM,High,3,21,14,0,0
+Denoising,NLM,High,3,21,15,0,10
+Denoising,NLM,High,3,21,16,0,10
+Denoising,NLM,High,3,21,17,0,30
+Denoising,NLM,High,3,21,18,0,0
+Denoising,NLM,High,3,21,19,0,10
+Denoising,NLM,High,3,21,20,0,0
+Denoising,NLM,High,4,16,1,0,10
+Denoising,NLM,High,4,16,2,0,20
+Denoising,NLM,High,4,16,3,0,10
+Denoising,NLM,High,4,16,4,0,0
+Denoising,NLM,High,4,16,5,0,0
+Denoising,NLM,High,4,16,6,0,10
+Denoising,NLM,High,4,16,7,0,0
+Denoising,NLM,High,4,16,8,0,30
+Denoising,NLM,High,4,16,9,0,10
+Denoising,NLM,High,4,16,10,0,0
+Denoising,NLM,High,4,16,11,0,10
+Denoising,NLM,High,4,16,12,0,20
+Denoising,NLM,High,4,16,13,0,10
+Denoising,NLM,High,4,16,14,0,10
+Denoising,NLM,High,4,16,15,0,20
+Denoising,NLM,High,4,16,16,0,0
+Denoising,NLM,High,4,16,17,0,30
+Denoising,NLM,High,4,16,18,0,30
+Denoising,NLM,High,4,16,19,0,20
+Denoising,NLM,High,4,16,20,0,20
+Denoising,NLM,High,5,12,1,0,20
+Denoising,NLM,High,5,12,2,0,20
+Denoising,NLM,High,5,12,3,0,0
+Denoising,NLM,High,5,12,4,0,0
+Denoising,NLM,High,5,12,5,0,10
+Denoising,NLM,High,5,12,6,0,0
+Denoising,NLM,High,5,12,7,0,0
+Denoising,NLM,High,5,12,8,0,0
+Denoising,NLM,High,5,12,9,0,0
+Denoising,NLM,High,5,12,10,0,10
+Denoising,NLM,High,5,12,11,0,0
+Denoising,NLM,High,5,12,12,0,0
+Denoising,NLM,High,5,12,13,0,0
+Denoising,NLM,High,5,12,14,0,0
+Denoising,NLM,High,5,12,15,0,0
+Denoising,NLM,High,5,12,16,0,0
+Denoising,NLM,High,5,12,17,0,0
+Denoising,NLM,High,5,12,18,0,0
+Denoising,NLM,High,5,12,19,0,10
+Denoising,NLM,High,5,12,20,0,10
+Denoising,NLM,High,6,9,1,0,0
+Denoising,NLM,High,6,9,2,0,0
+Denoising,NLM,High,6,9,3,0,0
+Denoising,NLM,High,6,9,4,0,0
+Denoising,NLM,High,6,9,5,0,10
+Denoising,NLM,High,6,9,6,0,0
+Denoising,NLM,High,6,9,7,0,0
+Denoising,NLM,High,6,9,8,0,10
+Denoising,NLM,High,6,9,9,0,30
+Denoising,NLM,High,6,9,10,0,0
+Denoising,NLM,High,6,9,11,0,0
+Denoising,NLM,High,6,9,12,0,10
+Denoising,NLM,High,6,9,13,0,0
+Denoising,NLM,High,6,9,14,0,0
+Denoising,NLM,High,6,9,15,0,0
+Denoising,NLM,High,6,9,16,0,0
+Denoising,NLM,High,6,9,17,0,0
+Denoising,NLM,High,6,9,18,0,0
+Denoising,NLM,High,6,9,19,0,10
+Denoising,NLM,High,6,9,20,0,0
+Denoising,NLM,Moderate,1,36,1,0,10
+Denoising,NLM,Moderate,1,36,2,0,60
+Denoising,NLM,Moderate,1,36,3,0,40
+Denoising,NLM,Moderate,1,36,4,0,0
+Denoising,NLM,Moderate,1,36,5,0,0
+Denoising,NLM,Moderate,1,36,6,0,0
+Denoising,NLM,Moderate,1,36,7,0,0
+Denoising,NLM,Moderate,1,36,8,0,20
+Denoising,NLM,Moderate,1,36,9,0,20
+Denoising,NLM,Moderate,1,36,10,0,10
+Denoising,NLM,Moderate,1,36,11,0,0
+Denoising,NLM,Moderate,1,36,12,0,0
+Denoising,NLM,Moderate,1,36,13,0,0
+Denoising,NLM,Moderate,1,36,14,0,0
+Denoising,NLM,Moderate,1,36,15,0,20
+Denoising,NLM,Moderate,1,36,16,0,0
+Denoising,NLM,Moderate,1,36,17,0,0
+Denoising,NLM,Moderate,1,36,18,0,20
+Denoising,NLM,Moderate,1,36,19,0,30
+Denoising,NLM,Moderate,1,36,20,0,0
+Denoising,NLM,Moderate,2,27,1,0,10
+Denoising,NLM,Moderate,2,27,2,0,10
+Denoising,NLM,Moderate,2,27,3,0,10
+Denoising,NLM,Moderate,2,27,4,0,0
+Denoising,NLM,Moderate,2,27,5,0,10
+Denoising,NLM,Moderate,2,27,6,0,10
+Denoising,NLM,Moderate,2,27,7,0,0
+Denoising,NLM,Moderate,2,27,8,0,10
+Denoising,NLM,Moderate,2,27,9,0,0
+Denoising,NLM,Moderate,2,27,10,0,0
+Denoising,NLM,Moderate,2,27,11,0,0
+Denoising,NLM,Moderate,2,27,12,0,0
+Denoising,NLM,Moderate,2,27,13,0,0
+Denoising,NLM,Moderate,2,27,14,0,10
+Denoising,NLM,Moderate,2,27,15,0,10
+Denoising,NLM,Moderate,2,27,16,0,10
+Denoising,NLM,Moderate,2,27,17,0,10
+Denoising,NLM,Moderate,2,27,18,0,20
+Denoising,NLM,Moderate,2,27,19,0,0
+Denoising,NLM,Moderate,2,27,20,0,0
+Denoising,NLM,Moderate,3,21,1,0,0
+Denoising,NLM,Moderate,3,21,2,0,0
+Denoising,NLM,Moderate,3,21,3,0,0
+Denoising,NLM,Moderate,3,21,4,0,0
+Denoising,NLM,Moderate,3,21,5,0,0
+Denoising,NLM,Moderate,3,21,6,0,0
+Denoising,NLM,Moderate,3,21,7,0,0
+Denoising,NLM,Moderate,3,21,8,0,0
+Denoising,NLM,Moderate,3,21,9,0,0
+Denoising,NLM,Moderate,3,21,10,0,0
+Denoising,NLM,Moderate,3,21,11,0,0
+Denoising,NLM,Moderate,3,21,12,0,10
+Denoising,NLM,Moderate,3,21,13,0,0
+Denoising,NLM,Moderate,3,21,14,0,0
+Denoising,NLM,Moderate,3,21,15,0,10
+Denoising,NLM,Moderate,3,21,16,0,0
+Denoising,NLM,Moderate,3,21,17,0,10
+Denoising,NLM,Moderate,3,21,18,0,0
+Denoising,NLM,Moderate,3,21,19,0,0
+Denoising,NLM,Moderate,3,21,20,0,0
+Denoising,NLM,Moderate,4,16,1,0,0
+Denoising,NLM,Moderate,4,16,2,0,0
+Denoising,NLM,Moderate,4,16,3,0,0
+Denoising,NLM,Moderate,4,16,4,0,0
+Denoising,NLM,Moderate,4,16,5,0,0
+Denoising,NLM,Moderate,4,16,6,0,0
+Denoising,NLM,Moderate,4,16,7,0,0
+Denoising,NLM,Moderate,4,16,8,0,0
+Denoising,NLM,Moderate,4,16,9,0,0
+Denoising,NLM,Moderate,4,16,10,0,0
+Denoising,NLM,Moderate,4,16,11,0,10
+Denoising,NLM,Moderate,4,16,12,0,0
+Denoising,NLM,Moderate,4,16,13,0,0
+Denoising,NLM,Moderate,4,16,14,0,0
+Denoising,NLM,Moderate,4,16,15,0,0
+Denoising,NLM,Moderate,4,16,16,0,0
+Denoising,NLM,Moderate,4,16,17,0,0
+Denoising,NLM,Moderate,4,16,18,0,10
+Denoising,NLM,Moderate,4,16,19,0,0
+Denoising,NLM,Moderate,4,16,20,0,10
+Denoising,NLM,Moderate,5,12,1,0,10
+Denoising,NLM,Moderate,5,12,2,0,10
+Denoising,NLM,Moderate,5,12,3,0,0
+Denoising,NLM,Moderate,5,12,4,0,0
+Denoising,NLM,Moderate,5,12,5,0,0
+Denoising,NLM,Moderate,5,12,6,0,0
+Denoising,NLM,Moderate,5,12,7,0,0
+Denoising,NLM,Moderate,5,12,8,0,0
+Denoising,NLM,Moderate,5,12,9,0,0
+Denoising,NLM,Moderate,5,12,10,0,0
+Denoising,NLM,Moderate,5,12,11,0,0
+Denoising,NLM,Moderate,5,12,12,0,0
+Denoising,NLM,Moderate,5,12,13,0,0
+Denoising,NLM,Moderate,5,12,14,0,0
+Denoising,NLM,Moderate,5,12,15,0,0
+Denoising,NLM,Moderate,5,12,16,0,0
+Denoising,NLM,Moderate,5,12,17,0,0
+Denoising,NLM,Moderate,5,12,18,0,0
+Denoising,NLM,Moderate,5,12,19,0,0
+Denoising,NLM,Moderate,5,12,20,0,0
+Denoising,NLM,Moderate,6,9,1,0,10
+Denoising,NLM,Moderate,6,9,2,0,0
+Denoising,NLM,Moderate,6,9,3,0,0
+Denoising,NLM,Moderate,6,9,4,0,0
+Denoising,NLM,Moderate,6,9,5,0,0
+Denoising,NLM,Moderate,6,9,6,0,0
+Denoising,NLM,Moderate,6,9,7,0,0
+Denoising,NLM,Moderate,6,9,8,0,0
+Denoising,NLM,Moderate,6,9,9,0,10
+Denoising,NLM,Moderate,6,9,10,0,0
+Denoising,NLM,Moderate,6,9,11,0,0
+Denoising,NLM,Moderate,6,9,12,0,10
+Denoising,NLM,Moderate,6,9,13,0,0
+Denoising,NLM,Moderate,6,9,14,0,0
+Denoising,NLM,Moderate,6,9,15,0,0
+Denoising,NLM,Moderate,6,9,16,0,0
+Denoising,NLM,Moderate,6,9,17,0,0
+Denoising,NLM,Moderate,6,9,18,0,0
+Denoising,NLM,Moderate,6,9,19,0,10
+Denoising,NLM,Moderate,6,9,20,0,0
+Denoising,NLM,Very_High,1,36,1,0,0
+Denoising,NLM,Very_High,1,36,2,0,60
+Denoising,NLM,Very_High,1,36,3,0,30
+Denoising,NLM,Very_High,1,36,4,0,0
+Denoising,NLM,Very_High,1,36,5,0,10
+Denoising,NLM,Very_High,1,36,6,0,0
+Denoising,NLM,Very_High,1,36,7,0,0
+Denoising,NLM,Very_High,1,36,8,0,10
+Denoising,NLM,Very_High,1,36,9,0,30
+Denoising,NLM,Very_High,1,36,10,0,0
+Denoising,NLM,Very_High,1,36,11,0,0
+Denoising,NLM,Very_High,1,36,12,0,0
+Denoising,NLM,Very_High,1,36,13,0,10
+Denoising,NLM,Very_High,1,36,14,0,0
+Denoising,NLM,Very_High,1,36,15,0,10
+Denoising,NLM,Very_High,1,36,16,0,0
+Denoising,NLM,Very_High,1,36,17,0,0
+Denoising,NLM,Very_High,1,36,18,0,20
+Denoising,NLM,Very_High,1,36,19,0,0
+Denoising,NLM,Very_High,1,36,20,0,40
+Denoising,NLM,Very_High,2,27,1,0,30
+Denoising,NLM,Very_High,2,27,2,0,10
+Denoising,NLM,Very_High,2,27,3,0,30
+Denoising,NLM,Very_High,2,27,4,0,20
+Denoising,NLM,Very_High,2,27,5,0,30
+Denoising,NLM,Very_High,2,27,6,0,20
+Denoising,NLM,Very_High,2,27,7,0,0
+Denoising,NLM,Very_High,2,27,8,0,30
+Denoising,NLM,Very_High,2,27,9,0,0
+Denoising,NLM,Very_High,2,27,10,0,30
+Denoising,NLM,Very_High,2,27,11,0,0
+Denoising,NLM,Very_High,2,27,12,0,0
+Denoising,NLM,Very_High,2,27,13,0,30
+Denoising,NLM,Very_High,2,27,14,0,10
+Denoising,NLM,Very_High,2,27,15,0,20
+Denoising,NLM,Very_High,2,27,16,0,0
+Denoising,NLM,Very_High,2,27,17,0,20
+Denoising,NLM,Very_High,2,27,18,0,50
+Denoising,NLM,Very_High,2,27,19,0,10
+Denoising,NLM,Very_High,2,27,20,0,30
+Denoising,NLM,Very_High,3,21,1,0,0
+Denoising,NLM,Very_High,3,21,2,0,10
+Denoising,NLM,Very_High,3,21,3,0,20
+Denoising,NLM,Very_High,3,21,4,0,10
+Denoising,NLM,Very_High,3,21,5,0,20
+Denoising,NLM,Very_High,3,21,6,0,30
+Denoising,NLM,Very_High,3,21,7,0,0
+Denoising,NLM,Very_High,3,21,8,0,30
+Denoising,NLM,Very_High,3,21,9,0,30
+Denoising,NLM,Very_High,3,21,10,0,20
+Denoising,NLM,Very_High,3,21,11,0,20
+Denoising,NLM,Very_High,3,21,12,0,40
+Denoising,NLM,Very_High,3,21,13,0,20
+Denoising,NLM,Very_High,3,21,14,0,0
+Denoising,NLM,Very_High,3,21,15,0,10
+Denoising,NLM,Very_High,3,21,16,0,10
+Denoising,NLM,Very_High,3,21,17,0,60
+Denoising,NLM,Very_High,3,21,18,0,0
+Denoising,NLM,Very_High,3,21,19,0,10
+Denoising,NLM,Very_High,3,21,20,0,0
+Denoising,NLM,Very_High,4,16,1,0,0
+Denoising,NLM,Very_High,4,16,2,0,20
+Denoising,NLM,Very_High,4,16,3,0,30
+Denoising,NLM,Very_High,4,16,4,0,0
+Denoising,NLM,Very_High,4,16,5,0,0
+Denoising,NLM,Very_High,4,16,6,0,10
+Denoising,NLM,Very_High,4,16,7,0,0
+Denoising,NLM,Very_High,4,16,8,0,30
+Denoising,NLM,Very_High,4,16,9,0,10
+Denoising,NLM,Very_High,4,16,10,0,0
+Denoising,NLM,Very_High,4,16,11,0,20
+Denoising,NLM,Very_High,4,16,12,0,20
+Denoising,NLM,Very_High,4,16,13,0,10
+Denoising,NLM,Very_High,4,16,14,0,10
+Denoising,NLM,Very_High,4,16,15,0,20
+Denoising,NLM,Very_High,4,16,16,0,0
+Denoising,NLM,Very_High,4,16,17,0,20
+Denoising,NLM,Very_High,4,16,18,0,40
+Denoising,NLM,Very_High,4,16,19,0,20
+Denoising,NLM,Very_High,4,16,20,0,10
+Denoising,NLM,Very_High,5,12,1,0,0
+Denoising,NLM,Very_High,5,12,2,0,20
+Denoising,NLM,Very_High,5,12,3,0,0
+Denoising,NLM,Very_High,5,12,4,0,0
+Denoising,NLM,Very_High,5,12,5,0,10
+Denoising,NLM,Very_High,5,12,6,0,0
+Denoising,NLM,Very_High,5,12,7,0,0
+Denoising,NLM,Very_High,5,12,8,0,0
+Denoising,NLM,Very_High,5,12,9,0,0
+Denoising,NLM,Very_High,5,12,10,0,0
+Denoising,NLM,Very_High,5,12,11,0,0
+Denoising,NLM,Very_High,5,12,12,0,0
+Denoising,NLM,Very_High,5,12,13,0,10
+Denoising,NLM,Very_High,5,12,14,0,0
+Denoising,NLM,Very_High,5,12,15,0,0
+Denoising,NLM,Very_High,5,12,16,0,0
+Denoising,NLM,Very_High,5,12,17,0,0
+Denoising,NLM,Very_High,5,12,18,0,0
+Denoising,NLM,Very_High,5,12,19,0,0
+Denoising,NLM,Very_High,5,12,20,0,0
+Denoising,NLM,Very_High,6,9,1,0,20
+Denoising,NLM,Very_High,6,9,2,0,0
+Denoising,NLM,Very_High,6,9,3,0,0
+Denoising,NLM,Very_High,6,9,4,0,0
+Denoising,NLM,Very_High,6,9,5,10,20
+Denoising,NLM,Very_High,6,9,6,0,0
+Denoising,NLM,Very_High,6,9,7,10,0
+Denoising,NLM,Very_High,6,9,8,0,10
+Denoising,NLM,Very_High,6,9,9,0,0
+Denoising,NLM,Very_High,6,9,10,0,10
+Denoising,NLM,Very_High,6,9,11,0,10
+Denoising,NLM,Very_High,6,9,12,0,0
+Denoising,NLM,Very_High,6,9,13,0,10
+Denoising,NLM,Very_High,6,9,14,0,0
+Denoising,NLM,Very_High,6,9,15,0,30
+Denoising,NLM,Very_High,6,9,16,0,0
+Denoising,NLM,Very_High,6,9,17,0,0
+Denoising,NLM,Very_High,6,9,18,0,0
+Denoising,NLM,Very_High,6,9,19,0,0
+Denoising,NLM,Very_High,6,9,20,0,0
+Denoising,No filter,High,1,36,1,0,80
+Denoising,No filter,High,1,36,2,0,100
+Denoising,No filter,High,1,36,3,0,100
+Denoising,No filter,High,1,36,4,0,100
+Denoising,No filter,High,1,36,5,0,90
+Denoising,No filter,High,1,36,6,0,70
+Denoising,No filter,High,1,36,7,0,90
+Denoising,No filter,High,1,36,8,0,100
+Denoising,No filter,High,1,36,9,0,80
+Denoising,No filter,High,1,36,10,0,100
+Denoising,No filter,High,1,36,11,0,50
+Denoising,No filter,High,1,36,12,0,100
+Denoising,No filter,High,1,36,13,0,100
+Denoising,No filter,High,1,36,14,0,100
+Denoising,No filter,High,1,36,15,0,100
+Denoising,No filter,High,1,36,16,0,80
+Denoising,No filter,High,1,36,17,0,100
+Denoising,No filter,High,1,36,18,0,100
+Denoising,No filter,High,1,36,19,0,100
+Denoising,No filter,High,1,36,20,0,100
+Denoising,No filter,High,2,27,1,0,50
+Denoising,No filter,High,2,27,2,0,80
+Denoising,No filter,High,2,27,3,0,50
+Denoising,No filter,High,2,27,4,0,40
+Denoising,No filter,High,2,27,5,0,70
+Denoising,No filter,High,2,27,6,0,80
+Denoising,No filter,High,2,27,7,0,20
+Denoising,No filter,High,2,27,8,0,70
+Denoising,No filter,High,2,27,9,0,20
+Denoising,No filter,High,2,27,10,0,40
+Denoising,No filter,High,2,27,11,0,20
+Denoising,No filter,High,2,27,12,0,60
+Denoising,No filter,High,2,27,13,0,80
+Denoising,No filter,High,2,27,14,0,30
+Denoising,No filter,High,2,27,15,0,40
+Denoising,No filter,High,2,27,16,0,30
+Denoising,No filter,High,2,27,17,0,70
+Denoising,No filter,High,2,27,18,0,90
+Denoising,No filter,High,2,27,19,0,50
+Denoising,No filter,High,2,27,20,0,30
+Denoising,No filter,High,3,21,1,0,10
+Denoising,No filter,High,3,21,2,0,10
+Denoising,No filter,High,3,21,3,0,20
+Denoising,No filter,High,3,21,4,0,0
+Denoising,No filter,High,3,21,5,0,0
+Denoising,No filter,High,3,21,6,0,20
+Denoising,No filter,High,3,21,7,0,0
+Denoising,No filter,High,3,21,8,0,10
+Denoising,No filter,High,3,21,9,0,30
+Denoising,No filter,High,3,21,10,0,20
+Denoising,No filter,High,3,21,11,0,20
+Denoising,No filter,High,3,21,12,0,30
+Denoising,No filter,High,3,21,13,0,40
+Denoising,No filter,High,3,21,14,0,0
+Denoising,No filter,High,3,21,15,0,20
+Denoising,No filter,High,3,21,16,0,10
+Denoising,No filter,High,3,21,17,0,30
+Denoising,No filter,High,3,21,18,0,10
+Denoising,No filter,High,3,21,19,0,10
+Denoising,No filter,High,3,21,20,0,0
+Denoising,No filter,High,4,16,1,0,10
+Denoising,No filter,High,4,16,2,0,20
+Denoising,No filter,High,4,16,3,0,10
+Denoising,No filter,High,4,16,4,0,0
+Denoising,No filter,High,4,16,5,0,10
+Denoising,No filter,High,4,16,6,0,20
+Denoising,No filter,High,4,16,7,0,0
+Denoising,No filter,High,4,16,8,0,30
+Denoising,No filter,High,4,16,9,0,10
+Denoising,No filter,High,4,16,10,0,0
+Denoising,No filter,High,4,16,11,0,10
+Denoising,No filter,High,4,16,12,0,30
+Denoising,No filter,High,4,16,13,0,30
+Denoising,No filter,High,4,16,14,0,10
+Denoising,No filter,High,4,16,15,0,30
+Denoising,No filter,High,4,16,16,0,0
+Denoising,No filter,High,4,16,17,0,40
+Denoising,No filter,High,4,16,18,0,30
+Denoising,No filter,High,4,16,19,0,30
+Denoising,No filter,High,4,16,20,0,20
+Denoising,No filter,High,5,12,1,0,30
+Denoising,No filter,High,5,12,2,0,30
+Denoising,No filter,High,5,12,3,0,0
+Denoising,No filter,High,5,12,4,0,0
+Denoising,No filter,High,5,12,5,0,10
+Denoising,No filter,High,5,12,6,0,10
+Denoising,No filter,High,5,12,7,0,0
+Denoising,No filter,High,5,12,8,0,10
+Denoising,No filter,High,5,12,9,0,0
+Denoising,No filter,High,5,12,10,0,20
+Denoising,No filter,High,5,12,11,0,10
+Denoising,No filter,High,5,12,12,0,20
+Denoising,No filter,High,5,12,13,0,0
+Denoising,No filter,High,5,12,14,0,0
+Denoising,No filter,High,5,12,15,0,20
+Denoising,No filter,High,5,12,16,0,0
+Denoising,No filter,High,5,12,17,0,10
+Denoising,No filter,High,5,12,18,0,20
+Denoising,No filter,High,5,12,19,0,10
+Denoising,No filter,High,5,12,20,0,40
+Denoising,No filter,High,6,9,1,0,40
+Denoising,No filter,High,6,9,2,0,10
+Denoising,No filter,High,6,9,3,0,40
+Denoising,No filter,High,6,9,4,0,50
+Denoising,No filter,High,6,9,5,0,10
+Denoising,No filter,High,6,9,6,0,30
+Denoising,No filter,High,6,9,7,0,40
+Denoising,No filter,High,6,9,8,0,60
+Denoising,No filter,High,6,9,9,0,70
+Denoising,No filter,High,6,9,10,0,10
+Denoising,No filter,High,6,9,11,0,40
+Denoising,No filter,High,6,9,12,0,30
+Denoising,No filter,High,6,9,13,0,20
+Denoising,No filter,High,6,9,14,0,0
+Denoising,No filter,High,6,9,15,0,50
+Denoising,No filter,High,6,9,16,0,30
+Denoising,No filter,High,6,9,17,0,30
+Denoising,No filter,High,6,9,18,0,30
+Denoising,No filter,High,6,9,19,0,60
+Denoising,No filter,High,6,9,20,0,20
+Denoising,No filter,Moderate,1,36,1,0,10
+Denoising,No filter,Moderate,1,36,2,0,100
+Denoising,No filter,Moderate,1,36,3,0,90
+Denoising,No filter,Moderate,1,36,4,0,20
+Denoising,No filter,Moderate,1,36,5,0,10
+Denoising,No filter,Moderate,1,36,6,0,10
+Denoising,No filter,Moderate,1,36,7,0,30
+Denoising,No filter,Moderate,1,36,8,0,50
+Denoising,No filter,Moderate,1,36,9,0,30
+Denoising,No filter,Moderate,1,36,10,0,70
+Denoising,No filter,Moderate,1,36,11,0,10
+Denoising,No filter,Moderate,1,36,12,0,50
+Denoising,No filter,Moderate,1,36,13,0,60
+Denoising,No filter,Moderate,1,36,14,0,30
+Denoising,No filter,Moderate,1,36,15,0,50
+Denoising,No filter,Moderate,1,36,16,0,0
+Denoising,No filter,Moderate,1,36,17,0,40
+Denoising,No filter,Moderate,1,36,18,0,60
+Denoising,No filter,Moderate,1,36,19,0,70
+Denoising,No filter,Moderate,1,36,20,0,60
+Denoising,No filter,Moderate,2,27,1,0,10
+Denoising,No filter,Moderate,2,27,2,0,20
+Denoising,No filter,Moderate,2,27,3,0,20
+Denoising,No filter,Moderate,2,27,4,0,0
+Denoising,No filter,Moderate,2,27,5,0,20
+Denoising,No filter,Moderate,2,27,6,0,20
+Denoising,No filter,Moderate,2,27,7,0,0
+Denoising,No filter,Moderate,2,27,8,0,10
+Denoising,No filter,Moderate,2,27,9,0,0
+Denoising,No filter,Moderate,2,27,10,0,10
+Denoising,No filter,Moderate,2,27,11,0,0
+Denoising,No filter,Moderate,2,27,12,0,0
+Denoising,No filter,Moderate,2,27,13,0,30
+Denoising,No filter,Moderate,2,27,14,0,10
+Denoising,No filter,Moderate,2,27,15,0,10
+Denoising,No filter,Moderate,2,27,16,0,10
+Denoising,No filter,Moderate,2,27,17,0,10
+Denoising,No filter,Moderate,2,27,18,0,20
+Denoising,No filter,Moderate,2,27,19,0,10
+Denoising,No filter,Moderate,2,27,20,0,0
+Denoising,No filter,Moderate,3,21,1,0,0
+Denoising,No filter,Moderate,3,21,2,0,0
+Denoising,No filter,Moderate,3,21,3,0,0
+Denoising,No filter,Moderate,3,21,4,0,0
+Denoising,No filter,Moderate,3,21,5,0,0
+Denoising,No filter,Moderate,3,21,6,0,0
+Denoising,No filter,Moderate,3,21,7,0,0
+Denoising,No filter,Moderate,3,21,8,0,0
+Denoising,No filter,Moderate,3,21,9,0,0
+Denoising,No filter,Moderate,3,21,10,0,0
+Denoising,No filter,Moderate,3,21,11,0,0
+Denoising,No filter,Moderate,3,21,12,0,10
+Denoising,No filter,Moderate,3,21,13,0,0
+Denoising,No filter,Moderate,3,21,14,0,0
+Denoising,No filter,Moderate,3,21,15,0,10
+Denoising,No filter,Moderate,3,21,16,0,0
+Denoising,No filter,Moderate,3,21,17,0,10
+Denoising,No filter,Moderate,3,21,18,0,0
+Denoising,No filter,Moderate,3,21,19,0,0
+Denoising,No filter,Moderate,3,21,20,0,0
+Denoising,No filter,Moderate,4,16,1,0,0
+Denoising,No filter,Moderate,4,16,2,0,0
+Denoising,No filter,Moderate,4,16,3,0,0
+Denoising,No filter,Moderate,4,16,4,0,0
+Denoising,No filter,Moderate,4,16,5,0,0
+Denoising,No filter,Moderate,4,16,6,0,0
+Denoising,No filter,Moderate,4,16,7,0,0
+Denoising,No filter,Moderate,4,16,8,0,10
+Denoising,No filter,Moderate,4,16,9,0,0
+Denoising,No filter,Moderate,4,16,10,0,0
+Denoising,No filter,Moderate,4,16,11,0,10
+Denoising,No filter,Moderate,4,16,12,0,0
+Denoising,No filter,Moderate,4,16,13,0,0
+Denoising,No filter,Moderate,4,16,14,0,0
+Denoising,No filter,Moderate,4,16,15,0,0
+Denoising,No filter,Moderate,4,16,16,0,0
+Denoising,No filter,Moderate,4,16,17,0,0
+Denoising,No filter,Moderate,4,16,18,0,10
+Denoising,No filter,Moderate,4,16,19,0,0
+Denoising,No filter,Moderate,4,16,20,0,10
+Denoising,No filter,Moderate,5,12,1,0,10
+Denoising,No filter,Moderate,5,12,2,0,10
+Denoising,No filter,Moderate,5,12,3,0,0
+Denoising,No filter,Moderate,5,12,4,0,0
+Denoising,No filter,Moderate,5,12,5,0,0
+Denoising,No filter,Moderate,5,12,6,0,0
+Denoising,No filter,Moderate,5,12,7,0,0
+Denoising,No filter,Moderate,5,12,8,0,0
+Denoising,No filter,Moderate,5,12,9,0,0
+Denoising,No filter,Moderate,5,12,10,0,0
+Denoising,No filter,Moderate,5,12,11,0,0
+Denoising,No filter,Moderate,5,12,12,0,0
+Denoising,No filter,Moderate,5,12,13,0,0
+Denoising,No filter,Moderate,5,12,14,0,0
+Denoising,No filter,Moderate,5,12,15,0,0
+Denoising,No filter,Moderate,5,12,16,0,0
+Denoising,No filter,Moderate,5,12,17,0,0
+Denoising,No filter,Moderate,5,12,18,0,0
+Denoising,No filter,Moderate,5,12,19,0,0
+Denoising,No filter,Moderate,5,12,20,0,0
+Denoising,No filter,Moderate,6,9,1,0,10
+Denoising,No filter,Moderate,6,9,2,0,0
+Denoising,No filter,Moderate,6,9,3,0,0
+Denoising,No filter,Moderate,6,9,4,0,0
+Denoising,No filter,Moderate,6,9,5,0,0
+Denoising,No filter,Moderate,6,9,6,0,0
+Denoising,No filter,Moderate,6,9,7,0,0
+Denoising,No filter,Moderate,6,9,8,0,0
+Denoising,No filter,Moderate,6,9,9,0,30
+Denoising,No filter,Moderate,6,9,10,0,0
+Denoising,No filter,Moderate,6,9,11,0,0
+Denoising,No filter,Moderate,6,9,12,0,10
+Denoising,No filter,Moderate,6,9,13,0,0
+Denoising,No filter,Moderate,6,9,14,0,0
+Denoising,No filter,Moderate,6,9,15,0,10
+Denoising,No filter,Moderate,6,9,16,0,0
+Denoising,No filter,Moderate,6,9,17,0,0
+Denoising,No filter,Moderate,6,9,18,0,0
+Denoising,No filter,Moderate,6,9,19,0,20
+Denoising,No filter,Moderate,6,9,20,0,10
+Denoising,No filter,Very_High,1,36,1,0,100
+Denoising,No filter,Very_High,1,36,2,0,100
+Denoising,No filter,Very_High,1,36,3,0,100
+Denoising,No filter,Very_High,1,36,4,0,100
+Denoising,No filter,Very_High,1,36,5,0,100
+Denoising,No filter,Very_High,1,36,6,0,100
+Denoising,No filter,Very_High,1,36,7,0,100
+Denoising,No filter,Very_High,1,36,8,0,100
+Denoising,No filter,Very_High,1,36,9,0,100
+Denoising,No filter,Very_High,1,36,10,0,100
+Denoising,No filter,Very_High,1,36,11,0,90
+Denoising,No filter,Very_High,1,36,12,0,100
+Denoising,No filter,Very_High,1,36,13,0,100
+Denoising,No filter,Very_High,1,36,14,0,100
+Denoising,No filter,Very_High,1,36,15,0,100
+Denoising,No filter,Very_High,1,36,16,0,100
+Denoising,No filter,Very_High,1,36,17,0,100
+Denoising,No filter,Very_High,1,36,18,0,100
+Denoising,No filter,Very_High,1,36,19,0,100
+Denoising,No filter,Very_High,1,36,20,0,100
+Denoising,No filter,Very_High,2,27,1,0,70
+Denoising,No filter,Very_High,2,27,2,0,100
+Denoising,No filter,Very_High,2,27,3,0,90
+Denoising,No filter,Very_High,2,27,4,0,90
+Denoising,No filter,Very_High,2,27,5,0,90
+Denoising,No filter,Very_High,2,27,6,0,100
+Denoising,No filter,Very_High,2,27,7,0,70
+Denoising,No filter,Very_High,2,27,8,0,80
+Denoising,No filter,Very_High,2,27,9,0,80
+Denoising,No filter,Very_High,2,27,10,0,80
+Denoising,No filter,Very_High,2,27,11,0,70
+Denoising,No filter,Very_High,2,27,12,0,100
+Denoising,No filter,Very_High,2,27,13,0,100
+Denoising,No filter,Very_High,2,27,14,0,100
+Denoising,No filter,Very_High,2,27,15,0,90
+Denoising,No filter,Very_High,2,27,16,0,70
+Denoising,No filter,Very_High,2,27,17,0,100
+Denoising,No filter,Very_High,2,27,18,0,100
+Denoising,No filter,Very_High,2,27,19,0,80
+Denoising,No filter,Very_High,2,27,20,0,90
+Denoising,No filter,Very_High,3,21,1,0,20
+Denoising,No filter,Very_High,3,21,2,0,40
+Denoising,No filter,Very_High,3,21,3,0,30
+Denoising,No filter,Very_High,3,21,4,0,40
+Denoising,No filter,Very_High,3,21,5,0,20
+Denoising,No filter,Very_High,3,21,6,0,30
+Denoising,No filter,Very_High,3,21,7,0,40
+Denoising,No filter,Very_High,3,21,8,0,50
+Denoising,No filter,Very_High,3,21,9,0,50
+Denoising,No filter,Very_High,3,21,10,0,20
+Denoising,No filter,Very_High,3,21,11,0,40
+Denoising,No filter,Very_High,3,21,12,0,40
+Denoising,No filter,Very_High,3,21,13,0,40
+Denoising,No filter,Very_High,3,21,14,0,10
+Denoising,No filter,Very_High,3,21,15,0,40
+Denoising,No filter,Very_High,3,21,16,0,30
+Denoising,No filter,Very_High,3,21,17,0,70
+Denoising,No filter,Very_High,3,21,18,0,20
+Denoising,No filter,Very_High,3,21,19,0,20
+Denoising,No filter,Very_High,3,21,20,0,30
+Denoising,No filter,Very_High,4,16,1,0,30
+Denoising,No filter,Very_High,4,16,2,0,30
+Denoising,No filter,Very_High,4,16,3,0,50
+Denoising,No filter,Very_High,4,16,4,0,20
+Denoising,No filter,Very_High,4,16,5,0,30
+Denoising,No filter,Very_High,4,16,6,0,20
+Denoising,No filter,Very_High,4,16,7,0,20
+Denoising,No filter,Very_High,4,16,8,0,50
+Denoising,No filter,Very_High,4,16,9,0,40
+Denoising,No filter,Very_High,4,16,10,0,40
+Denoising,No filter,Very_High,4,16,11,0,20
+Denoising,No filter,Very_High,4,16,12,0,70
+Denoising,No filter,Very_High,4,16,13,0,40
+Denoising,No filter,Very_High,4,16,14,0,20
+Denoising,No filter,Very_High,4,16,15,0,40
+Denoising,No filter,Very_High,4,16,16,0,10
+Denoising,No filter,Very_High,4,16,17,0,50
+Denoising,No filter,Very_High,4,16,18,0,60
+Denoising,No filter,Very_High,4,16,19,0,40
+Denoising,No filter,Very_High,4,16,20,0,40
+Denoising,No filter,Very_High,5,12,1,0,60
+Denoising,No filter,Very_High,5,12,2,0,40
+Denoising,No filter,Very_High,5,12,3,0,40
+Denoising,No filter,Very_High,5,12,4,0,20
+Denoising,No filter,Very_High,5,12,5,0,60
+Denoising,No filter,Very_High,5,12,6,0,60
+Denoising,No filter,Very_High,5,12,7,0,30
+Denoising,No filter,Very_High,5,12,8,0,60
+Denoising,No filter,Very_High,5,12,9,0,10
+Denoising,No filter,Very_High,5,12,10,0,50
+Denoising,No filter,Very_High,5,12,11,0,40
+Denoising,No filter,Very_High,5,12,12,0,60
+Denoising,No filter,Very_High,5,12,13,0,0
+Denoising,No filter,Very_High,5,12,14,0,10
+Denoising,No filter,Very_High,5,12,15,0,60
+Denoising,No filter,Very_High,5,12,16,0,50
+Denoising,No filter,Very_High,5,12,17,0,20
+Denoising,No filter,Very_High,5,12,18,0,70
+Denoising,No filter,Very_High,5,12,19,0,40
+Denoising,No filter,Very_High,5,12,20,0,50
+Denoising,No filter,Very_High,6,9,1,0,60
+Denoising,No filter,Very_High,6,9,2,0,40
+Denoising,No filter,Very_High,6,9,3,0,50
+Denoising,No filter,Very_High,6,9,4,0,70
+Denoising,No filter,Very_High,6,9,5,0,30
+Denoising,No filter,Very_High,6,9,6,0,40
+Denoising,No filter,Very_High,6,9,7,0,70
+Denoising,No filter,Very_High,6,9,8,0,70
+Denoising,No filter,Very_High,6,9,9,0,80
+Denoising,No filter,Very_High,6,9,10,0,40
+Denoising,No filter,Very_High,6,9,11,0,70
+Denoising,No filter,Very_High,6,9,12,0,40
+Denoising,No filter,Very_High,6,9,13,0,30
+Denoising,No filter,Very_High,6,9,14,0,50
+Denoising,No filter,Very_High,6,9,15,0,80
+Denoising,No filter,Very_High,6,9,16,0,40
+Denoising,No filter,Very_High,6,9,17,0,40
+Denoising,No filter,Very_High,6,9,18,0,60
+Denoising,No filter,Very_High,6,9,19,0,80
+Denoising,No filter,Very_High,6,9,20,0,30
+Hot-sphere ROI,Expansion,High,1,36,1,100,0
+Hot-sphere ROI,Expansion,High,1,36,2,100,0
+Hot-sphere ROI,Expansion,High,1,36,3,100,0
+Hot-sphere ROI,Expansion,High,1,36,4,100,0
+Hot-sphere ROI,Expansion,High,1,36,5,100,0
+Hot-sphere ROI,Expansion,High,1,36,6,100,0
+Hot-sphere ROI,Expansion,High,1,36,7,100,0
+Hot-sphere ROI,Expansion,High,1,36,8,100,0
+Hot-sphere ROI,Expansion,High,1,36,9,100,0
+Hot-sphere ROI,Expansion,High,1,36,10,100,0
+Hot-sphere ROI,Expansion,High,1,36,11,100,0
+Hot-sphere ROI,Expansion,High,1,36,12,100,0
+Hot-sphere ROI,Expansion,High,1,36,13,100,0
+Hot-sphere ROI,Expansion,High,1,36,14,100,0
+Hot-sphere ROI,Expansion,High,1,36,15,100,0
+Hot-sphere ROI,Expansion,High,1,36,16,100,0
+Hot-sphere ROI,Expansion,High,1,36,17,100,0
+Hot-sphere ROI,Expansion,High,1,36,18,100,0
+Hot-sphere ROI,Expansion,High,1,36,19,100,0
+Hot-sphere ROI,Expansion,High,1,36,20,100,0
+Hot-sphere ROI,Expansion,High,2,27,1,100,0
+Hot-sphere ROI,Expansion,High,2,27,2,100,0
+Hot-sphere ROI,Expansion,High,2,27,3,100,0
+Hot-sphere ROI,Expansion,High,2,27,4,100,0
+Hot-sphere ROI,Expansion,High,2,27,5,100,0
+Hot-sphere ROI,Expansion,High,2,27,6,100,0
+Hot-sphere ROI,Expansion,High,2,27,7,100,0
+Hot-sphere ROI,Expansion,High,2,27,8,100,0
+Hot-sphere ROI,Expansion,High,2,27,9,100,0
+Hot-sphere ROI,Expansion,High,2,27,10,100,0
+Hot-sphere ROI,Expansion,High,2,27,11,100,0
+Hot-sphere ROI,Expansion,High,2,27,12,100,0
+Hot-sphere ROI,Expansion,High,2,27,13,100,0
+Hot-sphere ROI,Expansion,High,2,27,14,100,0
+Hot-sphere ROI,Expansion,High,2,27,15,100,0
+Hot-sphere ROI,Expansion,High,2,27,16,100,0
+Hot-sphere ROI,Expansion,High,2,27,17,100,0
+Hot-sphere ROI,Expansion,High,2,27,18,100,0
+Hot-sphere ROI,Expansion,High,2,27,19,100,0
+Hot-sphere ROI,Expansion,High,2,27,20,100,0
+Hot-sphere ROI,Expansion,High,3,21,1,100,0
+Hot-sphere ROI,Expansion,High,3,21,2,100,0
+Hot-sphere ROI,Expansion,High,3,21,3,100,0
+Hot-sphere ROI,Expansion,High,3,21,4,90,0
+Hot-sphere ROI,Expansion,High,3,21,5,100,0
+Hot-sphere ROI,Expansion,High,3,21,6,100,0
+Hot-sphere ROI,Expansion,High,3,21,7,100,0
+Hot-sphere ROI,Expansion,High,3,21,8,70,0
+Hot-sphere ROI,Expansion,High,3,21,9,100,0
+Hot-sphere ROI,Expansion,High,3,21,10,90,0
+Hot-sphere ROI,Expansion,High,3,21,11,90,0
+Hot-sphere ROI,Expansion,High,3,21,12,100,0
+Hot-sphere ROI,Expansion,High,3,21,13,100,0
+Hot-sphere ROI,Expansion,High,3,21,14,90,0
+Hot-sphere ROI,Expansion,High,3,21,15,70,0
+Hot-sphere ROI,Expansion,High,3,21,16,100,0
+Hot-sphere ROI,Expansion,High,3,21,17,100,0
+Hot-sphere ROI,Expansion,High,3,21,18,90,0
+Hot-sphere ROI,Expansion,High,3,21,19,100,0
+Hot-sphere ROI,Expansion,High,3,21,20,90,0
+Hot-sphere ROI,Expansion,High,4,16,1,0,0
+Hot-sphere ROI,Expansion,High,4,16,2,0,0
+Hot-sphere ROI,Expansion,High,4,16,3,0,0
+Hot-sphere ROI,Expansion,High,4,16,4,0,0
+Hot-sphere ROI,Expansion,High,4,16,5,0,0
+Hot-sphere ROI,Expansion,High,4,16,6,0,0
+Hot-sphere ROI,Expansion,High,4,16,7,0,0
+Hot-sphere ROI,Expansion,High,4,16,8,0,0
+Hot-sphere ROI,Expansion,High,4,16,9,0,0
+Hot-sphere ROI,Expansion,High,4,16,10,0,0
+Hot-sphere ROI,Expansion,High,4,16,11,0,0
+Hot-sphere ROI,Expansion,High,4,16,12,0,0
+Hot-sphere ROI,Expansion,High,4,16,13,0,0
+Hot-sphere ROI,Expansion,High,4,16,14,0,0
+Hot-sphere ROI,Expansion,High,4,16,15,0,0
+Hot-sphere ROI,Expansion,High,4,16,16,0,0
+Hot-sphere ROI,Expansion,High,4,16,17,0,0
+Hot-sphere ROI,Expansion,High,4,16,18,0,0
+Hot-sphere ROI,Expansion,High,4,16,19,0,0
+Hot-sphere ROI,Expansion,High,4,16,20,0,0
+Hot-sphere ROI,Expansion,High,5,12,1,0,0
+Hot-sphere ROI,Expansion,High,5,12,2,0,0
+Hot-sphere ROI,Expansion,High,5,12,3,0,0
+Hot-sphere ROI,Expansion,High,5,12,4,0,0
+Hot-sphere ROI,Expansion,High,5,12,5,0,0
+Hot-sphere ROI,Expansion,High,5,12,6,0,0
+Hot-sphere ROI,Expansion,High,5,12,7,0,0
+Hot-sphere ROI,Expansion,High,5,12,8,0,0
+Hot-sphere ROI,Expansion,High,5,12,9,0,0
+Hot-sphere ROI,Expansion,High,5,12,10,0,0
+Hot-sphere ROI,Expansion,High,5,12,11,0,0
+Hot-sphere ROI,Expansion,High,5,12,12,0,0
+Hot-sphere ROI,Expansion,High,5,12,13,0,0
+Hot-sphere ROI,Expansion,High,5,12,14,0,0
+Hot-sphere ROI,Expansion,High,5,12,15,0,0
+Hot-sphere ROI,Expansion,High,5,12,16,0,0
+Hot-sphere ROI,Expansion,High,5,12,17,0,0
+Hot-sphere ROI,Expansion,High,5,12,18,0,0
+Hot-sphere ROI,Expansion,High,5,12,19,0,0
+Hot-sphere ROI,Expansion,High,5,12,20,0,0
+Hot-sphere ROI,Expansion,High,6,9,1,0,0
+Hot-sphere ROI,Expansion,High,6,9,2,0,0
+Hot-sphere ROI,Expansion,High,6,9,3,0,0
+Hot-sphere ROI,Expansion,High,6,9,4,0,0
+Hot-sphere ROI,Expansion,High,6,9,5,0,0
+Hot-sphere ROI,Expansion,High,6,9,6,0,0
+Hot-sphere ROI,Expansion,High,6,9,7,0,0
+Hot-sphere ROI,Expansion,High,6,9,8,0,0
+Hot-sphere ROI,Expansion,High,6,9,9,0,0
+Hot-sphere ROI,Expansion,High,6,9,10,0,0
+Hot-sphere ROI,Expansion,High,6,9,11,0,0
+Hot-sphere ROI,Expansion,High,6,9,12,0,0
+Hot-sphere ROI,Expansion,High,6,9,13,0,0
+Hot-sphere ROI,Expansion,High,6,9,14,0,0
+Hot-sphere ROI,Expansion,High,6,9,15,0,0
+Hot-sphere ROI,Expansion,High,6,9,16,0,0
+Hot-sphere ROI,Expansion,High,6,9,17,0,0
+Hot-sphere ROI,Expansion,High,6,9,18,0,0
+Hot-sphere ROI,Expansion,High,6,9,19,0,0
+Hot-sphere ROI,Expansion,High,6,9,20,0,0
+Hot-sphere ROI,Expansion,Moderate,1,36,1,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,2,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,3,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,4,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,5,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,6,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,7,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,8,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,9,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,10,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,11,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,12,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,13,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,14,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,15,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,16,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,17,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,18,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,19,100,0
+Hot-sphere ROI,Expansion,Moderate,1,36,20,100,0
+Hot-sphere ROI,Expansion,Moderate,2,27,1,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,2,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,3,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,4,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,5,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,6,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,7,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,8,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,9,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,10,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,11,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,12,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,13,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,14,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,15,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,16,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,17,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,18,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,19,0,0
+Hot-sphere ROI,Expansion,Moderate,2,27,20,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,1,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,2,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,3,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,4,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,5,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,6,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,7,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,8,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,9,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,10,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,11,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,12,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,13,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,14,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,15,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,16,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,17,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,18,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,19,0,0
+Hot-sphere ROI,Expansion,Moderate,3,21,20,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,1,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,2,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,3,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,4,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,5,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,6,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,7,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,8,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,9,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,10,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,11,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,12,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,13,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,14,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,15,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,16,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,17,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,18,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,19,0,0
+Hot-sphere ROI,Expansion,Moderate,4,16,20,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,1,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,2,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,3,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,4,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,5,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,6,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,7,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,8,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,9,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,10,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,11,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,12,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,13,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,14,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,15,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,16,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,17,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,18,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,19,0,0
+Hot-sphere ROI,Expansion,Moderate,5,12,20,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,1,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,2,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,3,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,4,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,5,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,6,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,7,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,8,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,9,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,10,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,11,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,12,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,13,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,14,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,15,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,16,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,17,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,18,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,19,0,0
+Hot-sphere ROI,Expansion,Moderate,6,9,20,0,0
+Hot-sphere ROI,Expansion,Very_High,1,36,1,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,2,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,3,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,4,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,5,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,6,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,7,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,8,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,9,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,10,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,11,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,12,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,13,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,14,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,15,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,16,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,17,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,18,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,19,100,0
+Hot-sphere ROI,Expansion,Very_High,1,36,20,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,1,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,2,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,3,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,4,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,5,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,6,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,7,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,8,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,9,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,10,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,11,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,12,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,13,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,14,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,15,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,16,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,17,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,18,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,19,100,0
+Hot-sphere ROI,Expansion,Very_High,2,27,20,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,1,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,2,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,3,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,4,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,5,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,6,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,7,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,8,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,9,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,10,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,11,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,12,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,13,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,14,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,15,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,16,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,17,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,18,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,19,100,0
+Hot-sphere ROI,Expansion,Very_High,3,21,20,100,0
+Hot-sphere ROI,Expansion,Very_High,4,16,1,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,2,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,3,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,4,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,5,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,6,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,7,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,8,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,9,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,10,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,11,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,12,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,13,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,14,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,15,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,16,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,17,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,18,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,19,0,0
+Hot-sphere ROI,Expansion,Very_High,4,16,20,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,1,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,2,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,3,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,4,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,5,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,6,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,7,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,8,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,9,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,10,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,11,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,12,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,13,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,14,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,15,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,16,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,17,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,18,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,19,0,0
+Hot-sphere ROI,Expansion,Very_High,5,12,20,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,1,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,2,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,3,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,4,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,5,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,6,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,7,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,8,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,9,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,10,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,11,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,12,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,13,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,14,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,15,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,16,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,17,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,18,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,19,0,0
+Hot-sphere ROI,Expansion,Very_High,6,9,20,0,0
+Hot-sphere ROI,Shrinkage,High,1,36,1,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,2,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,3,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,4,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,5,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,6,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,7,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,8,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,9,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,10,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,11,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,12,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,13,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,14,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,15,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,16,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,17,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,18,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,19,100,0
+Hot-sphere ROI,Shrinkage,High,1,36,20,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,1,90,0
+Hot-sphere ROI,Shrinkage,High,2,27,2,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,3,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,4,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,5,50,0
+Hot-sphere ROI,Shrinkage,High,2,27,6,90,0
+Hot-sphere ROI,Shrinkage,High,2,27,7,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,8,90,0
+Hot-sphere ROI,Shrinkage,High,2,27,9,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,10,90,0
+Hot-sphere ROI,Shrinkage,High,2,27,11,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,12,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,13,80,0
+Hot-sphere ROI,Shrinkage,High,2,27,14,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,15,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,16,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,17,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,18,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,19,100,0
+Hot-sphere ROI,Shrinkage,High,2,27,20,100,0
+Hot-sphere ROI,Shrinkage,High,3,21,1,10,0
+Hot-sphere ROI,Shrinkage,High,3,21,2,10,0
+Hot-sphere ROI,Shrinkage,High,3,21,3,0,0
+Hot-sphere ROI,Shrinkage,High,3,21,4,10,0
+Hot-sphere ROI,Shrinkage,High,3,21,5,40,0
+Hot-sphere ROI,Shrinkage,High,3,21,6,0,0
+Hot-sphere ROI,Shrinkage,High,3,21,7,0,0
+Hot-sphere ROI,Shrinkage,High,3,21,8,0,0
+Hot-sphere ROI,Shrinkage,High,3,21,9,0,0
+Hot-sphere ROI,Shrinkage,High,3,21,10,10,0
+Hot-sphere ROI,Shrinkage,High,3,21,11,20,0
+Hot-sphere ROI,Shrinkage,High,3,21,12,10,0
+Hot-sphere ROI,Shrinkage,High,3,21,13,20,0
+Hot-sphere ROI,Shrinkage,High,3,21,14,0,0
+Hot-sphere ROI,Shrinkage,High,3,21,15,10,0
+Hot-sphere ROI,Shrinkage,High,3,21,16,0,0
+Hot-sphere ROI,Shrinkage,High,3,21,17,40,0
+Hot-sphere ROI,Shrinkage,High,3,21,18,40,0
+Hot-sphere ROI,Shrinkage,High,3,21,19,0,0
+Hot-sphere ROI,Shrinkage,High,3,21,20,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,1,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,2,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,3,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,4,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,5,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,6,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,7,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,8,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,9,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,10,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,11,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,12,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,13,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,14,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,15,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,16,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,17,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,18,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,19,0,0
+Hot-sphere ROI,Shrinkage,High,4,16,20,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,1,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,2,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,3,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,4,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,5,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,6,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,7,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,8,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,9,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,10,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,11,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,12,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,13,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,14,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,15,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,16,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,17,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,18,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,19,0,0
+Hot-sphere ROI,Shrinkage,High,5,12,20,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,1,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,2,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,3,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,4,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,5,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,6,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,7,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,8,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,9,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,10,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,11,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,12,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,13,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,14,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,15,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,16,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,17,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,18,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,19,0,0
+Hot-sphere ROI,Shrinkage,High,6,9,20,0,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,1,50,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,2,60,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,3,80,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,4,60,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,5,50,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,6,40,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,7,40,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,8,40,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,9,50,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,10,50,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,11,80,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,12,70,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,13,80,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,14,40,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,15,70,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,16,70,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,17,90,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,18,60,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,19,60,0
+Hot-sphere ROI,Shrinkage,Moderate,1,36,20,70,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,1,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,2,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,3,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,4,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,5,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,6,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,7,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,8,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,9,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,10,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,11,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,12,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,13,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,14,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,15,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,16,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,17,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,18,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,19,0,0
+Hot-sphere ROI,Shrinkage,Moderate,2,27,20,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,1,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,2,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,3,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,4,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,5,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,6,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,7,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,8,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,9,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,10,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,11,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,12,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,13,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,14,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,15,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,16,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,17,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,18,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,19,0,0
+Hot-sphere ROI,Shrinkage,Moderate,3,21,20,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,1,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,2,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,3,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,4,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,5,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,6,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,7,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,8,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,9,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,10,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,11,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,12,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,13,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,14,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,15,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,16,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,17,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,18,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,19,0,0
+Hot-sphere ROI,Shrinkage,Moderate,4,16,20,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,1,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,2,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,3,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,4,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,5,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,6,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,7,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,8,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,9,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,10,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,11,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,12,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,13,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,14,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,15,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,16,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,17,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,18,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,19,0,0
+Hot-sphere ROI,Shrinkage,Moderate,5,12,20,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,1,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,2,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,3,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,4,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,5,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,6,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,7,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,8,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,9,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,10,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,11,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,12,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,13,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,14,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,15,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,16,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,17,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,18,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,19,0,0
+Hot-sphere ROI,Shrinkage,Moderate,6,9,20,0,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,1,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,2,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,3,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,4,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,5,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,6,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,7,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,8,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,9,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,10,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,11,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,12,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,13,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,14,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,15,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,16,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,17,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,18,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,19,100,0
+Hot-sphere ROI,Shrinkage,Very_High,1,36,20,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,1,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,2,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,3,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,4,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,5,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,6,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,7,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,8,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,9,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,10,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,11,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,12,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,13,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,14,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,15,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,16,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,17,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,18,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,19,100,0
+Hot-sphere ROI,Shrinkage,Very_High,2,27,20,100,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,1,100,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,2,100,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,3,70,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,4,100,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,5,80,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,6,100,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,7,70,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,8,30,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,9,40,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,10,50,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,11,90,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,12,100,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,13,80,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,14,40,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,15,100,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,16,50,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,17,100,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,18,80,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,19,70,0
+Hot-sphere ROI,Shrinkage,Very_High,3,21,20,90,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,1,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,2,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,3,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,4,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,5,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,6,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,7,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,8,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,9,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,10,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,11,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,12,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,13,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,14,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,15,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,16,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,17,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,18,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,19,0,0
+Hot-sphere ROI,Shrinkage,Very_High,4,16,20,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,1,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,2,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,3,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,4,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,5,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,6,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,7,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,8,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,9,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,10,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,11,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,12,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,13,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,14,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,15,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,16,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,17,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,18,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,19,0,0
+Hot-sphere ROI,Shrinkage,Very_High,5,12,20,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,1,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,2,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,3,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,4,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,5,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,6,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,7,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,8,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,9,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,10,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,11,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,12,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,13,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,14,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,15,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,16,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,17,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,18,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,19,0,0
+Hot-sphere ROI,Shrinkage,Very_High,6,9,20,0,0
+Registration,Rigid transform,High,1,36,1,80,0
+Registration,Rigid transform,High,1,36,2,70,0
+Registration,Rigid transform,High,1,36,3,80,0
+Registration,Rigid transform,High,1,36,4,60,0
+Registration,Rigid transform,High,1,36,5,30,0
+Registration,Rigid transform,High,1,36,6,50,0
+Registration,Rigid transform,High,1,36,7,60,0
+Registration,Rigid transform,High,1,36,8,70,0
+Registration,Rigid transform,High,1,36,9,30,0
+Registration,Rigid transform,High,1,36,10,70,0
+Registration,Rigid transform,High,1,36,11,80,0
+Registration,Rigid transform,High,1,36,12,70,0
+Registration,Rigid transform,High,1,36,13,50,0
+Registration,Rigid transform,High,1,36,14,60,0
+Registration,Rigid transform,High,1,36,15,70,0
+Registration,Rigid transform,High,1,36,16,60,0
+Registration,Rigid transform,High,1,36,17,50,0
+Registration,Rigid transform,High,1,36,18,50,0
+Registration,Rigid transform,High,1,36,19,60,0
+Registration,Rigid transform,High,1,36,20,60,0
+Registration,Rigid transform,High,2,27,1,100,0
+Registration,Rigid transform,High,2,27,2,70,0
+Registration,Rigid transform,High,2,27,3,80,0
+Registration,Rigid transform,High,2,27,4,60,0
+Registration,Rigid transform,High,2,27,5,50,0
+Registration,Rigid transform,High,2,27,6,40,0
+Registration,Rigid transform,High,2,27,7,70,0
+Registration,Rigid transform,High,2,27,8,80,0
+Registration,Rigid transform,High,2,27,9,70,0
+Registration,Rigid transform,High,2,27,10,80,0
+Registration,Rigid transform,High,2,27,11,80,0
+Registration,Rigid transform,High,2,27,12,60,0
+Registration,Rigid transform,High,2,27,13,70,0
+Registration,Rigid transform,High,2,27,14,60,0
+Registration,Rigid transform,High,2,27,15,80,0
+Registration,Rigid transform,High,2,27,16,80,0
+Registration,Rigid transform,High,2,27,17,50,0
+Registration,Rigid transform,High,2,27,18,60,0
+Registration,Rigid transform,High,2,27,19,60,0
+Registration,Rigid transform,High,2,27,20,50,0
+Registration,Rigid transform,High,3,21,1,90,0
+Registration,Rigid transform,High,3,21,2,70,0
+Registration,Rigid transform,High,3,21,3,80,0
+Registration,Rigid transform,High,3,21,4,70,0
+Registration,Rigid transform,High,3,21,5,50,0
+Registration,Rigid transform,High,3,21,6,70,0
+Registration,Rigid transform,High,3,21,7,70,0
+Registration,Rigid transform,High,3,21,8,80,0
+Registration,Rigid transform,High,3,21,9,80,0
+Registration,Rigid transform,High,3,21,10,70,0
+Registration,Rigid transform,High,3,21,11,90,0
+Registration,Rigid transform,High,3,21,12,60,0
+Registration,Rigid transform,High,3,21,13,80,0
+Registration,Rigid transform,High,3,21,14,30,0
+Registration,Rigid transform,High,3,21,15,60,0
+Registration,Rigid transform,High,3,21,16,70,0
+Registration,Rigid transform,High,3,21,17,40,0
+Registration,Rigid transform,High,3,21,18,70,0
+Registration,Rigid transform,High,3,21,19,70,0
+Registration,Rigid transform,High,3,21,20,60,0
+Registration,Rigid transform,High,4,16,1,60,0
+Registration,Rigid transform,High,4,16,2,50,0
+Registration,Rigid transform,High,4,16,3,80,0
+Registration,Rigid transform,High,4,16,4,40,0
+Registration,Rigid transform,High,4,16,5,30,10
+Registration,Rigid transform,High,4,16,6,40,0
+Registration,Rigid transform,High,4,16,7,70,0
+Registration,Rigid transform,High,4,16,8,40,0
+Registration,Rigid transform,High,4,16,9,60,0
+Registration,Rigid transform,High,4,16,10,40,10
+Registration,Rigid transform,High,4,16,11,70,0
+Registration,Rigid transform,High,4,16,12,20,0
+Registration,Rigid transform,High,4,16,13,60,0
+Registration,Rigid transform,High,4,16,14,20,0
+Registration,Rigid transform,High,4,16,15,0,0
+Registration,Rigid transform,High,4,16,16,60,0
+Registration,Rigid transform,High,4,16,17,30,0
+Registration,Rigid transform,High,4,16,18,50,0
+Registration,Rigid transform,High,4,16,19,30,0
+Registration,Rigid transform,High,4,16,20,50,0
+Registration,Rigid transform,High,5,12,1,80,10
+Registration,Rigid transform,High,5,12,2,60,0
+Registration,Rigid transform,High,5,12,3,60,0
+Registration,Rigid transform,High,5,12,4,50,10
+Registration,Rigid transform,High,5,12,5,30,10
+Registration,Rigid transform,High,5,12,6,20,0
+Registration,Rigid transform,High,5,12,7,60,10
+Registration,Rigid transform,High,5,12,8,60,10
+Registration,Rigid transform,High,5,12,9,50,0
+Registration,Rigid transform,High,5,12,10,60,20
+Registration,Rigid transform,High,5,12,11,70,10
+Registration,Rigid transform,High,5,12,12,50,10
+Registration,Rigid transform,High,5,12,13,70,20
+Registration,Rigid transform,High,5,12,14,20,10
+Registration,Rigid transform,High,5,12,15,40,0
+Registration,Rigid transform,High,5,12,16,30,10
+Registration,Rigid transform,High,5,12,17,60,0
+Registration,Rigid transform,High,5,12,18,60,20
+Registration,Rigid transform,High,5,12,19,40,40
+Registration,Rigid transform,High,5,12,20,60,10
+Registration,Rigid transform,High,6,9,1,50,10
+Registration,Rigid transform,High,6,9,2,40,30
+Registration,Rigid transform,High,6,9,3,50,20
+Registration,Rigid transform,High,6,9,4,10,10
+Registration,Rigid transform,High,6,9,5,20,20
+Registration,Rigid transform,High,6,9,6,10,10
+Registration,Rigid transform,High,6,9,7,60,0
+Registration,Rigid transform,High,6,9,8,30,20
+Registration,Rigid transform,High,6,9,9,10,0
+Registration,Rigid transform,High,6,9,10,40,20
+Registration,Rigid transform,High,6,9,11,30,0
+Registration,Rigid transform,High,6,9,12,50,30
+Registration,Rigid transform,High,6,9,13,50,10
+Registration,Rigid transform,High,6,9,14,10,0
+Registration,Rigid transform,High,6,9,15,30,20
+Registration,Rigid transform,High,6,9,16,60,30
+Registration,Rigid transform,High,6,9,17,60,20
+Registration,Rigid transform,High,6,9,18,30,30
+Registration,Rigid transform,High,6,9,19,30,0
+Registration,Rigid transform,High,6,9,20,60,20
+Registration,Rigid transform,Moderate,1,36,1,40,0
+Registration,Rigid transform,Moderate,1,36,2,20,0
+Registration,Rigid transform,Moderate,1,36,3,50,0
+Registration,Rigid transform,Moderate,1,36,4,30,0
+Registration,Rigid transform,Moderate,1,36,5,20,0
+Registration,Rigid transform,Moderate,1,36,6,20,0
+Registration,Rigid transform,Moderate,1,36,7,20,0
+Registration,Rigid transform,Moderate,1,36,8,50,0
+Registration,Rigid transform,Moderate,1,36,9,20,0
+Registration,Rigid transform,Moderate,1,36,10,30,0
+Registration,Rigid transform,Moderate,1,36,11,40,0
+Registration,Rigid transform,Moderate,1,36,12,40,0
+Registration,Rigid transform,Moderate,1,36,13,10,0
+Registration,Rigid transform,Moderate,1,36,14,0,0
+Registration,Rigid transform,Moderate,1,36,15,30,0
+Registration,Rigid transform,Moderate,1,36,16,10,0
+Registration,Rigid transform,Moderate,1,36,17,10,0
+Registration,Rigid transform,Moderate,1,36,18,20,0
+Registration,Rigid transform,Moderate,1,36,19,30,0
+Registration,Rigid transform,Moderate,1,36,20,40,0
+Registration,Rigid transform,Moderate,2,27,1,50,0
+Registration,Rigid transform,Moderate,2,27,2,30,0
+Registration,Rigid transform,Moderate,2,27,3,70,0
+Registration,Rigid transform,Moderate,2,27,4,40,0
+Registration,Rigid transform,Moderate,2,27,5,10,0
+Registration,Rigid transform,Moderate,2,27,6,20,0
+Registration,Rigid transform,Moderate,2,27,7,30,0
+Registration,Rigid transform,Moderate,2,27,8,50,0
+Registration,Rigid transform,Moderate,2,27,9,30,0
+Registration,Rigid transform,Moderate,2,27,10,30,0
+Registration,Rigid transform,Moderate,2,27,11,40,0
+Registration,Rigid transform,Moderate,2,27,12,20,0
+Registration,Rigid transform,Moderate,2,27,13,30,0
+Registration,Rigid transform,Moderate,2,27,14,30,0
+Registration,Rigid transform,Moderate,2,27,15,30,0
+Registration,Rigid transform,Moderate,2,27,16,30,0
+Registration,Rigid transform,Moderate,2,27,17,10,0
+Registration,Rigid transform,Moderate,2,27,18,30,0
+Registration,Rigid transform,Moderate,2,27,19,30,0
+Registration,Rigid transform,Moderate,2,27,20,40,0
+Registration,Rigid transform,Moderate,3,21,1,50,0
+Registration,Rigid transform,Moderate,3,21,2,50,0
+Registration,Rigid transform,Moderate,3,21,3,60,0
+Registration,Rigid transform,Moderate,3,21,4,30,0
+Registration,Rigid transform,Moderate,3,21,5,40,0
+Registration,Rigid transform,Moderate,3,21,6,30,0
+Registration,Rigid transform,Moderate,3,21,7,30,0
+Registration,Rigid transform,Moderate,3,21,8,30,0
+Registration,Rigid transform,Moderate,3,21,9,40,0
+Registration,Rigid transform,Moderate,3,21,10,50,0
+Registration,Rigid transform,Moderate,3,21,11,60,0
+Registration,Rigid transform,Moderate,3,21,12,20,0
+Registration,Rigid transform,Moderate,3,21,13,40,0
+Registration,Rigid transform,Moderate,3,21,14,20,0
+Registration,Rigid transform,Moderate,3,21,15,20,0
+Registration,Rigid transform,Moderate,3,21,16,60,0
+Registration,Rigid transform,Moderate,3,21,17,30,0
+Registration,Rigid transform,Moderate,3,21,18,50,0
+Registration,Rigid transform,Moderate,3,21,19,20,0
+Registration,Rigid transform,Moderate,3,21,20,40,0
+Registration,Rigid transform,Moderate,4,16,1,0,0
+Registration,Rigid transform,Moderate,4,16,2,30,0
+Registration,Rigid transform,Moderate,4,16,3,40,0
+Registration,Rigid transform,Moderate,4,16,4,20,0
+Registration,Rigid transform,Moderate,4,16,5,10,0
+Registration,Rigid transform,Moderate,4,16,6,0,0
+Registration,Rigid transform,Moderate,4,16,7,30,0
+Registration,Rigid transform,Moderate,4,16,8,10,0
+Registration,Rigid transform,Moderate,4,16,9,0,0
+Registration,Rigid transform,Moderate,4,16,10,20,0
+Registration,Rigid transform,Moderate,4,16,11,20,0
+Registration,Rigid transform,Moderate,4,16,12,0,0
+Registration,Rigid transform,Moderate,4,16,13,10,0
+Registration,Rigid transform,Moderate,4,16,14,10,0
+Registration,Rigid transform,Moderate,4,16,15,0,0
+Registration,Rigid transform,Moderate,4,16,16,0,0
+Registration,Rigid transform,Moderate,4,16,17,0,0
+Registration,Rigid transform,Moderate,4,16,18,30,0
+Registration,Rigid transform,Moderate,4,16,19,10,0
+Registration,Rigid transform,Moderate,4,16,20,20,0
+Registration,Rigid transform,Moderate,5,12,1,30,0
+Registration,Rigid transform,Moderate,5,12,2,30,0
+Registration,Rigid transform,Moderate,5,12,3,10,0
+Registration,Rigid transform,Moderate,5,12,4,20,0
+Registration,Rigid transform,Moderate,5,12,5,10,0
+Registration,Rigid transform,Moderate,5,12,6,0,0
+Registration,Rigid transform,Moderate,5,12,7,40,0
+Registration,Rigid transform,Moderate,5,12,8,10,0
+Registration,Rigid transform,Moderate,5,12,9,10,0
+Registration,Rigid transform,Moderate,5,12,10,20,0
+Registration,Rigid transform,Moderate,5,12,11,10,0
+Registration,Rigid transform,Moderate,5,12,12,0,0
+Registration,Rigid transform,Moderate,5,12,13,0,0
+Registration,Rigid transform,Moderate,5,12,14,10,0
+Registration,Rigid transform,Moderate,5,12,15,0,0
+Registration,Rigid transform,Moderate,5,12,16,10,0
+Registration,Rigid transform,Moderate,5,12,17,20,0
+Registration,Rigid transform,Moderate,5,12,18,20,0
+Registration,Rigid transform,Moderate,5,12,19,20,10
+Registration,Rigid transform,Moderate,5,12,20,20,0
+Registration,Rigid transform,Moderate,6,9,1,20,0
+Registration,Rigid transform,Moderate,6,9,2,10,10
+Registration,Rigid transform,Moderate,6,9,3,0,0
+Registration,Rigid transform,Moderate,6,9,4,10,0
+Registration,Rigid transform,Moderate,6,9,5,20,20
+Registration,Rigid transform,Moderate,6,9,6,0,0
+Registration,Rigid transform,Moderate,6,9,7,20,0
+Registration,Rigid transform,Moderate,6,9,8,10,0
+Registration,Rigid transform,Moderate,6,9,9,0,0
+Registration,Rigid transform,Moderate,6,9,10,20,0
+Registration,Rigid transform,Moderate,6,9,11,20,0
+Registration,Rigid transform,Moderate,6,9,12,0,0
+Registration,Rigid transform,Moderate,6,9,13,10,0
+Registration,Rigid transform,Moderate,6,9,14,0,0
+Registration,Rigid transform,Moderate,6,9,15,10,20
+Registration,Rigid transform,Moderate,6,9,16,20,0
+Registration,Rigid transform,Moderate,6,9,17,10,0
+Registration,Rigid transform,Moderate,6,9,18,10,10
+Registration,Rigid transform,Moderate,6,9,19,20,0
+Registration,Rigid transform,Moderate,6,9,20,10,0
+Registration,Rigid transform,Very_High,1,36,1,100,0
+Registration,Rigid transform,Very_High,1,36,2,90,0
+Registration,Rigid transform,Very_High,1,36,3,100,0
+Registration,Rigid transform,Very_High,1,36,4,80,0
+Registration,Rigid transform,Very_High,1,36,5,60,0
+Registration,Rigid transform,Very_High,1,36,6,80,0
+Registration,Rigid transform,Very_High,1,36,7,80,0
+Registration,Rigid transform,Very_High,1,36,8,80,0
+Registration,Rigid transform,Very_High,1,36,9,80,0
+Registration,Rigid transform,Very_High,1,36,10,100,0
+Registration,Rigid transform,Very_High,1,36,11,90,0
+Registration,Rigid transform,Very_High,1,36,12,100,0
+Registration,Rigid transform,Very_High,1,36,13,90,0
+Registration,Rigid transform,Very_High,1,36,14,90,0
+Registration,Rigid transform,Very_High,1,36,15,90,0
+Registration,Rigid transform,Very_High,1,36,16,90,0
+Registration,Rigid transform,Very_High,1,36,17,80,0
+Registration,Rigid transform,Very_High,1,36,18,100,0
+Registration,Rigid transform,Very_High,1,36,19,70,0
+Registration,Rigid transform,Very_High,1,36,20,90,0
+Registration,Rigid transform,Very_High,2,27,1,100,0
+Registration,Rigid transform,Very_High,2,27,2,70,0
+Registration,Rigid transform,Very_High,2,27,3,90,0
+Registration,Rigid transform,Very_High,2,27,4,90,0
+Registration,Rigid transform,Very_High,2,27,5,80,0
+Registration,Rigid transform,Very_High,2,27,6,80,0
+Registration,Rigid transform,Very_High,2,27,7,80,0
+Registration,Rigid transform,Very_High,2,27,8,90,0
+Registration,Rigid transform,Very_High,2,27,9,90,0
+Registration,Rigid transform,Very_High,2,27,10,90,0
+Registration,Rigid transform,Very_High,2,27,11,90,0
+Registration,Rigid transform,Very_High,2,27,12,90,0
+Registration,Rigid transform,Very_High,2,27,13,90,0
+Registration,Rigid transform,Very_High,2,27,14,70,0
+Registration,Rigid transform,Very_High,2,27,15,80,0
+Registration,Rigid transform,Very_High,2,27,16,90,0
+Registration,Rigid transform,Very_High,2,27,17,60,0
+Registration,Rigid transform,Very_High,2,27,18,90,0
+Registration,Rigid transform,Very_High,2,27,19,80,0
+Registration,Rigid transform,Very_High,2,27,20,70,0
+Registration,Rigid transform,Very_High,3,21,1,100,0
+Registration,Rigid transform,Very_High,3,21,2,70,0
+Registration,Rigid transform,Very_High,3,21,3,80,10
+Registration,Rigid transform,Very_High,3,21,4,80,0
+Registration,Rigid transform,Very_High,3,21,5,70,0
+Registration,Rigid transform,Very_High,3,21,6,90,0
+Registration,Rigid transform,Very_High,3,21,7,80,0
+Registration,Rigid transform,Very_High,3,21,8,90,10
+Registration,Rigid transform,Very_High,3,21,9,90,0
+Registration,Rigid transform,Very_High,3,21,10,100,10
+Registration,Rigid transform,Very_High,3,21,11,100,0
+Registration,Rigid transform,Very_High,3,21,12,100,0
+Registration,Rigid transform,Very_High,3,21,13,100,0
+Registration,Rigid transform,Very_High,3,21,14,80,0
+Registration,Rigid transform,Very_High,3,21,15,80,0
+Registration,Rigid transform,Very_High,3,21,16,70,10
+Registration,Rigid transform,Very_High,3,21,17,80,0
+Registration,Rigid transform,Very_High,3,21,18,90,0
+Registration,Rigid transform,Very_High,3,21,19,90,0
+Registration,Rigid transform,Very_High,3,21,20,80,0
+Registration,Rigid transform,Very_High,4,16,1,90,20
+Registration,Rigid transform,Very_High,4,16,2,70,30
+Registration,Rigid transform,Very_High,4,16,3,90,40
+Registration,Rigid transform,Very_High,4,16,4,80,20
+Registration,Rigid transform,Very_High,4,16,5,60,20
+Registration,Rigid transform,Very_High,4,16,6,90,0
+Registration,Rigid transform,Very_High,4,16,7,80,20
+Registration,Rigid transform,Very_High,4,16,8,70,10
+Registration,Rigid transform,Very_High,4,16,9,80,20
+Registration,Rigid transform,Very_High,4,16,10,90,40
+Registration,Rigid transform,Very_High,4,16,11,90,20
+Registration,Rigid transform,Very_High,4,16,12,70,0
+Registration,Rigid transform,Very_High,4,16,13,80,30
+Registration,Rigid transform,Very_High,4,16,14,60,20
+Registration,Rigid transform,Very_High,4,16,15,60,0
+Registration,Rigid transform,Very_High,4,16,16,80,40
+Registration,Rigid transform,Very_High,4,16,17,80,0
+Registration,Rigid transform,Very_High,4,16,18,70,30
+Registration,Rigid transform,Very_High,4,16,19,70,10
+Registration,Rigid transform,Very_High,4,16,20,70,10
+Registration,Rigid transform,Very_High,5,12,1,100,60
+Registration,Rigid transform,Very_High,5,12,2,90,40
+Registration,Rigid transform,Very_High,5,12,3,80,60
+Registration,Rigid transform,Very_High,5,12,4,80,40
+Registration,Rigid transform,Very_High,5,12,5,40,20
+Registration,Rigid transform,Very_High,5,12,6,70,0
+Registration,Rigid transform,Very_High,5,12,7,80,60
+Registration,Rigid transform,Very_High,5,12,8,90,40
+Registration,Rigid transform,Very_High,5,12,9,80,20
+Registration,Rigid transform,Very_High,5,12,10,70,40
+Registration,Rigid transform,Very_High,5,12,11,90,50
+Registration,Rigid transform,Very_High,5,12,12,70,20
+Registration,Rigid transform,Very_High,5,12,13,90,80
+Registration,Rigid transform,Very_High,5,12,14,60,40
+Registration,Rigid transform,Very_High,5,12,15,60,30
+Registration,Rigid transform,Very_High,5,12,16,60,40
+Registration,Rigid transform,Very_High,5,12,17,90,30
+Registration,Rigid transform,Very_High,5,12,18,80,40
+Registration,Rigid transform,Very_High,5,12,19,40,40
+Registration,Rigid transform,Very_High,5,12,20,70,60
+Registration,Rigid transform,Very_High,6,9,1,90,50
+Registration,Rigid transform,Very_High,6,9,2,80,80
+Registration,Rigid transform,Very_High,6,9,3,70,60
+Registration,Rigid transform,Very_High,6,9,4,70,60
+Registration,Rigid transform,Very_High,6,9,5,20,20
+Registration,Rigid transform,Very_High,6,9,6,40,20
+Registration,Rigid transform,Very_High,6,9,7,70,50
+Registration,Rigid transform,Very_High,6,9,8,80,40
+Registration,Rigid transform,Very_High,6,9,9,50,20
+Registration,Rigid transform,Very_High,6,9,10,80,40
+Registration,Rigid transform,Very_High,6,9,11,80,40
+Registration,Rigid transform,Very_High,6,9,12,80,70
+Registration,Rigid transform,Very_High,6,9,13,100,60
+Registration,Rigid transform,Very_High,6,9,14,60,40
+Registration,Rigid transform,Very_High,6,9,15,70,50
+Registration,Rigid transform,Very_High,6,9,16,60,60
+Registration,Rigid transform,Very_High,6,9,17,60,30
+Registration,Rigid transform,Very_High,6,9,18,50,40
+Registration,Rigid transform,Very_High,6,9,19,60,30
+Registration,Rigid transform,Very_High,6,9,20,70,60

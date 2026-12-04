@@ -1,0 +1,13 @@
+STEP26 rRC95 EXCEEDANCE (revision; new descriptive analysis)
+Generated: 2026-12-04 10:07:05
+MATLAB: 24.1.0 (R2024a)
+
+Exceedance: |change from matching unperturbed acquisition| > rRC95 of the same sphere and endpoint.
+Pooled: % of 200 outputs. Acquisition-level: % of 10 realizations per acquisition, summarized across 20 acquisitions.
+Caveat: rRC95 refers to two independent repeat measurements; perturbation changes are paired. Reference scale only, not a test.
+
+PASS: rRC95 values equal the locked Baseline_Repeatability_AllMetrics.csv (max diff 0.00e+00)
+PASS: registration mean |change| equals locked summary (max diff 4.97e-14)
+PASS: hot-sphere ROI mean |change| equals locked summary (max diff 5.33e-15)
+PASS: noise mean |change| equals locked summary (max diff 3.38e-14)
+PASS: denoising mean |residual| equals locked summary (max diff 5.33e-15)

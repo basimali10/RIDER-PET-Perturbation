@@ -1,0 +1,8 @@
+RIDER PUBLICATION FIGURES - REGENERATED
+Generated: 2026-12-03 20:54:11
+MATLAB: 24.1.0 (R2024a)
+Layout: Project folder
+Locked tables compared: I:\1.Rider Project\6.Publication_Figures\MATLAB_20261004_124647003\Numerical_Summaries
+Tables matching locked values: 10 of 10
+Consistency checks passing: 13 of 13
+Figures are regenerated from the same summary values; styling follows the locked figures but is not guaranteed to be pixel-identical.

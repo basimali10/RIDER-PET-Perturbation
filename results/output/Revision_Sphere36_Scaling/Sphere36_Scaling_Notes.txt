@@ -1,0 +1,25 @@
+STEP24 36-MM PROFILE AND ACTIVITY-SCALE CHECK (revision)
+Generated: 2026-12-04 10:06:56
+MATLAB: 24.1.0 (R2024a)
+
+Nominal hot/background: S11 values (64.75/16.28 kBq/mL x 2^(-days/271), days from assay 22-Jan-2007 to acquisition date).
+RCcore9mm: mean of all voxels within 9 mm of the 36-mm ROI centroid / nominal hot.
+TBRrecovery: (sphere mean / measured background) / (nominal hot / nominal background).
+NIfTI/DICOM: NIfTI value used by S10 divided by DICOM stored value x RescaleSlope + RescaleIntercept, voxels > 1 kBq/mL.
+
+PASS: 36-mm ROI mean reproduces S10 in all 20 acquisitions (max diff 4.97e-14 kBq/mL)
+SKIPPED: voxel-by-voxel NIfTI vs DICOM comparison (no dicomRoot given)
+INFO: DICOM RescaleSlope range across all PET slices 0.0503-1.9237 (from S02 audit table)
+INFO: measured/nominal background median 0.836 (range 0.797-0.855)
+
+Summary across 20 acquisitions:
+  RCmean                                 mean 0.697  median 0.697  range 0.682-0.706
+  RCcore9mm                              mean 0.904  median 0.902  range 0.895-0.920
+  RCmax                                  mean 0.958  median 0.958  range 0.932-0.986
+  RC_Shell0to6mm                         mean 0.918  median 0.916  range 0.902-0.938
+  RC_Shell6to12mm                        mean 0.860  median 0.859  range 0.851-0.870
+  RC_ShellOver12mm                       mean 0.624  median 0.625  range 0.608-0.633
+  TBRrecovery_Mean                       mean 0.837  median 0.832  range 0.812-0.876
+  TBRrecovery_Core9mm                    mean 1.085  median 1.075  range 1.049-1.128
+  BG_Measured_over_Nominal               mean 0.833  median 0.836  range 0.797-0.855
+  ROIVoxelsAtLeast90pctNominal_percent   mean 10.293  median 10.215  range 7.419-13.571
